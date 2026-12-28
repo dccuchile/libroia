@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Redes Neuronales Clásicas · Summa Machinarum Intellegentium</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/source-serif-4@5/index.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/source-serif-4@5/400-italic.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/source-sans-3@5/index.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/source-sans-3@5/600.css">
+<link rel="stylesheet" href="estilo.css">
+<script>window.MathJax = { tex: { inlineMath: [['\\(', '\\)']] } };</script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js"></script>
+</head>
+<body>
+<header class="barra">
+  <button class="boton-menu" aria-label="Abrir el índice" onclick="document.body.classList.toggle('menu-abierto')">☰</button>
+  <a class="marca" href="index.html">Summa Machinarum Intellegentium</a>
+  <div class="buscar"><input id="buscar" type="search" placeholder="Buscar en el libro" autocomplete="off"><div id="resultados"></div></div>
+  <a class="descargar" href="SummaMachinarumIntellegentium.pdf" download>PDF</a>
+</header>
+<div class="marco">
+  <aside class="indice-lateral"><ul><li class=""><a href="index.html">Portada</a></li><li class=""><a href="capitulo-01-introduccion.html"><span class="n">1</span> Introducción</a></li><li class="parte"><a class="" href="parte-1-tipos-de-maquinas.html">Parte I · Tipos de Máquinas</a><ul><li class=""><a href="capitulo-02-maquinas-logicas.html"><span class="n">2</span> Máquinas Lógicas</a></li><li class=""><a href="capitulo-03-maquinas-predictivas.html"><span class="n">3</span> Máquinas Predictivas</a></li><li class=""><a href="capitulo-04-maquinas-generativas.html"><span class="n">4</span> Máquinas Generativas</a></li><li class=""><a href="capitulo-05-maquinas-agenticas.html"><span class="n">5</span> Máquinas Agénticas</a></li><li class=""><a href="capitulo-06-maquinas-encarnadas.html"><span class="n">6</span> Máquinas Encarnadas</a></li></ul></li><li class="parte"><a class="" href="parte-2-evolucion-de-las-maquinas.html">Parte II · Evolución de las Máquinas</a><ul><li class=""><a href="capitulo-07-origenes-alrededor-de-1950.html"><span class="n">7</span> Orígenes (alrededor de 1950)</a></li><li class=""><a href="capitulo-08-el-boom-cibernetico-19501970.html"><span class="n">8</span> El boom cibernético (1950–1970)</a></li><li class=""><a href="capitulo-09-computadores-digitales-19601980.html"><span class="n">9</span> Computadores digitales (1960–1980)</a></li><li class=""><a href="capitulo-10-la-ia-como-disciplina-exitos-y-fracasos-19701990.html"><span class="n">10</span> La IA como disciplina: éxitos y fracasos (1970–1990)</a></li><li class=""><a href="capitulo-11-otros-desarrollos-desde-abajo-y-al-margen-19601990.html"><span class="n">11</span> Otros desarrollos, “desde abajo y al margen” (1960–1990)</a></li><li class=""><a href="capitulo-12-disciplinas-vecinas-la-mente-el-lenguaje-y-la-decision-19501.html"><span class="n">12</span> Disciplinas vecinas: la mente, el lenguaje y la decisión (1950–1990)</a></li><li class=""><a href="capitulo-13-la-web-infraestructura-y-comunicaciones-19902005.html"><span class="n">13</span> La Web: infraestructura y comunicaciones (1990–2005)</a></li><li class=""><a href="capitulo-14-big-data-y-grandes-maquinas-20052015.html"><span class="n">14</span> Big Data y grandes máquinas (2005–2015)</a></li><li class=""><a href="capitulo-15-hacia-sistemas-de-inteligencia-general-las-redes-profundas-2.html"><span class="n">15</span> Hacia sistemas de inteligencia general: las redes profundas (2012–2022)</a></li><li class=""><a href="capitulo-16-la-sintesis-actual-neurosimbolica-y-agentica-desde-2020.html"><span class="n">16</span> La síntesis actual: neurosimbólica y agéntica (desde 2020)</a></li><li class=""><a href="capitulo-17-infancia-adolescencia-y-madurez-de-la-ia.html"><span class="n">17</span> Infancia, adolescencia y madurez (?) de la IA</a></li></ul></li><li class="parte"><a class="" href="parte-3-anatomia-y-fisiologia-de-las-maquinas.html">Parte III · Anatomía y Fisiología de las Máquinas</a><ul><li class=""><a href="capitulo-18-logica-y-razonamiento.html"><span class="n">18</span> Lógica y Razonamiento</a></li><li class=""><a href="capitulo-19-busqueda-y-planificacion.html"><span class="n">19</span> Búsqueda y Planificación</a></li><li class=""><a href="capitulo-20-incertidumbre-y-causalidad.html"><span class="n">20</span> Incertidumbre y Causalidad</a></li><li class=""><a href="capitulo-21-aprendizaje-de-maquinas.html"><span class="n">21</span> Aprendizaje de Máquinas</a></li><li class="actual"><a href="capitulo-22-redes-neuronales-clasicas.html"><span class="n">22</span> Redes Neuronales Clásicas</a></li><li class=""><a href="capitulo-23-redes-neuronales-profundas.html"><span class="n">23</span> Redes Neuronales Profundas</a></li><li class=""><a href="capitulo-24-representacion.html"><span class="n">24</span> Representación</a></li><li class=""><a href="capitulo-25-aprendizaje-por-refuerzo.html"><span class="n">25</span> Aprendizaje por Refuerzo</a></li><li class=""><a href="capitulo-26-lenguaje.html"><span class="n">26</span> Lenguaje</a></li><li class=""><a href="capitulo-27-el-transformer.html"><span class="n">27</span> El Transformer</a></li><li class=""><a href="capitulo-28-vision.html"><span class="n">28</span> Visión</a></li><li class=""><a href="capitulo-29-agentes.html"><span class="n">29</span> Agentes</a></li><li class=""><a href="capitulo-30-agentes-neurosimbolicos-y-sistemas-multiagente.html"><span class="n">30</span> Agentes Neurosimbólicos y Sistemas Multiagente</a></li><li class=""><a href="capitulo-31-robotica.html"><span class="n">31</span> Robótica</a></li><li class=""><a href="capitulo-32-tendencias.html"><span class="n">32</span> Tendencias</a></li></ul></li><li class="parte"><a class="" href="parte-4-domesticacion-de-las-maquinas.html">Parte IV · Domesticación de las Máquinas</a><ul><li class=""><a href="capitulo-33-interpretabilidad.html"><span class="n">33</span> Interpretabilidad</a></li><li class=""><a href="capitulo-34-alineamiento.html"><span class="n">34</span> Alineamiento</a></li><li class=""><a href="capitulo-35-seguridad.html"><span class="n">35</span> Seguridad</a></li><li class=""><a href="capitulo-36-etica-y-equidad.html"><span class="n">36</span> Ética y Equidad</a></li></ul></li><li class="parte"><a class="" href="parte-5-maquinas-y-sociedad.html">Parte V · Máquinas y Sociedad</a><ul><li class=""><a href="capitulo-37-lo-artificial-y-lo-humano.html"><span class="n">37</span> Lo Artificial y lo Humano</a></li><li class=""><a href="capitulo-38-la-ia-en-la-sociedad.html"><span class="n">38</span> La IA en la Sociedad</a></li><li class=""><a href="capitulo-39-horizontes.html"><span class="n">39</span> Horizontes</a></li></ul></li><li class=""><a href="cierre.html">Cierre</a></li><li class=""><a href="glosario.html">Glosario</a></li><li class=""><a href="autores.html">Sobre los autores</a></li></ul></aside>
+  <main class="contenido">
+<header class="cabeza-cap"><p class="rotulo">Capítulo 22</p><h1>Redes Neuronales Clásicas</h1></header><aside class="ficha p3"><p class="ficha-titulo">Para leer este capítulo</p><dl><dt>la pregunta</dt><dd><em>¿Cómo funciona una neurona artificial, y cómo aprende una red ajustando sus pesos?</em></dd><dt>antes</dt><dd><a class="cap p3" href="capitulo-21-aprendizaje-de-maquinas.html"><span class="n">21</span> Aprendizaje de máquinas</a></dd><dt>requiere</dt><dd><span class="icono">Σ</span> fórmulas<br><span class="nota">Las derivadas se presentan con intuición geométrica; basta el álgebra escolar.</span></dd></dl></aside>
+<p>En el capítulo <a href="capitulo-21-aprendizaje-de-maquinas.html">21</a> vimos que aprender, en el caso supervisado, consiste en elegir una familia de funciones y ajustar sus parámetros para reducir el error. Un modelo lineal es una familia muy sencilla: solo puede trazar fronteras rectas. Las <strong>redes neuronales</strong> son una familia mucho más rica, construida combinando muchas unidades simples. Son el componente central de casi todas las máquinas predictivas, generativas, agénticas y encarnadas de la primera parte del libro.</p>
+<p>Las redes neuronales pueden contarse de dos maneras. Como una idea sobre la inteligencia: en lugar de manipular símbolos y reglas, como las máquinas del capítulo <a href="capitulo-18-logica-y-razonamiento.html">18</a>, la cognición podría emerger del comportamiento colectivo de muchas unidades conectadas. Y como una herramienta matemática: <strong>una familia flexible de funciones parametrizadas</strong>, cuyos parámetros se aprenden a partir de ejemplos. En este capítulo seguiremos ambas historias, desde la primera neurona artificial hasta el algoritmo que permite entrenar redes de muchas capas.</p>
+<p>Su historia es la de una idea que pasó casi siempre por los márgenes. Nació en la cibernética, con el modelo de neurona de McCulloch y Pitts de 1943, en una época en que comparar la máquina con el organismo era el gran programa intelectual (capítulo <a href="capitulo-08-el-boom-cibernetico-19501970.html">8</a>). Tuvo un primer auge con el perceptrón, cayó en desgracia tras la crítica de Minsky y Papert, y sobrevivió durante décadas gracias al tesón de grupos aislados de físicos, neurocientíficos y psicólogos (capítulo <a href="capitulo-11-otros-desarrollos-desde-abajo-y-al-margen-19601990.html">11</a>). Nótese la ironía: el pariente pobre de la IA durante la era simbólica es hoy su protagonista.</p>
+<h2 id="la-neurona-artificial"><span class="num">22.1</span> La neurona artificial</h2>
+<p>La unidad básica de una red es la <strong>neurona artificial</strong>. Recibe varios números de entrada, les asigna distintos pesos, los suma y transforma el resultado. Si recibe las entradas <span class="math inline">\(x_1, \ldots, x_d\)</span>, calcula primero una suma ponderada <span class="math display">\[h = \sum_{i=1}^{d} w_i x_i + b,\]</span> y luego aplica una <strong>función de activación</strong> <span class="math inline">\(g\)</span>: <span class="math display">\[z = g(h).\]</span></p>
+<p>Los <strong>pesos</strong> <span class="math inline">\(w_i\)</span> indican cuánto influye cada entrada: un peso cercano a cero la ignora, uno grande la amplifica, uno negativo la vuelve inhibitoria. El <strong>sesgo</strong> <span class="math inline">\(b\)</span> desplaza el punto a partir del cual la neurona “se activa”. La primera parte es exactamente el modelo lineal del capítulo anterior; lo nuevo es la función <span class="math inline">\(g\)</span>.</p>
+<h5 id="la-neurona-biológica-como-inspiración.">La neurona biológica como inspiración.</h5>
+<p>El nombre no es casual. Una neurona del cerebro recibe señales de otras neuronas a través de sus <strong>dendritas</strong>, ramificaciones que funcionan como antenas de entrada. Cada conexión, llamada <strong>sinapsis</strong>, puede ser más fuerte o más débil, y puede excitar a la neurona o inhibirla: es el papel de los pesos, positivos o negativos. El cuerpo de la neurona, el <strong>soma</strong>, integra todas esas señales, como la suma ponderada. Si la estimulación acumulada supera cierto umbral, la neurona “dispara” un impulso eléctrico que viaja por su <strong>axón</strong> hacia otras neuronas: es la función de activación y la salida <span class="math inline">\(z\)</span>. Y así como aprender, en una red artificial, es ajustar los pesos, en el cerebro el aprendizaje modifica la fuerza de las sinapsis, un fenómeno llamado <strong>plasticidad sináptica</strong>. Donald Hebb lo resumió en 1949 en una idea que se volvería célebre: las neuronas que se activan juntas tienden a reforzar su conexión <span class="citation" data-cites="hebb1949organization">(<a href="#ref-hebb1949organization" role="doc-biblioref">Hebb, 1949</a>)</span>.</p>
+<p>La analogía, sin embargo, es una inspiración, no una copia. Las neuronas biológicas se comunican con impulsos que ocurren en el tiempo, con una química de decenas de sustancias distintas, y sus dendritas hacen por sí mismas cálculos complejos. El cerebro humano tiene unos ochenta y seis mil millones de neuronas y del orden de cien billones de sinapsis, y funciona con unos veinte watts, menos que una ampolleta. La neurona artificial es una caricatura matemática de todo eso: conserva la idea de sumar señales ponderadas y decidir, y descarta casi todo lo demás. Su fuerza no está en parecerse al cerebro, sino en que puede calcularse de forma muy eficiente y, como veremos, ajustarse con datos.</p>
+<figure id="fig:rn_neurona">
+<img src="figuras/fig-031.svg" style="width:97.2%" />
+<figcaption><strong>Figura 22.1.</strong> La neurona artificial combina sus entradas con pesos y aplica una función de activación. La analogía con la neurona biológica es inspiración, no descripción.</figcaption>
+</figure>
+<h2 id="el-perceptrón-y-sus-límites"><span class="num">22.2</span> El perceptrón y sus límites</h2>
+<p>En 1943, Warren McCulloch y Walter Pitts propusieron un modelo formal de neurona con entradas binarias y una regla de umbral: la neurona se activa si la suma ponderada supera cierto valor <span class="citation" data-cites="McCullochPitts1943">(<a href="#ref-McCullochPitts1943" role="doc-biblioref">McCulloch y Pitts, 1943</a>)</span>. Mostraron que redes de estas unidades podían implementar operaciones lógicas como “y”, “o” y “no”, y por lo tanto realizar cálculos. Sus pesos, sin embargo, se fijaban a mano.</p>
+<p>En 1958, Frank Rosenblatt introdujo el <strong>perceptrón</strong>, que incorporaba una regla para <em>aprender</em> los pesos a partir de ejemplos <span class="citation" data-cites="rosenblatt1958perceptron">(<a href="#ref-rosenblatt1958perceptron" role="doc-biblioref">Rosenblatt, 1958</a>)</span>. La regla es simple: si el perceptrón clasifica bien un ejemplo, no cambia nada. Si se equivoca, ajusta cada peso un poco en la dirección que habría producido la respuesta correcta.</p>
+<p>Geométricamente, un perceptrón traza una <strong>frontera de decisión lineal</strong>: una recta en dos dimensiones, un plano en tres, un hiperplano en más. Puede separar dos clases siempre que exista una frontera recta entre ellas.</p>
+<p>Ahí está su límite. Consideremos la función XOR, el “o exclusivo”, que vale 1 cuando exactamente una de dos entradas vale 1:</p>
+<div class="center">
+<table>
+<thead>
+<tr class="header">
+<th style="text-align: center;"><span class="math inline">\(x_1\)</span></th>
+<th style="text-align: center;"><span class="math inline">\(x_2\)</span></th>
+<th style="text-align: center;">XOR</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+</tr>
+<tr class="even">
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">1</td>
+<td style="text-align: center;">1</td>
+</tr>
+<tr class="odd">
+<td style="text-align: center;">1</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">1</td>
+</tr>
+<tr class="even">
+<td style="text-align: center;">1</td>
+<td style="text-align: center;">1</td>
+<td style="text-align: center;">0</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>Si dibujamos los cuatro puntos en un plano, los dos que valen 1 quedan en esquinas opuestas, y no existe ninguna recta que los separe de los otros dos. Ningún perceptrón puede aprender XOR. En 1969, Marvin Minsky y Seymour Papert analizaron rigurosamente estas limitaciones. Su trabajo dejó claro que hacían falta capas adicionales y, sobre todo, una manera de entrenarlas.</p>
+<figure id="fig:rn_xor">
+<img src="figuras/fig-032.svg" style="width:67.9%" />
+<figcaption><strong>Figura 22.2.</strong> Un perceptrón puede separar la función “y” con una recta, pero ninguna recta separa los casos de XOR.</figcaption>
+</figure>
+<h2 id="redes-multicapa"><span class="num">22.3</span> Redes multicapa</h2>
+<p>La solución es conectar neuronas en capas. En una red <em>feedforward</em> la información avanza de la entrada a la salida, pasando por una o más <strong>capas ocultas</strong>. Con notación vectorial, una red con una capa oculta se escribe: <span class="math display">\[\hat{\vec{y}} = g\big(\vec{x} W^1 + \vec{b}^1\big)\, W^2 + \vec{b}^2.\]</span> El vector de entrada <span class="math inline">\(\vec{x}\)</span> se multiplica por la matriz de pesos <span class="math inline">\(W^1\)</span>, se le suman los sesgos <span class="math inline">\(\vec{b}^1\)</span> y se aplica <span class="math inline">\(g\)</span> a cada componente. El resultado, la representación oculta, se transforma de nuevo con <span class="math inline">\(W^2\)</span> y <span class="math inline">\(\vec{b}^2\)</span> para producir la salida.</p>
+<p>Lo importante es que la red es una <strong>composición de funciones</strong>. Con más capas, cada una recibe la salida de la anterior: <span class="math display">\[\vec{z}^{\,l} = g\big(\vec{z}^{\,l-1} W^l + \vec{b}^{\,l}\big),\]</span> donde <span class="math inline">\(\vec{z}^{\,0} = \vec{x}\)</span> son los datos originales y la última capa produce la predicción. La red completa es una función parametrizada <span class="math display">\[\hat{\vec{y}} = f(\vec{x}; \Theta),\]</span> donde <span class="math inline">\(\Theta\)</span> reúne todos los pesos y sesgos. Aprender la red es, como en el capítulo <a href="capitulo-21-aprendizaje-de-maquinas.html">21</a>, encontrar buenos valores para <span class="math inline">\(\Theta\)</span>.</p>
+<figure id="fig:rn_multicapa">
+<img src="figuras/fig-033.svg" style="width:74.9%" />
+<figcaption><strong>Figura 22.3.</strong> Una red multicapa compone transformaciones: cada capa recibe la representación producida por la anterior.</figcaption>
+</figure>
+<p>Una red con una capa oculta resuelve XOR. Una neurona oculta puede detectar “al menos una entrada está activa”, otra “ambas están activas”, y la salida combina ambas: activa la primera pero no la segunda. Cada capa construye características nuevas a partir de las anteriores. Esta idea, llevada a muchas capas, es el corazón del capítulo <a href="capitulo-23-redes-neuronales-profundas.html">23</a>.</p>
+<h2 id="una-capa-es-una-multiplicación-de-matrices"><span class="num">22.4</span> Una capa es una multiplicación de matrices</h2>
+<p>Las fórmulas anteriores esconden una idea simple y poderosa. Una capa no es más que muchas neuronas trabajando a la vez sobre las mismas entradas, cada una con sus propios pesos. Si escribimos los pesos de cada neurona en una columna, y ponemos esas columnas una al lado de la otra, obtenemos la matriz <span class="math inline">\(W\)</span>. Entonces todas las sumas ponderadas de la capa se calculan de una sola vez como un producto entre el vector de entrada y la matriz: <span class="math inline">\(\vec{x}\,W\)</span>. Cada componente del resultado es la suma ponderada de una neurona.</p>
+<p>Veámoslo con números. Una capa de dos neuronas recibe dos entradas, <span class="math inline">\(\vec{x} = (1, 2)\)</span>. Los pesos de la primera neurona son <span class="math inline">\((0{,}5;\, 1)\)</span> y los de la segunda, <span class="math inline">\((-1;\, 0{,}5)\)</span>, que forman las dos columnas de <span class="math display">\[W = \begin{pmatrix} 0{,}5 &amp; -1 \\ 1 &amp; 0{,}5 \end{pmatrix}.\]</span> El producto da <span class="math inline">\(\vec{x}\,W = (1 \cdot 0{,}5 + 2 \cdot 1;\; 1 \cdot (-1) + 2 \cdot 0{,}5) = (2{,}5;\; 0)\)</span>. Si los sesgos son <span class="math inline">\(\vec{b} = (0;\, -0{,}5)\)</span>, las sumas quedan en <span class="math inline">\((2{,}5;\, -0{,}5)\)</span>, y una activación ReLU, que convierte los negativos en cero, entrega la salida de la capa: <span class="math inline">\((2{,}5;\, 0)\)</span>. La primera neurona se activó; la segunda, no. Una capa de mil neuronas con mil entradas hace exactamente lo mismo, con una matriz de mil por mil.</p>
+<figure id="fig:rn_matriz">
+<img src="figuras/fig-034.svg" style="width:83.6%" />
+<figcaption><strong>Figura 22.4.</strong> La misma capa vista de dos maneras: como neuronas conectadas y como el producto de un vector por una matriz. La neurona destacada corresponde a la columna destacada.</figcaption>
+</figure>
+<p>Una red neuronal es, entonces, una sucesión alternada de dos operaciones: multiplicar por una matriz y aplicar una función no lineal, una y otra vez. Esa descripción tiene tres consecuencias.</p>
+<p>La primera es que la no linealidad es indispensable. Si quitáramos las funciones <span class="math inline">\(g\)</span>, dos capas seguidas serían <span class="math inline">\((\vec{x}\,W^1)\,W^2 = \vec{x}\,(W^1 W^2)\)</span>: el producto de dos matrices es otra matriz, y la red de dos capas sería equivalente a una sola. Por profunda que fuera, no podría hacer más que un modelo lineal. Es lo que desarrolla la sección siguiente.</p>
+<p>La segunda es práctica. Para procesar muchos ejemplos a la vez, se apilan en las filas de una matriz, y la capa completa se calcula como un producto de matrices. Multiplicar matrices enormes es exactamente la operación para la que se diseñaron las GPU, con miles de núcleos que hacen el mismo cálculo sobre datos distintos. Por eso el aprendizaje profundo dependió tanto del hardware, como cuentan el capítulo <a href="capitulo-14-big-data-y-grandes-maquinas-20052015.html">14</a> y la sección <a href="capitulo-38-la-ia-en-la-sociedad.html#sec_geopolitica">38.4</a>, y por eso arquitecturas como el Transformer del capítulo <a href="capitulo-27-el-transformer.html">27</a>, que se reducen casi por completo a multiplicaciones de matrices, escalaron tan bien.</p>
+<p>La tercera vuelve a la biología. En el cerebro, una capa de neuronas también procesa al mismo tiempo las mismas señales, cada una con sus propias sinapsis. Lo hace en paralelo porque cada conexión es un cable físico. El computador obtiene ese paralelismo de otro modo: reuniendo todas las conexiones en una matriz y multiplicando. Lo que en el cerebro es anatomía, en la máquina es álgebra lineal.</p>
+<h2 id="por-qué-importa-la-no-linealidad"><span class="num">22.5</span> Por qué importa la no linealidad</h2>
+<p>¿Por qué no basta con apilar transformaciones lineales? Porque la composición de funciones lineales es otra función lineal. Una red de cien capas sin <span class="math inline">\(g\)</span> equivale a una sola capa: seguiría trazando fronteras rectas. La función de activación es lo que permite que la profundidad agregue capacidad.</p>
+<p>Históricamente se usaron funciones suaves con forma de “S”, como la sigmoide y la tangente hiperbólica: <span class="math display">\[\sigma(h) = \frac{1}{1 + e^{-h}}, \qquad \tanh(h).\]</span> La sigmoide comprime cualquier número a un valor entre 0 y 1, lo que permite interpretarla como una probabilidad. Más tarde se impuso una función mucho más simple, la <strong>ReLU</strong> (unidad lineal rectificada): <span class="math display">\[\mathrm{ReLU}(h) = \max(0, h).\]</span> Deja pasar los valores positivos y convierte en cero los negativos. Su simplicidad y su buen comportamiento durante el entrenamiento la volvieron central en las redes profundas, por razones que veremos en el capítulo <a href="capitulo-23-redes-neuronales-profundas.html">23</a>.</p>
+<figure id="fig:rn_activaciones">
+<img src="figuras/fig-035.svg" style="width:90.1%" />
+<figcaption><strong>Figura 22.5.</strong> Tres funciones de activación: sigmoide, tangente hiperbólica y ReLU.</figcaption>
+</figure>
+<p>¿Hasta dónde llega esta capacidad? Los <strong>teoremas de aproximación universal</strong> muestran que, bajo condiciones razonables, una red con una sola capa oculta suficientemente ancha puede aproximar tan bien como queramos cualquier función continua sobre un dominio acotado <span class="citation" data-cites="cybenko1989approximation hornik1989multilayer">(<a href="#ref-cybenko1989approximation" role="doc-biblioref">Cybenko, 1989</a>; <a href="#ref-hornik1989multilayer" role="doc-biblioref">Hornik et al., 1989</a>)</span>. Es un resultado sobre <em>capacidad</em>, no sobre aprendizaje. Dice que la red adecuada existe, no que sea fácil encontrarla, ni que baste con pocos datos, ni que una sola capa sea la forma más eficiente de lograrlo.</p>
+<h2 id="aprender-los-parámetros"><span class="num">22.6</span> Aprender los parámetros</h2>
+<p>Dado un conjunto de ejemplos <span class="math inline">\(\mathcal{D} = \{(\vec{x}_1, \vec{y}_1), \ldots, (\vec{x}_n, \vec{y}_n)\}\)</span>, medimos el error de la red con una función de pérdida <span class="math inline">\(L\)</span> y buscamos <span class="math display">\[\Theta^{*} = \arg\min_{\Theta} \sum_{i=1}^{n} L\big(f(\vec{x}_i; \Theta),\, \vec{y}_i\big).\]</span> El método es el mismo del capítulo anterior, el descenso de gradiente: <span class="math display">\[\Theta \leftarrow \Theta - \eta\, \nabla_{\Theta} L.\]</span></p>
+<p>La dificultad está en calcular el gradiente. Una red puede tener millones de parámetros, y necesitamos saber, para cada uno, cuánto cambiaría la pérdida si lo moviéramos un poco. Un peso de la primera capa influye en la pérdida solo a través de todas las capas siguientes. Estimarlo moviendo cada peso por separado sería imposiblemente lento. Hace falta un método que calcule todos los gradientes a la vez.</p>
+<h2 id="la-regla-de-la-cadena"><span class="num">22.7</span> La regla de la cadena</h2>
+<p>La herramienta matemática es la <strong>regla de la cadena</strong> de las derivadas. Si <span class="math inline">\(x\)</span> influye en <span class="math inline">\(y\)</span>, e <span class="math inline">\(y\)</span> influye en <span class="math inline">\(z\)</span>, el efecto de <span class="math inline">\(x\)</span> sobre <span class="math inline">\(z\)</span> es el producto de los dos efectos intermedios: <span class="math display">\[\frac{\partial z}{\partial x} = \frac{\partial z}{\partial y} \cdot \frac{\partial y}{\partial x}.\]</span> Intuitivamente: si al subir <span class="math inline">\(x\)</span> en una unidad <span class="math inline">\(y\)</span> sube el doble, y al subir <span class="math inline">\(y\)</span> en una unidad <span class="math inline">\(z\)</span> sube el triple, entonces <span class="math inline">\(z\)</span> sube seis veces lo que subió <span class="math inline">\(x\)</span>.</p>
+<p>Una red neuronal es precisamente una larga cadena de este tipo: <span class="math display">\[\text{entrada} \rightarrow \text{capa } 1 \rightarrow \text{capa } 2 \rightarrow \cdots \rightarrow \text{salida} \rightarrow L.\]</span> Para saber cuánto contribuye un peso al error final, basta aplicar la regla de la cadena eslabón por eslabón.</p>
+<h2 id="la-retropropagación"><span class="num">22.8</span> La retropropagación</h2>
+<p>Separemos el cálculo de la neurona <span class="math inline">\(j\)</span> de la capa <span class="math inline">\(l\)</span> en sus dos pasos: la suma ponderada <span class="math inline">\(h_j^l = \sum_i W_{ij}^l z_i^{l-1} + b_j^l\)</span> y la activación <span class="math inline">\(z_j^l = g(h_j^l)\)</span>. Un peso <span class="math inline">\(W_{ij}^l\)</span> afecta a <span class="math inline">\(h_j^l\)</span>, que afecta a todo lo que viene después. Por la regla de la cadena, <span class="math display">\[\frac{\partial L}{\partial W_{ij}^l} = \frac{\partial L}{\partial h_j^l} \cdot \frac{\partial h_j^l}{\partial W_{ij}^l}.\]</span> El segundo factor es simple: como <span class="math inline">\(h_j^l\)</span> es una suma ponderada, su derivada respecto del peso es la entrada correspondiente, <span class="math inline">\(z_i^{l-1}\)</span>. Al primer factor lo llamamos el <strong>error</strong> de la neurona, <span class="math inline">\(\delta_j^l\)</span>. Entonces: <span class="math display">\[\frac{\partial L}{\partial W_{ij}^l} = \delta_j^l \, z_i^{l-1}.\]</span> En palabras: el gradiente de un peso es el error de la neurona a la que llega multiplicado por la señal que transporta.</p>
+<p>Falta calcular los errores. La neurona <span class="math inline">\(j\)</span> influye en todas las neuronas <span class="math inline">\(k\)</span> de la capa siguiente, así que su error reúne todas esas contribuciones: <span class="math display">\[\delta_j^l = g&#39;(h_j^l) \sum_k \delta_k^{l+1} \, W_{jk}^{l+1}.\]</span> Esta ecuación es el corazón del método. El error de una capa se obtiene a partir del error de la capa <em>siguiente</em>. Calculamos primero el error en la salida, donde lo conocemos directamente, y lo propagamos hacia atrás, capa por capa. De ahí el nombre: <strong>retropropagación</strong> (<em>backpropagation</em>).</p>
+<p>El entrenamiento alterna así dos recorridos de la misma red:</p>
+<div class="center">
+<p><em>propagación hacia adelante:</em> entrada → capas → predicción → pérdida<br />
+<em>retropropagación:</em> pérdida → salida → capas anteriores → gradientes</p>
+</div>
+<p>y después actualiza los parámetros con descenso de gradiente. Repetido sobre millones de ejemplos, este ciclo reduce progresivamente la pérdida.</p>
+<figure id="fig:rn_retropropagacion">
+<img src="figuras/fig-036.svg" style="width:60.9%" />
+<figcaption><strong>Figura 22.6.</strong> La retropropagación recorre la red hacia atrás para calcular cuánto contribuyó cada parámetro al error.</figcaption>
+</figure>
+<p>La retropropagación no es un nuevo tipo de neurona ni una arquitectura. Es un método <em>eficiente</em> para calcular gradientes: su costo es comparable al de una sola pasada hacia adelante, sin importar cuántos parámetros tenga la red. Esa eficiencia es lo que hizo posible entrenar redes grandes.</p>
+<aside class="recuadro"><p class="recuadro-titulo">Una idea redescubierta varias veces</p>
+<p>El cálculo eficiente de derivadas a través de una secuencia de operaciones tiene una historia larga. Seppo Linnainmaa describió, en su tesis de 1970 y en un artículo de 1976, el <em>modo reverso</em> de la diferenciación automática, que propaga derivadas en sentido contrario al cálculo. En 1982, Paul Werbos propuso aplicarlo al entrenamiento de redes multicapa. Y en 1986, David Rumelhart, Geoffrey Hinton y Ronald Williams mostraron en la práctica que permitía a las capas ocultas aprender representaciones internas útiles, lo que popularizó el método.</p>
+<p>En esos mismos años surgieron otras arquitecturas. John Hopfield <span class="citation" data-cites="hopfield1982neural">(<a href="#ref-hopfield1982neural" role="doc-biblioref">1982</a>)</span> estudió redes recurrentes cuyos estados estables funcionan como memorias asociativas. Jeffrey Elman <span class="citation" data-cites="elman1990finding">(<a href="#ref-elman1990finding" role="doc-biblioref">1990</a>)</span> mostró que redes recurrentes simples podían aprender estructura temporal en secuencias. Yann LeCun y sus colaboradores <span class="citation" data-cites="lecun1989backpropagation">(<a href="#ref-lecun1989backpropagation" role="doc-biblioref">1989</a>)</span> entrenaron con retropropagación redes convolucionales que reconocían dígitos escritos a mano. Las piezas del aprendizaje profundo ya estaban sobre la mesa. Faltaban datos, cómputo y algunos ajustes clave.</p>
+</aside>
+<h2 id="ideas-clave"><span class="num">22.9</span> Ideas clave</h2>
+<ul>
+<li><p>Una neurona artificial calcula una suma ponderada de sus entradas y aplica una función de activación no lineal.</p></li>
+<li><p>Una capa es un producto de un vector por una matriz, seguido de una función no lineal. Sin no linealidad, muchas capas equivalen a una sola. Esa estructura es la que aprovechan las GPU.</p></li>
+<li><p>La neurona biológica inspiró a la artificial, con dendritas, sinapsis, soma y axón como entradas, pesos, suma y salida, pero la neurona artificial es una caricatura matemática, no una copia.</p></li>
+<li><p>Un perceptrón solo traza fronteras rectas y no puede aprender XOR; las capas ocultas superan ese límite.</p></li>
+<li><p>Una red multicapa es una composición de funciones parametrizadas. Sin no linealidad, la profundidad no agrega capacidad.</p></li>
+<li><p>La aproximación universal garantiza que la red adecuada existe, no que sea fácil encontrarla.</p></li>
+<li><p>La retropropagación aplica la regla de la cadena hacia atrás y calcula todos los gradientes con un costo similar al de una pasada hacia adelante.</p></li>
+</ul>
+<p>Durante décadas, las redes de muchas capas fueron difíciles de entrenar y de usar a gran escala. El capítulo <a href="capitulo-23-redes-neuronales-profundas.html">23</a> cuenta cómo mejores activaciones, arquitecturas, datos y hardware convirtieron estas ideas en el aprendizaje profundo.</p>
+<nav class="paraseguir p3"><p class="paraseguir-titulo">Para seguir</p><ul><li>Capítulo <a class="cap p3" href="capitulo-23-redes-neuronales-profundas.html"><span class="n">23</span> Redes profundas</a>: para ver qué cambia cuando las redes tienen muchas capas.</li><li>Capítulo <a class="cap p2" href="capitulo-08-el-boom-cibernetico-19501970.html"><span class="n">8</span> Cibernética</a>: para conocer la historia de la neurona artificial.</li></ul></nav>
+<h1 class="unnumbered" id="bibliography">Referencias</h1>
+<div id="refs" class="references csl-bib-body hanging-indent" data-line-spacing="2" role="list">
+<div id="ref-cybenko1989approximation" class="csl-entry" role="listitem">
+Cybenko, G. (1989). Approximation by superpositions of a sigmoidal function. <em>Mathematics of Control, Signals and Systems</em>, <em>2</em>(4), 303-314.
+</div>
+<div id="ref-elman1990finding" class="csl-entry" role="listitem">
+Elman, J. L. (1990). Finding structure in time. <em>Cognitive science</em>, <em>14</em>(2), 179-211.
+</div>
+<div id="ref-hebb1949organization" class="csl-entry" role="listitem">
+Hebb, D. O. (1949). <em>The Organization of Behavior: A Neuropsychological Theory</em>. John Wiley &amp; Sons.
+</div>
+<div id="ref-hopfield1982neural" class="csl-entry" role="listitem">
+Hopfield, J. J. (1982). Neural networks and physical systems with emergent collective computational abilities. <em>Proceedings of the national academy of sciences</em>, <em>79</em>(8), 2554-2558.
+</div>
+<div id="ref-hornik1989multilayer" class="csl-entry" role="listitem">
+Hornik, K., Stinchcombe, M. y White, H. (1989). Multilayer feedforward networks are universal approximators. <em>Neural Networks</em>, <em>2</em>(5), 359-366.
+</div>
+<div id="ref-lecun1989backpropagation" class="csl-entry" role="listitem">
+LeCun, Y., Boser, B., Denker, J. S., Henderson, D., Howard, R. E., Hubbard, W. y Jackel, L. D. (1989). Backpropagation applied to handwritten zip code recognition. <em>Neural computation</em>, <em>1</em>(4), 541-551.
+</div>
+<div id="ref-linnainmaa1976taylor" class="csl-entry" role="listitem">
+Linnainmaa, S. (1976). Taylor expansion of the accumulated rounding error. <em>BIT Numerical Mathematics</em>, <em>16</em>(2), 146-160.
+</div>
+<div id="ref-McCullochPitts1943" class="csl-entry" role="listitem">
+McCulloch, W. S. y Pitts, W. (1943). A Logical Calculus of the Ideas Immanent in Nervous Activity. <em>Bulletin of Mathematical Biophysics</em>, <em>5</em>, 115-133.
+</div>
+<div id="ref-minsky1969perceptrons" class="csl-entry" role="listitem">
+Minsky, M. y Papert, S. A. (1969). <em>Perceptrons: An Introduction to Computational Geometry</em> (p. 258). The MIT Press. <a href="https://mitpress.mit.edu/9780262630221/perceptrons/">https://mitpress.mit.edu/9780262630221/perceptrons/</a>
+</div>
+<div id="ref-rosenblatt1958perceptron" class="csl-entry" role="listitem">
+Rosenblatt, F. (1958). The perceptron: a probabilistic model for information storage and organization in the brain. <em>Psychological review</em>, <em>65</em>(6), 386-408.
+</div>
+<div id="ref-rumelhart1986learning" class="csl-entry" role="listitem">
+Rumelhart, D. E., Hinton, G. E. y Williams, R. J. (1986). Learning representations by back-propagating errors. <em>nature</em>, <em>323</em>(6088), 533-536.
+</div>
+<div id="ref-werbos1982applications" class="csl-entry" role="listitem">
+Werbos, P. J. (1982). Applications of advances in nonlinear sensitivity analysis. <em>System Modeling and Optimization: Proceedings of the 10th IFIP Conference New York City, USA, August 31–September 4, 1982</em>, 762-770.
+</div>
+</div>
+
+<nav class="pasos"><a class="ant" href="capitulo-21-aprendizaje-de-maquinas.html"><span>Anterior</span><span class="n">21</span> Aprendizaje de Máquinas</a><a class="sig" href="capitulo-23-redes-neuronales-profundas.html"><span>Siguiente</span><span class="n">23</span> Redes Neuronales Profundas</a></nav>
+<footer class="pie">© 2026 Felipe Bravo Márquez y Claudio Gutiérrez · <a href="https://creativecommons.org/licenses/by-nc-nd/4.0/deed.es" rel="license">CC BY-NC-ND 4.0</a></footer>
+  </main>
+</div>
+<script src="busqueda.js"></script>
+<script src="sitio.js"></script>
+</body>
+</html>

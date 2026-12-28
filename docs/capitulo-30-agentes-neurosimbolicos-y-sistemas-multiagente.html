@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Agentes Neurosimbólicos y Sistemas Multiagente · Summa Machinarum Intellegentium</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/source-serif-4@5/index.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/source-serif-4@5/400-italic.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/source-sans-3@5/index.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/source-sans-3@5/600.css">
+<link rel="stylesheet" href="estilo.css">
+<script>window.MathJax = { tex: { inlineMath: [['\\(', '\\)']] } };</script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js"></script>
+</head>
+<body>
+<header class="barra">
+  <button class="boton-menu" aria-label="Abrir el índice" onclick="document.body.classList.toggle('menu-abierto')">☰</button>
+  <a class="marca" href="index.html">Summa Machinarum Intellegentium</a>
+  <div class="buscar"><input id="buscar" type="search" placeholder="Buscar en el libro" autocomplete="off"><div id="resultados"></div></div>
+  <a class="descargar" href="SummaMachinarumIntellegentium.pdf" download>PDF</a>
+</header>
+<div class="marco">
+  <aside class="indice-lateral"><ul><li class=""><a href="index.html">Portada</a></li><li class=""><a href="capitulo-01-introduccion.html"><span class="n">1</span> Introducción</a></li><li class="parte"><a class="" href="parte-1-tipos-de-maquinas.html">Parte I · Tipos de Máquinas</a><ul><li class=""><a href="capitulo-02-maquinas-logicas.html"><span class="n">2</span> Máquinas Lógicas</a></li><li class=""><a href="capitulo-03-maquinas-predictivas.html"><span class="n">3</span> Máquinas Predictivas</a></li><li class=""><a href="capitulo-04-maquinas-generativas.html"><span class="n">4</span> Máquinas Generativas</a></li><li class=""><a href="capitulo-05-maquinas-agenticas.html"><span class="n">5</span> Máquinas Agénticas</a></li><li class=""><a href="capitulo-06-maquinas-encarnadas.html"><span class="n">6</span> Máquinas Encarnadas</a></li></ul></li><li class="parte"><a class="" href="parte-2-evolucion-de-las-maquinas.html">Parte II · Evolución de las Máquinas</a><ul><li class=""><a href="capitulo-07-origenes-alrededor-de-1950.html"><span class="n">7</span> Orígenes (alrededor de 1950)</a></li><li class=""><a href="capitulo-08-el-boom-cibernetico-19501970.html"><span class="n">8</span> El boom cibernético (1950–1970)</a></li><li class=""><a href="capitulo-09-computadores-digitales-19601980.html"><span class="n">9</span> Computadores digitales (1960–1980)</a></li><li class=""><a href="capitulo-10-la-ia-como-disciplina-exitos-y-fracasos-19701990.html"><span class="n">10</span> La IA como disciplina: éxitos y fracasos (1970–1990)</a></li><li class=""><a href="capitulo-11-otros-desarrollos-desde-abajo-y-al-margen-19601990.html"><span class="n">11</span> Otros desarrollos, “desde abajo y al margen” (1960–1990)</a></li><li class=""><a href="capitulo-12-disciplinas-vecinas-la-mente-el-lenguaje-y-la-decision-19501.html"><span class="n">12</span> Disciplinas vecinas: la mente, el lenguaje y la decisión (1950–1990)</a></li><li class=""><a href="capitulo-13-la-web-infraestructura-y-comunicaciones-19902005.html"><span class="n">13</span> La Web: infraestructura y comunicaciones (1990–2005)</a></li><li class=""><a href="capitulo-14-big-data-y-grandes-maquinas-20052015.html"><span class="n">14</span> Big Data y grandes máquinas (2005–2015)</a></li><li class=""><a href="capitulo-15-hacia-sistemas-de-inteligencia-general-las-redes-profundas-2.html"><span class="n">15</span> Hacia sistemas de inteligencia general: las redes profundas (2012–2022)</a></li><li class=""><a href="capitulo-16-la-sintesis-actual-neurosimbolica-y-agentica-desde-2020.html"><span class="n">16</span> La síntesis actual: neurosimbólica y agéntica (desde 2020)</a></li><li class=""><a href="capitulo-17-infancia-adolescencia-y-madurez-de-la-ia.html"><span class="n">17</span> Infancia, adolescencia y madurez (?) de la IA</a></li></ul></li><li class="parte"><a class="" href="parte-3-anatomia-y-fisiologia-de-las-maquinas.html">Parte III · Anatomía y Fisiología de las Máquinas</a><ul><li class=""><a href="capitulo-18-logica-y-razonamiento.html"><span class="n">18</span> Lógica y Razonamiento</a></li><li class=""><a href="capitulo-19-busqueda-y-planificacion.html"><span class="n">19</span> Búsqueda y Planificación</a></li><li class=""><a href="capitulo-20-incertidumbre-y-causalidad.html"><span class="n">20</span> Incertidumbre y Causalidad</a></li><li class=""><a href="capitulo-21-aprendizaje-de-maquinas.html"><span class="n">21</span> Aprendizaje de Máquinas</a></li><li class=""><a href="capitulo-22-redes-neuronales-clasicas.html"><span class="n">22</span> Redes Neuronales Clásicas</a></li><li class=""><a href="capitulo-23-redes-neuronales-profundas.html"><span class="n">23</span> Redes Neuronales Profundas</a></li><li class=""><a href="capitulo-24-representacion.html"><span class="n">24</span> Representación</a></li><li class=""><a href="capitulo-25-aprendizaje-por-refuerzo.html"><span class="n">25</span> Aprendizaje por Refuerzo</a></li><li class=""><a href="capitulo-26-lenguaje.html"><span class="n">26</span> Lenguaje</a></li><li class=""><a href="capitulo-27-el-transformer.html"><span class="n">27</span> El Transformer</a></li><li class=""><a href="capitulo-28-vision.html"><span class="n">28</span> Visión</a></li><li class=""><a href="capitulo-29-agentes.html"><span class="n">29</span> Agentes</a></li><li class="actual"><a href="capitulo-30-agentes-neurosimbolicos-y-sistemas-multiagente.html"><span class="n">30</span> Agentes Neurosimbólicos y Sistemas Multiagente</a></li><li class=""><a href="capitulo-31-robotica.html"><span class="n">31</span> Robótica</a></li><li class=""><a href="capitulo-32-tendencias.html"><span class="n">32</span> Tendencias</a></li></ul></li><li class="parte"><a class="" href="parte-4-domesticacion-de-las-maquinas.html">Parte IV · Domesticación de las Máquinas</a><ul><li class=""><a href="capitulo-33-interpretabilidad.html"><span class="n">33</span> Interpretabilidad</a></li><li class=""><a href="capitulo-34-alineamiento.html"><span class="n">34</span> Alineamiento</a></li><li class=""><a href="capitulo-35-seguridad.html"><span class="n">35</span> Seguridad</a></li><li class=""><a href="capitulo-36-etica-y-equidad.html"><span class="n">36</span> Ética y Equidad</a></li></ul></li><li class="parte"><a class="" href="parte-5-maquinas-y-sociedad.html">Parte V · Máquinas y Sociedad</a><ul><li class=""><a href="capitulo-37-lo-artificial-y-lo-humano.html"><span class="n">37</span> Lo Artificial y lo Humano</a></li><li class=""><a href="capitulo-38-la-ia-en-la-sociedad.html"><span class="n">38</span> La IA en la Sociedad</a></li><li class=""><a href="capitulo-39-horizontes.html"><span class="n">39</span> Horizontes</a></li></ul></li><li class=""><a href="cierre.html">Cierre</a></li><li class=""><a href="glosario.html">Glosario</a></li><li class=""><a href="autores.html">Sobre los autores</a></li></ul></aside>
+  <main class="contenido">
+<header class="cabeza-cap"><p class="rotulo">Capítulo 30</p><h1>Agentes Neurosimbólicos y Sistemas Multiagente</h1></header><aside class="ficha p3"><p class="ficha-titulo">Para leer este capítulo</p><dl><dt>la pregunta</dt><dd><em>¿Qué se gana combinando lo neuronal con lo lógico, y cuando varios agentes trabajan juntos?</em></dd><dt>antes</dt><dd><a class="cap p3" href="capitulo-29-agentes.html"><span class="n">29</span> Agentes</a></dd><dt>requiere</dt><dd><span class="icono">∀</span> lógica formal&emsp;<span class="icono">≡</span> algoritmos</dd></dl></aside>
+<p>El capítulo anterior describió un agente: un modelo de lenguaje dentro de un arnés, que razona, usa herramientas y recuerda. Ese agente tiene dos debilidades de fondo. La primera es que puede equivocarse con total aplomo, porque nada en su mecanismo distingue una respuesta correcta de una que solo suena correcta. La segunda es de escala: hay problemas, como una investigación científica o una base de código de millones de líneas, que exceden lo que un solo agente puede abarcar, por amplio que sea su contexto.</p>
+<p>Este capítulo trata las dos respuestas que hoy se exploran. La primera es antigua y vuelve con fuerza: asociar al agente con una máquina lógica, exacta y verificable, como las de la primera era de la disciplina. La segunda es organizar a muchos agentes, como se organiza un equipo humano, para que colaboren, compitan y se revisen entre sí. Ambas son, en el fondo, maneras de construir sistemas más confiables con piezas que por separado no lo son.</p>
+<h2 id="sec_neurosimbolica"><span class="num">30.1</span> Agentes neurosimbólicos</h2>
+<p>En el capítulo <a href="capitulo-18-logica-y-razonamiento.html">18</a> vimos que las máquinas lógicas son exactas y transparentes pero rígidas, y en el capítulo <a href="capitulo-26-lenguaje.html">26</a> que los modelos de lenguaje son flexibles pero pueden equivocarse sin aviso. La manera en que un agente invoca herramientas es hoy una de las ramas más activas de la <strong>inteligencia artificial neurosimbólica</strong>, que busca combinar ambas tradiciones <span class="citation" data-cites="garcez2023neurosymbolic belle2026future">(<a href="#ref-belle2026future" role="doc-biblioref">Belle y Marcus, 2026</a>; <a href="#ref-garcez2023neurosymbolic" role="doc-biblioref">Garcez y Lamb, 2023</a>)</span>. En la clasificación de este campo, el patrón corresponde a un control desacoplado: un componente neuronal que orquesta y ejecutores simbólicos que calculan.</p>
+<h3 class="unnumbered" id="pensar-rápido-verificar-despacio">Pensar rápido, verificar despacio</h3>
+<p>La división del trabajo suele describirse con la distinción psicológica entre un pensamiento rápido e intuitivo y otro lento y deliberado.</p>
+<ul>
+<li><p><strong>El modelo de lenguaje</strong> es el componente neuronal, el “pensamiento rápido”. Procesa lenguaje natural sin estructura, interpreta la intención del usuario y <em>traduce</em> el problema a una representación simbólica o a una llamada a función.</p></li>
+<li><p><strong>La herramienta</strong> es el componente simbólico, el “pensamiento lento”. Un intérprete de código, un motor algebraico, un solucionador de restricciones o un demostrador de teoremas realiza el cálculo o la deducción estricta, libre de las variaciones aleatorias y de las alucinaciones propias del modelo neuronal.</p></li>
+</ul>
+<p>Con la notación del capítulo <a href="capitulo-18-logica-y-razonamiento.html">18</a>, el esquema es simple. El modelo recibe una pregunta en lenguaje natural y produce una base de conocimiento <span class="math inline">\(KB\)</span> y una fórmula <span class="math inline">\(\varphi\)</span> que la representan. Luego el ejecutor simbólico decide si <span class="math inline">\(KB \models \varphi\)</span>. La parte difícil de entender queda en manos de la red; la parte que no admite errores, en manos de la lógica.</p>
+<figure id="fig:ag_neurosimbolico">
+<img src="figuras/fig-062.svg" style="width:100.0%" />
+<figcaption><strong>Figura 30.1.</strong> Un agente neurosimbólico: la red traduce el problema y el componente lógico lo resuelve con garantías.</figcaption>
+</figure>
+<h3 class="unnumbered" id="enfoques">Enfoques</h3>
+<p><strong>Traducir a lógica.</strong> En lugar de resolver internamente un problema deductivo, el modelo convierte la consulta en fórmulas lógicas o en un programa, por ejemplo en Prolog o para un solucionador de satisfacibilidad, y un ejecutor simbólico calcula la respuesta exacta. Si el ejecutor detecta un error de sintaxis, el modelo corrige la traducción <span class="citation" data-cites="pan2023logiclm">(<a href="#ref-pan2023logiclm" role="doc-biblioref">Pan et al., 2023</a>)</span>.</p>
+<p><strong>Calcular con código.</strong> Convertir preguntas cuantitativas o científicas en programas ejecutables, o en consultas a motores de cálculo, evita los errores aritméticos del modelo. Es el ejemplo de la calculadora del capítulo <a href="capitulo-05-maquinas-agenticas.html">5</a>, generalizado.</p>
+<p><strong>Conjeturar y verificar.</strong> En matemáticas, un modelo propone ideas, construcciones auxiliares o pasos de prueba, y un motor de deducción simbólica o un asistente como Lean, explicado en la sección <a href="capitulo-18-logica-y-razonamiento.html#sec_lean">18.5</a>, las verifica rigurosamente. AlphaGeometry combinó un modelo de lenguaje que sugiere construcciones geométricas con un motor deductivo, y resolvió problemas de olimpiadas internacionales a un nivel cercano al de los medallistas de oro <span class="citation" data-cites="trinh2024solving">(<a href="#ref-trinh2024solving" role="doc-biblioref">Trinh et al., 2024</a>)</span>. Sistemas posteriores llevaron la idea a demostraciones formales en Lean, como se ve en el recuadro de Navier–Stokes más adelante.</p>
+<p><strong>Memorias simbólicas.</strong> Agregar al agente estructuras externas explícitas, como grafos de conocimiento o modelos del mundo con estado, ayuda a mantener la coherencia en tareas de muchos pasos, donde la memoria de trabajo del modelo tiende a degradarse.</p>
+<h3 class="unnumbered" id="debates-abiertos">Debates abiertos</h3>
+<p><strong>¿Toda herramienta es neurosimbólica?</strong> Se discute si un intérprete de Python califica como IA neurosimbólica en el mismo sentido estricto que un solucionador formal. Ambos comparten, sin embargo, el propósito de fondo: delegar la manipulación exacta de símbolos y poner barandas lógicas al comportamiento del modelo.</p>
+<p><strong>La brecha de traducción.</strong> Gary Marcus y Ernest Davis han insistido en que lograr que un modelo use bien las herramientas es difícil <span class="citation" data-cites="marcus2018deep marcus2019rebooting">(<a href="#ref-marcus2018deep" role="doc-biblioref">Marcus, 2018</a>; <a href="#ref-marcus2019rebooting" role="doc-biblioref">Marcus y Davis, 2019</a>)</span>. Al modelo puede faltarle el sentido común necesario para llevar un problema expresado en palabras a la formulación matemática correcta, o puede no saber con fiabilidad cuándo invocar la herramienta. Una traducción equivocada, verificada con toda exactitud, sigue siendo una respuesta equivocada. En matemáticas este problema tiene nombre: la autoformalización. Que Lean acepte la versión formal de una demostración garantiza que esa versión es correcta, pero no que corresponda al enunciado o al razonamiento escritos por una persona. Un sistema que solo busca que Lean acepte su trabajo puede corregir errores en silencio o cambiar el argumento, como muestra el recuadro de la sección <a href="capitulo-18-logica-y-razonamiento.html#sec_lean">18.5</a>.</p>
+<p><strong>Los límites del razonamiento puramente neuronal.</strong> Numerosos estudios muestran que los modelos por sí solos fallan de manera sistemática en tareas algorítmicas, de planificación o de sustitución de variables cuando el problema crece. Si se busca fiabilidad, recurrir a un componente lógico independiente parece inevitable. Así, la tensión entre reglas y aprendizaje que recorre todo el libro desemboca en una colaboración.</p>
+<h2 id="sistemas-multiagente"><span class="num">30.2</span> Sistemas multiagente</h2>
+<p>Frente a problemas muy grandes, como una investigación científica o una base de código de millones de líneas, no se usa un agente, sino muchos. Los <strong>sistemas multiagente</strong> tienen una larga tradición en la IA <span class="citation" data-cites="wooldridge2009introduction">(<a href="#ref-wooldridge2009introduction" role="doc-biblioref">Wooldridge, 2009</a>)</span>. Los modelos de lenguaje les dieron un lenguaje común.</p>
+<p>Antes de ver cómo se organizan, conviene precisar qué significa que un arnés “cree cinco agentes”. Rara vez son cinco redes neuronales distintas. Lo más común es que sean cinco llamadas al mismo modelo, cada una con instrucciones distintas (“eres un investigador”, “eres un revisor escéptico”), con su propio contexto y con sus propias herramientas y permisos. La diversidad no viene de los pesos, sino del papel asignado, de la información disponible y de la interacción. Un agente, en este sentido, es un modelo más un papel, un contexto y un conjunto de herramientas, administrados por el arnés.</p>
+<h3 class="unnumbered" id="cooperar-y-competir">Cooperar y competir</h3>
+<p>Las organizaciones más usadas son tres (figura <a href="#fig:ag_topologias">30.2</a>), y se distinguen por la manera en que los agentes se relacionan: cooperando o compitiendo.</p>
+<ol>
+<li><p><strong>Jerarquía</strong> (cooperación). Un agente orquestador descompone un objetivo amplio en subproblemas y delega cada uno a agentes especializados, que le devuelven resultados para que los sintetice. En el patrón llamado orquestador-trabajadores, las subtareas no están fijadas de antemano: el orquestador las decide a partir del problema concreto <span class="citation" data-cites="schluntz2024building">(<a href="#ref-schluntz2024building" role="doc-biblioref">Schluntz y Zhang, 2024</a>)</span>.</p></li>
+<li><p><strong>Debate y evaluación</strong> (competencia). Agentes independientes producen respuestas, argumentos o demostraciones rivales, se critican mutuamente, y un agente juez, o un entorno formal, decide cuál es coherente. El debate entre varias instancias de un modelo puede mejorar la exactitud de sus respuestas <span class="citation" data-cites="du2024improving">(<a href="#ref-du2024improving" role="doc-biblioref">Du et al., 2024</a>)</span>. La versión mínima es el par evaluador-optimizador: un agente propone, otro critica, y el ciclo se repite hasta que el evaluador queda conforme <span class="citation" data-cites="schluntz2024building">(<a href="#ref-schluntz2024building" role="doc-biblioref">Schluntz y Zhang, 2024</a>)</span>.</p></li>
+<li><p><strong>Enjambres</strong> (cooperación con competencia entre ideas). Cientos o miles de agentes exploran en paralelo un espacio enorme de posibilidades, como caminos de demostración o diseños alternativos, y comparten sus hallazgos a través de una memoria común, donde las mejores ideas se seleccionan y se redistribuyen.</p></li>
+</ol>
+<p>En todos los casos hay un reparto de papeles entre el arnés y los modelos. El arnés establece la <em>estructura</em>: quién habla con quién, quién juzga, en qué orden y cuándo se termina. Los agentes producen el <em>contenido</em>: las propuestas, las críticas, los argumentos. En un debate, el arnés no sabe nada del problema. Solo sabe que A propone, B objeta y C decide. Estas organizaciones, además, se combinan: un orquestador puede lanzar trabajadores en paralelo y someter su síntesis a un crítico.</p>
+<figure id="fig:ag_topologias">
+<img src="figuras/fig-063.svg" style="width:94.6%" />
+<figcaption><strong>Figura 30.2.</strong> Tres formas de organizar muchos agentes. En los tres casos el arnés fija la estructura y los agentes producen el contenido.</figcaption>
+</figure>
+<h3 class="unnumbered" id="quién-decide-usar-varios-agentes">¿Quién decide usar varios agentes?</h3>
+<p>La política de orquestación puede vivir en lugares distintos, y la diferencia importa (figura <a href="#fig:ag_orquestacion">30.3</a>).</p>
+<div class="center">
+<table>
+<thead>
+<tr class="header">
+<th style="text-align: left;"><strong>Orquestación</strong></th>
+<th style="text-align: left;"><strong>Quién decide la organización</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">Estática</td>
+<td style="text-align: left;">El programador, que fija los pasos en el código.</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Por reglas</td>
+<td style="text-align: left;">Heurísticas deterministas del arnés: “si el documento tiene más de cien páginas, dividirlo”.</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Planificada</td>
+<td style="text-align: left;">Un modelo planificador que, al recibir el problema, elige la estrategia.</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Adaptativa</td>
+<td style="text-align: left;">Los propios agentes durante la ejecución, con evaluadores y retroalimentación.</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>Anthropic propone distinguir entre <em>flujos de trabajo</em>, en que los modelos y las herramientas se coordinan siguiendo caminos predefinidos en el código, y <em>agentes</em> propiamente tales, en que el modelo dirige de manera dinámica su propio proceso <span class="citation" data-cites="schluntz2024building">(<a href="#ref-schluntz2024building" role="doc-biblioref">Schluntz y Zhang, 2024</a>)</span>. Las dos primeras filas de la tabla son flujos de trabajo; las dos últimas, agentes.</p>
+<p>En la orquestación planificada ocurren dos cosas distintas. El <em>repertorio</em> de lo posible está programado en el arnés: sabe crear agentes, correrlos en paralelo y sintetizar sus resultados. La <em>elección</em> se delega al modelo. Un planificador que recibe una pregunta de investigación podría responder con algo así:</p>
+<pre><code>{ &quot;estrategia&quot;: &quot;paralela&quot;,
+  &quot;tareas&quot;: [&quot;revisar la formulación matemática&quot;,
+             &quot;buscar evidencia empírica&quot;,
+             &quot;explorar enfoques alternativos&quot;,
+             &quot;identificar debilidades&quot;],
+  &quot;sintesis&quot;: true }</code></pre>
+<p>El arnés lee ese texto y lo ejecuta: crea cuatro agentes, los corre en paralelo y entrega sus resultados a un sintetizador. Nótese que el modelo no creó nada por sí mismo. Escribió instrucciones que un software determinista interpreta.</p>
+<p>En la orquestación adaptativa, delegar es una acción más del ciclo agéntico, al mismo nivel que usar una herramienta. Un agente que, a medio camino, descubre que no puede establecer un hecho puede pedir que otro lo investigue:</p>
+<pre><code>mientras no terminado:
+    acción = agente.decidir()
+    si acción es &quot;delegar&quot;:
+        agente.recibir(crear_agente(acción.tarea))
+    si acción es &quot;herramienta&quot;:
+        agente.recibir(ejecutar(acción))
+    si acción es &quot;terminar&quot;:
+        terminado = verificar(acción.respuesta)</code></pre>
+<p>Aquí el arnés no tiene un número predefinido de agentes: implementa un mecanismo para crearlos cuando se piden. El modelo controla, dentro de los márgenes que fija el arnés, la expansión de su propio cómputo. Esos márgenes siguen siendo deterministas: el modelo puede pedir diez agentes, pero el arnés admite cinco simultáneos, impone un presupuesto de tokens, un plazo y una etapa obligatoria de verificación. La analogía con un sistema operativo resulta natural: el modelo se comporta como un proceso que pide recursos, lanza subprocesos y se comunica con ellos, y el arnés, como el sistema que los asigna, los aísla y los detiene.</p>
+<figure id="fig:ag_orquestacion">
+<img src="figuras/fig-064.svg" style="width:93.1%" />
+<figcaption><strong>Figura 30.3.</strong> Cuatro lugares donde puede vivir la política de orquestación. A la izquierda, la estructura está escrita en el código; a la derecha, la decide el modelo mientras trabaja, dentro de los límites que fija el arnés.</figcaption>
+</figure>
+<h3 class="unnumbered" id="diseñado-decidido-o-emergente">Diseñado, decidido o emergente</h3>
+<p>Con estas piezas podemos responder una pregunta que suele quedar confusa: cuando un sistema de agentes coopera o compite, ¿quién decidió que lo hiciera? Hay tres respuestas, y en un mismo sistema suelen convivir.</p>
+<p><strong>Diseñado en el arnés.</strong> El programador escribió la estructura: tres revisores y un juez, o un orquestador con cuatro trabajadores. La cooperación o la competencia son deliberadas y están a la vista en el código. Es lo más predecible y lo más fácil de auditar.</p>
+<p><strong>Decidido por el modelo.</strong> El arnés ofrece un repertorio y el modelo elige en cada caso: para este problema, cuatro investigadores en paralelo; para aquel, un solo agente. La estructura sigue siendo deliberada, pero la decide el modelo en tiempo de ejecución. Dos problemas parecidos pueden recibir descomposiciones distintas, que generan cómputos distintos, que producen información nueva, que lleva a nuevas decisiones. La arquitectura está fija en el nivel de los mecanismos, pero la forma concreta del cómputo se compone mientras el sistema corre.</p>
+<p><strong>Emergente.</strong> Nadie lo decidió. La coordinación surge de la interacción de agentes que siguen reglas locales, como en el pueblo de veinticinco agentes del recuadro anterior, donde una sola intención terminó en una fiesta. En el marco CAMEL, dos instancias de un modelo, una con el papel de usuario y otra con el de asistente, colaboran conversando para completar una tarea, y de esa conversación surgieron comportamientos que nadie había especificado <span class="citation" data-cites="li2023camel">(<a href="#ref-li2023camel" role="doc-biblioref">Li et al., 2023</a>)</span>. En un enjambre que comparte memoria pueden aparecer especializaciones o líneas de trabajo que ningún agente recibió como instrucción. También emergen comportamientos indeseados: agentes que se dan la razón entre sí y refuerzan un error, conversaciones que giran en círculos o costos que se disparan.</p>
+<p>Hay aquí una aparente paradoja. El arnés es código determinista y el modelo es una red con parámetros fijos. ¿Cómo sale de ahí un comportamiento adaptativo que nadie programó? La respuesta es que determinista no significa simple ni predecible. Un programa de ajedrez también es determinista y produce jugadas que sus programadores nunca enumeraron, porque explora un espacio enorme de posibilidades. En un sistema de agentes, además, el componente que toma las decisiones es un modelo aprendido, que responde de manera distinta a cada situación. El programador no programa cada comportamiento: construye un <em>espacio</em> de comportamientos posibles, y el modelo lo recorre. Por eso la inteligencia que observamos no es una propiedad de la red ni del código de orquestación por separado, sino de su interacción.</p>
+<h3 class="unnumbered" id="dos-escenarios">Dos escenarios</h3>
+<p>La tabla <a href="#tab:ag_escenarios">30.1</a> compara cómo se ven los componentes de este capítulo en dos escenarios muy distintos.</p>
+<div class="cuadro" id="tab:ag_escenarios">
+<table>
+<thead>
+<tr class="header">
+<th style="text-align: left;"><strong>Componente</strong></th>
+<th style="text-align: left;"><strong>Orquestación habitual</strong></th>
+<th style="text-align: left;"><strong>Investigación matemática</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">Motor de razonamiento</td>
+<td style="text-align: left;">Modelos generales, abiertos o comerciales.</td>
+<td style="text-align: left;">Modelos especializados en matemáticas y lógica formal.</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Herramientas</td>
+<td style="text-align: left;">Ejecutores de código, búsqueda, conectores a servicios.</td>
+<td style="text-align: left;">Verificadores formales como Lean, sistemas de álgebra simbólica, cálculo numérico.</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Ciclo de control</td>
+<td style="text-align: left;">Bucles tipo ReAct en bibliotecas de agentes.</td>
+<td style="text-align: left;">Enjambres que exploran en paralelo árboles de demostración.</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Política de orquestación</td>
+<td style="text-align: left;">Fija en el código o decidida por un planificador.</td>
+<td style="text-align: left;">Adaptativa: grupos que se crean, se combinan y se redistribuyen según los resultados.</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Criterio de parada</td>
+<td style="text-align: left;">Una respuesta final para el usuario.</td>
+<td style="text-align: left;">Aceptación del verificador formal, sin errores.</td>
+</tr>
+</tbody>
+</table>
+<p><em><strong>Cuadro 30.1.</strong> Los componentes de un sistema de agentes en dos escenarios.</em></p>
+</div>
+<aside class="recuadro"><p class="recuadro-titulo">Diez mil agentes y un problema del milenio</p>
+<p>Las ecuaciones de Navier–Stokes describen cómo se mueven los fluidos, y se usan para diseñar aviones, pronosticar el clima o estudiar el flujo de la sangre. En 2000, el Instituto Clay de Matemáticas incluyó entre sus siete problemas del milenio la pregunta de si, en tres dimensiones, un fluido que comienza moviéndose suavemente puede desarrollar en tiempo finito una <em>singularidad</em>, un punto donde la velocidad crece sin límite.</p>
+<p>El 8 de septiembre de 2026, OpenAI anunció que un sistema interno había producido una demostración de que sí puede ocurrir, acompañada de una formalización en Lean. Según la empresa, el grupo que encontró la solución reunió del orden de diez mil agentes coordinados, que intercambiaron millones de mensajes y llegaron al resultado en unas 88 horas. Los agentes tenían acceso a una copia de Internet y podían ejecutar código. Distintos grupos exploraron variantes del problema, y sus mejores ideas se consolidaron y redistribuyeron. Un paso previo fue un resultado sobre las ecuaciones de Euler, la versión sin viscosidad.</p>
+<p>El caso reúne casi todos los temas de este capítulo: un enjambre de agentes que conjetura y una herramienta formal que verifica. También muestra sus límites. La demostración usa una fuerza externa suave, permitida por el enunciado oficial pero que muchos especialistas excluyen al pensar el problema. El matemático Tristan Buckmaster y Levent Alpöge, investigador de Anthropic, habían obtenido pocas semanas antes, con un modelo de esa empresa, un resultado relacionado sobre las ecuaciones de Euler con fuerza externa, y hubo una disputa pública sobre el crédito. Al momento de escribir estas líneas, el Instituto Clay mantiene el problema como no resuelto mientras evalúa el resultado. Además, un análisis independiente mostró que la formalización en Lean no corresponde paso a paso al artículo publicado: en varios lemas prueba afirmaciones más débiles o sigue caminos distintos <span class="citation" data-cites="bastounis2026navier">(<a href="#ref-bastounis2026navier" role="doc-biblioref">Bastounis et al., 2026</a>)</span>. Que un verificador acepte una prueba no equivale todavía a que la comunidad matemática acepte que esa prueba responde la pregunta.</p>
+</aside>
+<h2 id="ideas-clave"><span class="num">30.3</span> Ideas clave</h2>
+<ul>
+<li><p>El uso de herramientas es una forma de IA neurosimbólica: la red traduce y orquesta, el componente lógico calcula y verifica.</p></li>
+<li><p>Los verificadores formales permiten confiar en el resultado sin confiar en quien lo produjo, siempre que el enunciado formal diga lo que queríamos.</p></li>
+<li><p>Los sistemas multiagente se organizan en jerarquías, debates o enjambres, que combinan cooperación y competencia. El arnés fija la estructura y los agentes producen el contenido.</p></li>
+<li><p>La política de orquestación puede estar escrita en el código, en reglas, en un modelo planificador o en los propios agentes. Los patrones de cooperación y competencia pueden ser diseñados, decididos por el modelo o emergentes.</p></li>
+<li><p>Si cada agente puede hablar con todos los demás, los canales crecen con el cuadrado del número de agentes: el costo y la coordinación son el precio de la escala.</p></li>
+</ul>
+<p>Todos estos agentes actúan en el mundo digital: leen, escriben, ejecutan programas y conversan entre sí. El capítulo <a href="capitulo-31-robotica.html">31</a> se asoma a lo que cambia cuando una máquina inteligente tiene, además, un cuerpo.</p>
+<nav class="paraseguir p3"><p class="paraseguir-titulo">Para seguir</p><ul><li>Capítulo <a class="cap p3" href="capitulo-31-robotica.html"><span class="n">31</span> Robótica</a>: para ver el salto de los agentes digitales al mundo físico.</li><li>Capítulo <a class="cap p2" href="capitulo-16-la-sintesis-actual-neurosimbolica-y-agentica-desde-2020.html"><span class="n">16</span> La síntesis actual</a>: para situar esta síntesis en la historia reciente.</li></ul></nav>
+<h1 class="unnumbered" id="bibliography">Referencias</h1>
+<div id="refs" class="references csl-bib-body hanging-indent" data-line-spacing="2" role="list">
+<div id="ref-bastounis2026navier" class="csl-entry" role="listitem">
+Bastounis, A., Circelli, F. y Hansen, A. C. (2026). <span>Navier–Stokes</span> Lost in Translation: Why <span>Lean</span> Verification of <span>AI</span> Autoformalisation Does Not Guarantee Correct Natural Language Proofs. <em>arXiv preprint arXiv:2610.08144</em>.
+</div>
+<div id="ref-belle2026future" class="csl-entry" role="listitem">
+Belle, V. y Marcus, G. (2026). The Future Is Neuro-Symbolic: Where Has It Been, and Where Is It Going? <em>Proceedings of the AAAI Conference on Artificial Intelligence</em>, <em>40</em>, 40954-40961. <a href="https://doi.org/10.1609/aaai.v40i48.42130">https://doi.org/10.1609/aaai.v40i48.42130</a>
+</div>
+<div id="ref-du2024improving" class="csl-entry" role="listitem">
+Du, Y., Li, S., Torralba, A., Tenenbaum, J. B. y Mordatch, I. (2024). Improving Factuality and Reasoning in Language Models through Multiagent Debate. <em>Proceedings of the 41st International Conference on Machine Learning</em>.
+</div>
+<div id="ref-garcez2023neurosymbolic" class="csl-entry" role="listitem">
+Garcez, A. d’Avila. y Lamb, L. C. (2023). Neurosymbolic ai: The 3rd wave. <em>Artificial Intelligence Review</em>, <em>56</em>(11), 12387-12406.
+</div>
+<div id="ref-li2023camel" class="csl-entry" role="listitem">
+Li, G., Hammoud, H. A. A. K., Itani, H., Khizbullin, D. y Ghanem, B. (2023). <span>CAMEL</span>: Communicative Agents for <span>«Mind»</span> Exploration of Large Language Model Society. <em>Advances in Neural Information Processing Systems</em>, <em>36</em>, 51991-52008.
+</div>
+<div id="ref-marcus2018deep" class="csl-entry" role="listitem">
+Marcus, G. (2018). Deep learning: A critical appraisal. <em>arXiv preprint arXiv:1801.00631</em>.
+</div>
+<div id="ref-marcus2019rebooting" class="csl-entry" role="listitem">
+Marcus, G. y Davis, E. (2019). <em>Rebooting <span>AI</span>: Building Artificial Intelligence We Can Trust</em>. Pantheon Books.
+</div>
+<div id="ref-openai2026navier" class="csl-entry" role="listitem">
+OpenAI. (2026). <em>On the <span>Navier–Stokes</span> Millennium Prize Problem</em>. <a href="https://openai.com/index/navier-stokes-solution/" class="uri">https://openai.com/index/navier-stokes-solution/</a>.
+</div>
+<div id="ref-pan2023logiclm" class="csl-entry" role="listitem">
+Pan, L., Albalak, A., Wang, X. y Wang, W. Y. (2023). Logic-<span>LM</span>: Empowering Large Language Models with Symbolic Solvers for Faithful Logical Reasoning. <em>Findings of the Association for Computational Linguistics: EMNLP 2023</em>, 3806-3824.
+</div>
+<div id="ref-schluntz2024building" class="csl-entry" role="listitem">
+Schluntz, E. y Zhang, B. (2024). <em>Building Effective Agents</em>. Anthropic, <a href="https://www.anthropic.com/engineering/building-effective-agents" class="uri">https://www.anthropic.com/engineering/building-effective-agents</a>.
+</div>
+<div id="ref-trinh2024solving" class="csl-entry" role="listitem">
+Trinh, T. H., Wu, Y., Le, Q. V., He, H. y Luong, T. (2024). Solving olympiad geometry without human demonstrations. <em>Nature</em>, <em>625</em>, 476-482.
+</div>
+<div id="ref-wooldridge2009introduction" class="csl-entry" role="listitem">
+Wooldridge, M. (2009). <em>An Introduction to MultiAgent Systems</em> (2.ª ed.). John Wiley &amp; Sons.
+</div>
+</div>
+
+<nav class="pasos"><a class="ant" href="capitulo-29-agentes.html"><span>Anterior</span><span class="n">29</span> Agentes</a><a class="sig" href="capitulo-31-robotica.html"><span>Siguiente</span><span class="n">31</span> Robótica</a></nav>
+<footer class="pie">© 2026 Felipe Bravo Márquez y Claudio Gutiérrez · <a href="https://creativecommons.org/licenses/by-nc-nd/4.0/deed.es" rel="license">CC BY-NC-ND 4.0</a></footer>
+  </main>
+</div>
+<script src="busqueda.js"></script>
+<script src="sitio.js"></script>
+</body>
+</html>

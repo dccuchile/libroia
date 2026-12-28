@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lógica y Razonamiento · Summa Machinarum Intellegentium</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/source-serif-4@5/index.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/source-serif-4@5/400-italic.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/source-sans-3@5/index.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/source-sans-3@5/600.css">
+<link rel="stylesheet" href="estilo.css">
+<script>window.MathJax = { tex: { inlineMath: [['\\(', '\\)']] } };</script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js"></script>
+</head>
+<body>
+<header class="barra">
+  <button class="boton-menu" aria-label="Abrir el índice" onclick="document.body.classList.toggle('menu-abierto')">☰</button>
+  <a class="marca" href="index.html">Summa Machinarum Intellegentium</a>
+  <div class="buscar"><input id="buscar" type="search" placeholder="Buscar en el libro" autocomplete="off"><div id="resultados"></div></div>
+  <a class="descargar" href="SummaMachinarumIntellegentium.pdf" download>PDF</a>
+</header>
+<div class="marco">
+  <aside class="indice-lateral"><ul><li class=""><a href="index.html">Portada</a></li><li class=""><a href="capitulo-01-introduccion.html"><span class="n">1</span> Introducción</a></li><li class="parte"><a class="" href="parte-1-tipos-de-maquinas.html">Parte I · Tipos de Máquinas</a><ul><li class=""><a href="capitulo-02-maquinas-logicas.html"><span class="n">2</span> Máquinas Lógicas</a></li><li class=""><a href="capitulo-03-maquinas-predictivas.html"><span class="n">3</span> Máquinas Predictivas</a></li><li class=""><a href="capitulo-04-maquinas-generativas.html"><span class="n">4</span> Máquinas Generativas</a></li><li class=""><a href="capitulo-05-maquinas-agenticas.html"><span class="n">5</span> Máquinas Agénticas</a></li><li class=""><a href="capitulo-06-maquinas-encarnadas.html"><span class="n">6</span> Máquinas Encarnadas</a></li></ul></li><li class="parte"><a class="" href="parte-2-evolucion-de-las-maquinas.html">Parte II · Evolución de las Máquinas</a><ul><li class=""><a href="capitulo-07-origenes-alrededor-de-1950.html"><span class="n">7</span> Orígenes (alrededor de 1950)</a></li><li class=""><a href="capitulo-08-el-boom-cibernetico-19501970.html"><span class="n">8</span> El boom cibernético (1950–1970)</a></li><li class=""><a href="capitulo-09-computadores-digitales-19601980.html"><span class="n">9</span> Computadores digitales (1960–1980)</a></li><li class=""><a href="capitulo-10-la-ia-como-disciplina-exitos-y-fracasos-19701990.html"><span class="n">10</span> La IA como disciplina: éxitos y fracasos (1970–1990)</a></li><li class=""><a href="capitulo-11-otros-desarrollos-desde-abajo-y-al-margen-19601990.html"><span class="n">11</span> Otros desarrollos, “desde abajo y al margen” (1960–1990)</a></li><li class=""><a href="capitulo-12-disciplinas-vecinas-la-mente-el-lenguaje-y-la-decision-19501.html"><span class="n">12</span> Disciplinas vecinas: la mente, el lenguaje y la decisión (1950–1990)</a></li><li class=""><a href="capitulo-13-la-web-infraestructura-y-comunicaciones-19902005.html"><span class="n">13</span> La Web: infraestructura y comunicaciones (1990–2005)</a></li><li class=""><a href="capitulo-14-big-data-y-grandes-maquinas-20052015.html"><span class="n">14</span> Big Data y grandes máquinas (2005–2015)</a></li><li class=""><a href="capitulo-15-hacia-sistemas-de-inteligencia-general-las-redes-profundas-2.html"><span class="n">15</span> Hacia sistemas de inteligencia general: las redes profundas (2012–2022)</a></li><li class=""><a href="capitulo-16-la-sintesis-actual-neurosimbolica-y-agentica-desde-2020.html"><span class="n">16</span> La síntesis actual: neurosimbólica y agéntica (desde 2020)</a></li><li class=""><a href="capitulo-17-infancia-adolescencia-y-madurez-de-la-ia.html"><span class="n">17</span> Infancia, adolescencia y madurez (?) de la IA</a></li></ul></li><li class="parte"><a class="" href="parte-3-anatomia-y-fisiologia-de-las-maquinas.html">Parte III · Anatomía y Fisiología de las Máquinas</a><ul><li class="actual"><a href="capitulo-18-logica-y-razonamiento.html"><span class="n">18</span> Lógica y Razonamiento</a></li><li class=""><a href="capitulo-19-busqueda-y-planificacion.html"><span class="n">19</span> Búsqueda y Planificación</a></li><li class=""><a href="capitulo-20-incertidumbre-y-causalidad.html"><span class="n">20</span> Incertidumbre y Causalidad</a></li><li class=""><a href="capitulo-21-aprendizaje-de-maquinas.html"><span class="n">21</span> Aprendizaje de Máquinas</a></li><li class=""><a href="capitulo-22-redes-neuronales-clasicas.html"><span class="n">22</span> Redes Neuronales Clásicas</a></li><li class=""><a href="capitulo-23-redes-neuronales-profundas.html"><span class="n">23</span> Redes Neuronales Profundas</a></li><li class=""><a href="capitulo-24-representacion.html"><span class="n">24</span> Representación</a></li><li class=""><a href="capitulo-25-aprendizaje-por-refuerzo.html"><span class="n">25</span> Aprendizaje por Refuerzo</a></li><li class=""><a href="capitulo-26-lenguaje.html"><span class="n">26</span> Lenguaje</a></li><li class=""><a href="capitulo-27-el-transformer.html"><span class="n">27</span> El Transformer</a></li><li class=""><a href="capitulo-28-vision.html"><span class="n">28</span> Visión</a></li><li class=""><a href="capitulo-29-agentes.html"><span class="n">29</span> Agentes</a></li><li class=""><a href="capitulo-30-agentes-neurosimbolicos-y-sistemas-multiagente.html"><span class="n">30</span> Agentes Neurosimbólicos y Sistemas Multiagente</a></li><li class=""><a href="capitulo-31-robotica.html"><span class="n">31</span> Robótica</a></li><li class=""><a href="capitulo-32-tendencias.html"><span class="n">32</span> Tendencias</a></li></ul></li><li class="parte"><a class="" href="parte-4-domesticacion-de-las-maquinas.html">Parte IV · Domesticación de las Máquinas</a><ul><li class=""><a href="capitulo-33-interpretabilidad.html"><span class="n">33</span> Interpretabilidad</a></li><li class=""><a href="capitulo-34-alineamiento.html"><span class="n">34</span> Alineamiento</a></li><li class=""><a href="capitulo-35-seguridad.html"><span class="n">35</span> Seguridad</a></li><li class=""><a href="capitulo-36-etica-y-equidad.html"><span class="n">36</span> Ética y Equidad</a></li></ul></li><li class="parte"><a class="" href="parte-5-maquinas-y-sociedad.html">Parte V · Máquinas y Sociedad</a><ul><li class=""><a href="capitulo-37-lo-artificial-y-lo-humano.html"><span class="n">37</span> Lo Artificial y lo Humano</a></li><li class=""><a href="capitulo-38-la-ia-en-la-sociedad.html"><span class="n">38</span> La IA en la Sociedad</a></li><li class=""><a href="capitulo-39-horizontes.html"><span class="n">39</span> Horizontes</a></li></ul></li><li class=""><a href="cierre.html">Cierre</a></li><li class=""><a href="glosario.html">Glosario</a></li><li class=""><a href="autores.html">Sobre los autores</a></li></ul></aside>
+  <main class="contenido">
+<header class="cabeza-cap"><p class="rotulo">Capítulo 18</p><h1>Lógica y Razonamiento</h1></header><aside class="ficha p3"><p class="ficha-titulo">Para leer este capítulo</p><dl><dt>la pregunta</dt><dd><em>¿Cómo representa una máquina lo que sabe, y cómo deduce lo que no está escrito?</em></dd><dt>antes</dt><dd><a class="cap p1" href="capitulo-02-maquinas-logicas.html"><span class="n">2</span> Máquinas lógicas</a></dd><dt>requiere</dt><dd><span class="icono">∀</span> lógica formal&emsp;<span class="icono">≡</span> algoritmos<br><span class="nota">La sección sobre complejidad computacional puede recorrerse por encima.</span></dd></dl></aside>
+<p>En el capítulo <a href="capitulo-02-maquinas-logicas.html">2</a> conocimos las máquinas lógicas desde fuera: máquinas que guardan hechos y reglas, y que deducen conclusiones que nadie les entregó directamente. Aquí las abrimos. Queremos entender con precisión qué significa <em>representar</em> conocimiento, qué quiere decir que una conclusión <em>se siga</em> de lo que sabemos, y qué procedimientos permiten a una máquina encontrar esas conclusiones.</p>
+<p>Esta es una de las grandes tradiciones de la inteligencia artificial: la <strong>representación del conocimiento y el razonamiento</strong> <span class="citation" data-cites="brachman2004knowledge">(<a href="#ref-brachman2004knowledge" role="doc-biblioref">Brachman y Levesque, 2004</a>)</span>. Su herramienta fundamental es la lógica. Su pregunta central sigue vigente incluso en la era de las redes neuronales: <strong>qué sabe un sistema, y qué conclusiones puede obtener legítimamente a partir de ello</strong>.</p>
+<h2 id="lógica-y-computación"><span class="num">18.1</span> Lógica y computación</h2>
+<p>La lógica (simbólica, formal, matemática) es la disciplina que trata de la formalización del razonamiento. Su etapa clásica culmina con el famoso teorema de incompletitud de Gödel <span class="citation" data-cites="godel1931formal">(<a href="#ref-godel1931formal" role="doc-biblioref">1931</a>)</span>, que muestra que el ideal de conseguir un sistema formal, capaz de expresar la aritmética, que sea a la vez consistente y completo es imposible. Para demostrar ese teorema, Gödel usa una familia de funciones, las funciones recursivas, que luego se mostraría que representan todo lo que se puede computar constructivamente. Turing <span class="citation" data-cites="turing1936computable">(<a href="#ref-turing1936computable" role="doc-biblioref">1936</a>)</span> lo expresa de manera muy clara: es todo lo que se puede construir “mecánicamente”, esto es, mediante sistemas en que cada uno de los pasos está absolutamente definido de antemano.</p>
+<p>Nacía así el puente de la lógica a la computación. La lógica le proveyó a la computación herramientas fundamentales para desarrollarse como disciplina:</p>
+<ul>
+<li><p>el modelo de la <strong>semántica formal</strong> de los lenguajes, que define formalmente lo que “significa” cada símbolo y cada fórmula. La semántica dice <em>qué</em> significa que una conclusión se siga de otra información; la inferencia dice <em>cómo</em> encontrarla. Esa es una de las conexiones más profundas entre lógica y computación;</p></li>
+<li><p>las herramientas para saber qué se puede y qué no se puede computar con estos sistemas “mecánicos” que son los computadores;</p></li>
+<li><p>las bases para el análisis de los costos de la computación, que retomaremos más adelante en este capítulo.</p></li>
+</ul>
+<h5 id="conocimiento-explícito-e-implícito.">Conocimiento explícito e implícito.</h5>
+<p>Una colección de hechos y reglas forma una <strong>base de conocimiento</strong> (<em>knowledge base</em>, KB). La distinción clave es entre lo que está <em>almacenado</em> y lo que está <em>implícito</em>. La base puede no contener la afirmación “Cachupín es un animal”, pero si sabe que Cachupín es un perro y que todo perro es un animal, esa conclusión ya está contenida en ella. El razonamiento es el proceso que la hace visible.</p>
+<h2 id="representación-del-conocimiento"><span class="num">18.2</span> Representación del conocimiento</h2>
+<p>Representar no es simplemente almacenar. Una buena representación no solo indica <em>qué</em> inferencias son válidas, sino que ayuda a decidir <em>cuáles conviene hacer</em>.</p>
+<p>Allen Newell propuso distinguir dos niveles de análisis. En el <strong>nivel del conocimiento</strong> miramos al sistema como un agente con objetivos y conocimientos, y nos preguntamos qué puede concluir. En el <strong>nivel del símbolo</strong> miramos cómo está implementado: estructuras de datos, índices, algoritmos de búsqueda. Dos sistemas pueden saber lo mismo y estar construidos de forma muy distinta, o usar la misma representación y comportarse distinto por sus algoritmos.</p>
+<p>Davis, Shrobe y Szolovits resumieron los papeles de una representación en cinco funciones. Es un <strong>sustituto</strong> interno del mundo, que permite razonar sobre una puerta sin abrirla. Establece <strong>compromisos ontológicos</strong>. Incorpora una <strong>teoría parcial del razonamiento</strong>. Es un <strong>medio para calcular</strong> de forma eficiente. Y es un <strong>medio de comunicación</strong>: una regla como “todo perro es un animal” puede ser leída, auditada y discutida por personas. Esta última propiedad permite preguntar no solo qué respondió el sistema, sino <em>por qué</em>.</p>
+<h5 id="la-hipótesis-de-la-representación.">La hipótesis de la representación.</h5>
+<p>Brian Smith formuló de manera influyente la llamada <strong>hipótesis de representación del conocimiento</strong>: un sistema inteligente puede contener estructuras simbólicas que representan proposiciones acerca del mundo, y esas estructuras cumplen un papel causal en su comportamiento.</p>
+<p>Esto marca una diferencia con una visión puramente conductual. Un sistema puede responder correctamente porque aprendió una asociación entre entradas y salidas, como hacen las máquinas predictivas del capítulo <a href="capitulo-21-aprendizaje-de-maquinas.html">21</a>. Otro puede dar la misma respuesta porque mantiene una representación explícita, por ejemplo que todo perro es un animal, y la usa para inferir. La respuesta coincide; la naturaleza de la computación no.</p>
+<h5 id="redes-semánticas-y-ontologías.">Redes semánticas y ontologías.</h5>
+<p>Estas ideas son la base de las <strong>ontologías</strong> modernas, que especifican los conceptos de un dominio, sus relaciones y sus restricciones. Una taxonomía dice que un perro es un mamífero y un mamífero un animal. Una ontología puede decir además que una persona <em>estudia en</em> una universidad, y que esa relación solo vale entre personas e instituciones. El lenguaje OWL y la Web Semántica se construyeron sobre esta tradición <span class="citation" data-cites="mcguinness2004owl BernersLee2001SemanticWeb">(<a href="#ref-BernersLee2001SemanticWeb" role="doc-biblioref">Berners-Lee et al., 2001</a>; <a href="#ref-mcguinness2004owl" role="doc-biblioref">McGuinness y Harmelen, 2004</a>)</span>.</p>
+<figure id="fig:log_ontologia">
+<img src="figuras/fig-015.svg" style="width:70.7%" />
+<figcaption><strong>Figura 18.1.</strong> Una ontología combina una jerarquía de conceptos con relaciones entre ellos.</figcaption>
+</figure>
+<aside class="recuadro"><p class="recuadro-titulo">Cyc y WordNet: dos ontologías icónicas</p>
+<p><strong>Cyc</strong> <span class="citation" data-cites="lenat1990cyc">(<a href="#ref-lenat1990cyc" role="doc-biblioref">Lenat et al., 1990</a>)</span>, iniciado por Douglas Lenat en 1984, quiso escribir a mano el sentido común. Si oímos “Juan dejó caer el vaso”, sabemos sin pensarlo que el vaso probablemente está en el suelo, que pudo romperse y que Juan ya no lo sostiene. Cyc representó millones de afirmaciones de este tipo en un lenguaje formal.</p>
+<p><strong>WordNet</strong> organizó el vocabulario del inglés en <em>synsets</em>, conjuntos de palabras que expresan un mismo concepto, unidos por relaciones como la hiperonimia (perro es un tipo de animal) o la meronimia (una rueda es parte de un auto).</p>
+</aside>
+<p>Las <strong>lógicas de descripción</strong> buscaron un equilibrio entre expresividad y eficiencia, restringiendo deliberadamente el lenguaje para garantizar que el razonamiento sea computable <span class="citation" data-cites="brachman1989overview">(<a href="#ref-brachman1989overview" role="doc-biblioref">Brachman y Schmolze, 1989</a>)</span>. Separan dos tipos de conocimiento. La <strong>T-Box</strong> contiene la terminología, como <span class="math inline">\(\mathit{Perro} \sqsubseteq \mathit{Animal}\)</span> (“el concepto perro está incluido en el concepto animal”). La <strong>A-Box</strong> contiene afirmaciones sobre individuos, como <span class="math inline">\(\mathit{Perro}(\textit{Cachupín})\)</span>. De ambas se infiere <span class="math inline">\(\mathit{Animal}(\textit{Cachupín})\)</span>.</p>
+<h2 id="razonar-hacia-adelante-y-hacia-atrás"><span class="num">18.3</span> Razonar hacia adelante y hacia atrás</h2>
+<p>Hay dos maneras clásicas de usar reglas. En el <strong>encadenamiento hacia adelante</strong> partimos de los hechos y aplicamos reglas para generar hechos nuevos. De <span class="math inline">\(\mathit{Perro}(\textit{Cachupín})\)</span> y la regla “todo perro es un animal” obtenemos <span class="math inline">\(\mathit{Animal}(\textit{Cachupín})\)</span>. Si además “todo animal está vivo”, seguimos hasta <span class="math inline">\(\mathit{Vivo}(\textit{Cachupín})\)</span>. El proceso avanza de los datos a sus consecuencias.</p>
+<p>En el <strong>encadenamiento hacia atrás</strong> partimos de una pregunta. Para saber si se cumple <span class="math inline">\(\mathit{Vivo}(\textit{Cachupín})\)</span>, buscamos una regla que concluya eso. Esa regla nos pide demostrar <span class="math inline">\(\mathit{Animal}(\textit{Cachupín})\)</span>, y otra regla nos pide a su vez <span class="math inline">\(\mathit{Perro}(\textit{Cachupín})\)</span>, que es un hecho. El razonamiento retrocede desde el objetivo hacia lo que lo justifica.</p>
+<figure id="fig:log_encadenamiento">
+<img src="figuras/fig-016.svg" style="width:100.0%" />
+<figcaption><strong>Figura 18.2.</strong> Encadenamiento hacia adelante (de los datos a las conclusiones) y hacia atrás (del objetivo a las condiciones que lo justifican).</figcaption>
+</figure>
+<p>El lenguaje Prolog <span class="citation" data-cites="ColmerauerRoussel1996">(<a href="#ref-ColmerauerRoussel1996" role="doc-biblioref">Colmerauer y Roussel, 1996</a>)</span> popularizó el segundo estilo como forma de programar: se declaran hechos y reglas, y una consulta se resuelve buscando hacia atrás. Los <strong>sistemas expertos</strong> de las décadas de 1970 y 1980, como MYCIN para orientar el diagnóstico de infecciones <span class="citation" data-cites="shortliffe1974rule">(<a href="#ref-shortliffe1974rule" role="doc-biblioref">Shortliffe, 1974</a>)</span>, combinaron cientos de reglas obtenidas de especialistas con motores de inferencia de este tipo, y además podían explicar qué reglas habían usado.</p>
+<h2 id="complejidad-computacional"><span class="num">18.4</span> Complejidad computacional</h2>
+<p>En los inicios de la IA, el objetivo era encontrar soluciones exactas y óptimas mediante lógica formal, búsqueda en grafos y deducción. Pronto apareció una pregunta que no era de lógica, sino de computación: no basta con saber que una conclusión se sigue de las premisas. Hay que poder encontrarla antes de que termine el universo.</p>
+<p>Conviene precisar qué significa esto. Un problema se considera <strong>tratable</strong> si existe un algoritmo cuyo tiempo crece de manera polinomial con el tamaño del problema: duplicar el tamaño multiplica el trabajo por una cantidad fija, como cuatro u ocho. Es la clase que se llama <span class="math inline">\(\mathbf{P}\)</span>. Si el tiempo crece de manera exponencial, cada elemento adicional duplica el trabajo, y el problema se vuelve imposible en la práctica mucho antes de lo que uno imaginaría. Entre ambos mundos está la clase <span class="math inline">\(\mathbf{NP}\)</span>: los problemas cuyas soluciones son fáciles de <em>verificar</em>, aunque, hasta donde sabemos, sean difíciles de <em>encontrar</em>. Un sudoku resuelto se comprueba en un minuto; resolverlo puede tomar mucho más. Si <span class="math inline">\(\mathbf{P}\)</span> y <span class="math inline">\(\mathbf{NP}\)</span> son o no la misma clase es una de las grandes preguntas abiertas de la matemática, y casi todos los especialistas creen que no lo son.</p>
+<p>La teoría de la complejidad computacional mostró que la mayoría de los problemas fundamentales de la IA son intratables en el peor de los casos:</p>
+<ul>
+<li><p><strong>Satisfacibilidad lógica (SAT).</strong> Determinar si existe una asignación de verdad que satisfaga una fórmula proposicional fue el primer problema demostrado <span class="math inline">\(\mathbf{NP}\)</span>-completo, por el teorema de Cook y Levin <span class="citation" data-cites="cook1971complexity">(<a href="#ref-cook1971complexity" role="doc-biblioref">Cook, 1971</a>)</span>. Como el razonamiento deductivo simbólico depende de resolver variantes de SAT, la inferencia lógica estricta no escala a problemas masivos.</p></li>
+<li><p><strong>Planificación automática.</strong> Encontrar una secuencia óptima de acciones para alcanzar una meta en mundos complejos, como el ajedrez generalizado a tableros de <span class="math inline">\(N \times N\)</span> o la logística robótica, suele pertenecer a clases de complejidad superiores, como <span class="math inline">\(\mathbf{PSPACE}\)</span>-completo o <span class="math inline">\(\mathbf{EXPTIME}\)</span>-completo.</p></li>
+<li><p><strong>Inferencia bayesiana exacta.</strong> Calcular la distribución de probabilidad posterior exacta en una red bayesiana general es un problema <span class="math inline">\(\mathbf{NP}\)</span>-difícil, lo que obligó a la IA probabilística a abandonar las soluciones exactas en favor de métodos de muestreo aproximado, como los de Monte Carlo.</p></li>
+</ul>
+<h5 id="compromisos.">Compromisos.</h5>
+<p>Dentro de la IA simbólica y la representación del conocimiento, la complejidad definió un dilema estructural: a mayor capacidad expresiva de un lenguaje formal, mayor es el costo computacional para razonar con él.</p>
+<p>La Lógica de Primer Orden permite expresar relaciones complejas del mundo real, pero es indecidible: no existe un algoritmo que garantice responder en tiempo finito si una afirmación se deduce de una base de conocimiento.</p>
+<p>Para resolver esto, la comunidad de IA desarrolló las lógicas descriptivas (<em>description logics</em>). Estas lógicas restringen intencionalmente el uso de cuantificadores y negaciones (que son los que producen los problemas en lógica de primer orden) para garantizar que los algoritmos de inferencia se mantengan dentro de límites de complejidad manejables (como <span class="math inline">\(\mathbf{P}\)</span> o decidibilidad en tiempo exponencial), sirviendo de base para los grafos de conocimiento y la Web Semántica.</p>
+<p>La misma mirada se aplicó después al aprendizaje: ¿cuántos ejemplos y cuántos pasos de cómputo hacen falta para aprender un concepto? Esa pregunta dio origen a la teoría del aprendizaje computacional, que veremos en el capítulo <a href="capitulo-21-aprendizaje-de-maquinas.html">21</a>.</p>
+<h2 id="razonamiento-automático"><span class="num">18.5</span> Razonamiento automático</h2>
+<p>De un sistema de razonamiento se espera que sea seguro (o sólido) y completo.</p>
+<ul>
+<li><p>un sistema es <strong>seguro</strong> si todo lo que deriva está implicado: nunca concluye algo injustificado;</p></li>
+<li><p>un sistema es <strong>completo</strong> si deriva todo lo que está implicado: no se le escapa ninguna conclusión válida.</p></li>
+</ul>
+<p>No es sencillo lograr ambas propiedades a la vez: depende de la lógica y del procedimiento de inferencia y, como vimos en la sección anterior, de los costos de computación que estemos dispuestos a pagar.</p>
+<h5 id="sec_lean">Asistentes de demostración: Lean.</h5>
+<p>Las demostraciones matemáticas pueden ser muy largas y proclives al error. Por ello, se ha desarrollado la idea de escribir las definiciones, los enunciados y las demostraciones en un lenguaje formal tan preciso que un programa pueda comprobar cada paso. Así funciona un <strong>asistente de demostración</strong>. La demostración de los cuatro colores fue verificada de este modo en 2005 <span class="citation" data-cites="gonthier2008formal">(<a href="#ref-gonthier2008formal" role="doc-biblioref">Gonthier, 2008</a>)</span>, y la de la conjetura de Kepler, en 2014 <span class="citation" data-cites="hales2017formal">(<a href="#ref-hales2017formal" role="doc-biblioref">Hales et al., 2017</a>)</span>.</p>
+<p>El asistente más usado hoy es <strong>Lean</strong>.</p>
+<p>Se asienta sobre las bases lógicas de asistentes de pruebas anteriores, como Coq (hoy renombrado Rocq). Su fundamento teórico es una variante del Cálculo de Construcciones Inductivas y la teoría de tipos dependientes. Bajo este formalismo lógico matemático, escribir una demostración es equivalente a escribir un programa informático, y verificar el teorema consiste simplemente en chequear que el programa compile correctamente. En ese sentido, Lean es, a la vez, un lenguaje de programación y un verificador. Alrededor de él, una comunidad de matemáticos construyó Mathlib, una biblioteca con cientos de miles de definiciones y teoremas ya verificados <span class="citation" data-cites="mathlib2020">(<a href="#ref-mathlib2020" role="doc-biblioref">The mathlib Community, 2020</a>)</span>. En 2022, por ejemplo, un equipo verificó en Lean un resultado reciente y muy técnico del matemático Peter Scholze, que él mismo había propuesto como desafío porque no estaba completamente seguro de su demostración.</p>
+<p>Así se vería en Lean el ejemplo de Cachupín de este capítulo:</p>
+<pre><code>axiom Ser : Type
+axiom Perro : Ser -&gt; Prop
+axiom Animal : Ser -&gt; Prop
+axiom regla : forall x, Perro x -&gt; Animal x
+axiom Cachupin : Ser
+axiom hecho : Perro Cachupin
+
+theorem cachupin_es_animal : Animal Cachupin :=
+  regla Cachupin hecho</code></pre>
+<p>Las primeras líneas declaran el vocabulario y la base de conocimiento: existen individuos, las propiedades de ser perro y de ser animal, la regla según la cual todo perro es un animal y el hecho de que Cachupín es un perro. Las dos últimas enuncian el teorema y dan su demostración: aplicar la regla a Cachupín y al hecho. Lean comprueba que las piezas encajan. Si intentáramos demostrar de la misma manera que Cachupín es un ave, lo rechazaría.</p>
+<p>Pasar las matemáticas escritas en lenguaje natural al lenguaje de Lean se llama formalizar, y cuando lo hace una IA se habla de <strong>autoformalización</strong>. Esa traducción es el eslabón más delicado de toda la cadena.</p>
+<aside class="recuadro"><p class="recuadro-titulo">Lean dice que sí, pero ¿a qué?</p>
+<p>En septiembre de 2026, OpenAI anunció una demostración de que las ecuaciones de Navier–Stokes pueden desarrollar singularidades, acompañada de una formalización en Lean que compilaba sin errores, el caso que contamos en el capítulo <a href="capitulo-30-agentes-neurosimbolicos-y-sistemas-multiagente.html">30</a>.</p>
+<p>Un mes después, un grupo de matemáticos comparó línea por línea el artículo y el código <span class="citation" data-cites="bastounis2026navier">(<a href="#ref-bastounis2026navier" role="doc-biblioref">Bastounis et al., 2026</a>)</span>. Encontraron que, en varios lemas, la versión en Lean demostraba afirmaciones más débiles que las del artículo. Su conclusión no es que el artículo esté equivocado, sino que la formalización no certifica el razonamiento escrito.</p>
+</aside>
+<p>Lean es hoy una pieza clave de los agentes neurosimbólicos de la sección <a href="capitulo-30-agentes-neurosimbolicos-y-sistemas-multiagente.html#sec_neurosimbolica">30.1</a>: la más confiable y, a la vez, la más delicada. Puede verificar demostraciones de enorme complejidad, pero no puede determinar si el humano, o quien le encargó la tarea, la especificó bien.</p>
+<p>Esta tensión entre expresividad y costo explica en parte por qué la historia de la IA alternó entre enfoques simbólicos y enfoques basados en aprendizaje. Los primeros van del conocimiento explícito a las inferencias. Los segundos, de los datos a un modelo aprendido y de ahí a predicciones. Esa es la motivación de los enfoques <strong>neurosimbólicos</strong> <span class="citation" data-cites="garcez2023neurosymbolic">(<a href="#ref-garcez2023neurosymbolic" role="doc-biblioref">Garcez y Lamb, 2023</a>)</span>, que retomaremos en la sección <a href="capitulo-30-agentes-neurosimbolicos-y-sistemas-multiagente.html#sec_neurosimbolica">30.1</a>, dentro del capítulo sobre agentes.</p>
+<h2 id="ideas-clave"><span class="num">18.6</span> Ideas clave</h2>
+<ul>
+<li><p>La lógica formal le dio a la computación su semántica, la noción de lo computable (Gödel, Turing) y las bases para medir sus costos.</p></li>
+<li><p>Una base de conocimiento contiene más de lo que está escrito: el razonamiento hace visible el conocimiento implícito.</p></li>
+<li><p>Representar es elegir: redes semánticas, ontologías y lógicas descriptivas fijan qué existe y qué relaciones importan, y su transparencia hace el conocimiento auditable.</p></li>
+<li><p>Se puede razonar de los hechos a las conclusiones o del objetivo a lo que lo justifica; Prolog y los sistemas expertos se construyeron sobre esas dos ideas.</p></li>
+<li><p>La complejidad computacional distingue los problemas tratables de los intratables. Razonar de forma exacta es, en general, intratable, y a mayor expresividad de una lógica, mayor es su costo.</p></li>
+<li><p>De un razonador se espera que sea seguro y completo. Los asistentes de demostración como Lean verifican mecánicamente cada paso, pero no pueden comprobar que la traducción desde el lenguaje natural sea fiel.</p></li>
+</ul>
+<p>Representar el conocimiento y deducir no basta para actuar: una máquina también tiene que elegir, entre muchísimas secuencias posibles de acciones, las que la llevan a su objetivo. El capítulo <a href="capitulo-19-busqueda-y-planificacion.html">19</a> trata de esa otra mitad de las máquinas lógicas: la búsqueda.</p>
+<nav class="paraseguir p3"><p class="paraseguir-titulo">Para seguir</p><ul><li>Capítulo <a class="cap p2" href="capitulo-10-la-ia-como-disciplina-exitos-y-fracasos-19701990.html"><span class="n">10</span> Éxitos y fracasos</a>: para ver qué pasó cuando estas ideas salieron del laboratorio.</li><li>Capítulo <a class="cap p3" href="capitulo-30-agentes-neurosimbolicos-y-sistemas-multiagente.html"><span class="n">30</span> Neurosimbólica y multiagente</a>: para ver cómo la lógica regresa combinada con los modelos de lenguaje.</li></ul></nav>
+<h1 class="unnumbered" id="bibliography">Referencias</h1>
+<div id="refs" class="references csl-bib-body hanging-indent" data-line-spacing="2" role="list">
+<div id="ref-bastounis2026navier" class="csl-entry" role="listitem">
+Bastounis, A., Circelli, F. y Hansen, A. C. (2026). <span>Navier–Stokes</span> Lost in Translation: Why <span>Lean</span> Verification of <span>AI</span> Autoformalisation Does Not Guarantee Correct Natural Language Proofs. <em>arXiv preprint arXiv:2610.08144</em>.
+</div>
+<div id="ref-BernersLee2001SemanticWeb" class="csl-entry" role="listitem">
+Berners-Lee, T., Hendler, J. y Lassila, O. (2001). The Semantic Web. <em>Scientific American</em>, <em>284</em>(5), 34-43.
+</div>
+<div id="ref-brachman2004knowledge" class="csl-entry" role="listitem">
+Brachman, R. J. y Levesque, H. J. (2004). <em>Knowledge representation and reasoning</em>. Elsevier.
+</div>
+<div id="ref-brachman1989overview" class="csl-entry" role="listitem">
+Brachman, R. J. y Schmolze, J. G. (1989). An overview of the KL-ONE knowledge representation system. <em>Readings in artificial intelligence and databases</em>, 207-230.
+</div>
+<div id="ref-ColmerauerRoussel1996" class="csl-entry" role="listitem">
+Colmerauer, A. y Roussel, P. (1996). The Birth of <span>PROLOG</span>. En T. J. Bergin y R. G. Gibson (Eds.), <em>History of Programming Languages II</em> (pp. 331-367). ACM Press.
+</div>
+<div id="ref-cook1971complexity" class="csl-entry" role="listitem">
+Cook, S. A. (1971). The Complexity of Theorem-Proving Procedures. <em>Proceedings of the Third Annual ACM Symposium on Theory of Computing (STOC ’71)</em>, 151-158.
+</div>
+<div id="ref-garcez2023neurosymbolic" class="csl-entry" role="listitem">
+Garcez, A. d’Avila. y Lamb, L. C. (2023). Neurosymbolic ai: The 3rd wave. <em>Artificial Intelligence Review</em>, <em>56</em>(11), 12387-12406.
+</div>
+<div id="ref-godel1931formal" class="csl-entry" role="listitem">
+Gödel, K. (1931). <span>Ü</span>ber formal unentscheidbare <span>S</span><span>ä</span>tze der <span>Principia Mathematica</span> und verwandter <span>S</span>ysteme <span>I</span>. <em>Monatshefte f<span>ü</span>r Mathematik und Physik</em>, <em>38</em>, 173-198.
+</div>
+<div id="ref-gonthier2008formal" class="csl-entry" role="listitem">
+Gonthier, G. (2008). Formal Proof—The Four-Color Theorem. <em>Notices of the American Mathematical Society</em>, <em>55</em>(11), 1382-1393.
+</div>
+<div id="ref-hales2017formal" class="csl-entry" role="listitem">
+Hales, T., Adams, M., Bauer, G., Dang, T. D., Harrison, J., et al. (2017). A Formal Proof of the <span>Kepler</span> Conjecture. <em>Forum of Mathematics, Pi</em>, <em>5</em>, e2.
+</div>
+<div id="ref-lenat1990cyc" class="csl-entry" role="listitem">
+Lenat, D. B., Guha, R. V., Pittman, K., Pratt, D. y Shepherd, M. (1990). Cyc: toward programs with common sense. <em>Communications of the ACM</em>, <em>33</em>(8), 30-49.
+</div>
+<div id="ref-mcguinness2004owl" class="csl-entry" role="listitem">
+McGuinness, D. L. y Harmelen, F. van. (2004). <em><span>OWL</span> Web Ontology Language Overview</em>. W3C Recommendation, 10 de febrero de 2004.
+</div>
+<div id="ref-shortliffe1974rule" class="csl-entry" role="listitem">
+Shortliffe, E. H. (1974). A rule-based computer program for advising physicians regarding antimicrobial therapy selection. <em>Proceedings of the 1974 annual ACM conference-Volume 2</em>, 739-739.
+</div>
+<div id="ref-mathlib2020" class="csl-entry" role="listitem">
+The mathlib Community. (2020). The <span>Lean</span> Mathematical Library. <em>Proceedings of the 9th ACM SIGPLAN International Conference on Certified Programs and Proofs (CPP 2020)</em>, 367-381.
+</div>
+<div id="ref-turing1936computable" class="csl-entry" role="listitem">
+Turing, A. M. (1936). On Computable Numbers, with an Application to the <span>Entscheidungsproblem</span>. <em>Proceedings of the London Mathematical Society</em>, <em>s2-42</em>(1), 230-265.
+</div>
+</div>
+
+<nav class="pasos"><a class="ant" href="parte-3-anatomia-y-fisiologia-de-las-maquinas.html"><span>Anterior</span>Parte III · Anatomía y Fisiología de las Máquinas</a><a class="sig" href="capitulo-19-busqueda-y-planificacion.html"><span>Siguiente</span><span class="n">19</span> Búsqueda y Planificación</a></nav>
+<footer class="pie">© 2026 Felipe Bravo Márquez y Claudio Gutiérrez · <a href="https://creativecommons.org/licenses/by-nc-nd/4.0/deed.es" rel="license">CC BY-NC-ND 4.0</a></footer>
+  </main>
+</div>
+<script src="busqueda.js"></script>
+<script src="sitio.js"></script>
+</body>
+</html>

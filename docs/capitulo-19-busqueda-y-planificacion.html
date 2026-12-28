@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Búsqueda y Planificación · Summa Machinarum Intellegentium</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/source-serif-4@5/index.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/source-serif-4@5/400-italic.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/source-sans-3@5/index.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/source-sans-3@5/600.css">
+<link rel="stylesheet" href="estilo.css">
+<script>window.MathJax = { tex: { inlineMath: [['\\(', '\\)']] } };</script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js"></script>
+</head>
+<body>
+<header class="barra">
+  <button class="boton-menu" aria-label="Abrir el índice" onclick="document.body.classList.toggle('menu-abierto')">☰</button>
+  <a class="marca" href="index.html">Summa Machinarum Intellegentium</a>
+  <div class="buscar"><input id="buscar" type="search" placeholder="Buscar en el libro" autocomplete="off"><div id="resultados"></div></div>
+  <a class="descargar" href="SummaMachinarumIntellegentium.pdf" download>PDF</a>
+</header>
+<div class="marco">
+  <aside class="indice-lateral"><ul><li class=""><a href="index.html">Portada</a></li><li class=""><a href="capitulo-01-introduccion.html"><span class="n">1</span> Introducción</a></li><li class="parte"><a class="" href="parte-1-tipos-de-maquinas.html">Parte I · Tipos de Máquinas</a><ul><li class=""><a href="capitulo-02-maquinas-logicas.html"><span class="n">2</span> Máquinas Lógicas</a></li><li class=""><a href="capitulo-03-maquinas-predictivas.html"><span class="n">3</span> Máquinas Predictivas</a></li><li class=""><a href="capitulo-04-maquinas-generativas.html"><span class="n">4</span> Máquinas Generativas</a></li><li class=""><a href="capitulo-05-maquinas-agenticas.html"><span class="n">5</span> Máquinas Agénticas</a></li><li class=""><a href="capitulo-06-maquinas-encarnadas.html"><span class="n">6</span> Máquinas Encarnadas</a></li></ul></li><li class="parte"><a class="" href="parte-2-evolucion-de-las-maquinas.html">Parte II · Evolución de las Máquinas</a><ul><li class=""><a href="capitulo-07-origenes-alrededor-de-1950.html"><span class="n">7</span> Orígenes (alrededor de 1950)</a></li><li class=""><a href="capitulo-08-el-boom-cibernetico-19501970.html"><span class="n">8</span> El boom cibernético (1950–1970)</a></li><li class=""><a href="capitulo-09-computadores-digitales-19601980.html"><span class="n">9</span> Computadores digitales (1960–1980)</a></li><li class=""><a href="capitulo-10-la-ia-como-disciplina-exitos-y-fracasos-19701990.html"><span class="n">10</span> La IA como disciplina: éxitos y fracasos (1970–1990)</a></li><li class=""><a href="capitulo-11-otros-desarrollos-desde-abajo-y-al-margen-19601990.html"><span class="n">11</span> Otros desarrollos, “desde abajo y al margen” (1960–1990)</a></li><li class=""><a href="capitulo-12-disciplinas-vecinas-la-mente-el-lenguaje-y-la-decision-19501.html"><span class="n">12</span> Disciplinas vecinas: la mente, el lenguaje y la decisión (1950–1990)</a></li><li class=""><a href="capitulo-13-la-web-infraestructura-y-comunicaciones-19902005.html"><span class="n">13</span> La Web: infraestructura y comunicaciones (1990–2005)</a></li><li class=""><a href="capitulo-14-big-data-y-grandes-maquinas-20052015.html"><span class="n">14</span> Big Data y grandes máquinas (2005–2015)</a></li><li class=""><a href="capitulo-15-hacia-sistemas-de-inteligencia-general-las-redes-profundas-2.html"><span class="n">15</span> Hacia sistemas de inteligencia general: las redes profundas (2012–2022)</a></li><li class=""><a href="capitulo-16-la-sintesis-actual-neurosimbolica-y-agentica-desde-2020.html"><span class="n">16</span> La síntesis actual: neurosimbólica y agéntica (desde 2020)</a></li><li class=""><a href="capitulo-17-infancia-adolescencia-y-madurez-de-la-ia.html"><span class="n">17</span> Infancia, adolescencia y madurez (?) de la IA</a></li></ul></li><li class="parte"><a class="" href="parte-3-anatomia-y-fisiologia-de-las-maquinas.html">Parte III · Anatomía y Fisiología de las Máquinas</a><ul><li class=""><a href="capitulo-18-logica-y-razonamiento.html"><span class="n">18</span> Lógica y Razonamiento</a></li><li class="actual"><a href="capitulo-19-busqueda-y-planificacion.html"><span class="n">19</span> Búsqueda y Planificación</a></li><li class=""><a href="capitulo-20-incertidumbre-y-causalidad.html"><span class="n">20</span> Incertidumbre y Causalidad</a></li><li class=""><a href="capitulo-21-aprendizaje-de-maquinas.html"><span class="n">21</span> Aprendizaje de Máquinas</a></li><li class=""><a href="capitulo-22-redes-neuronales-clasicas.html"><span class="n">22</span> Redes Neuronales Clásicas</a></li><li class=""><a href="capitulo-23-redes-neuronales-profundas.html"><span class="n">23</span> Redes Neuronales Profundas</a></li><li class=""><a href="capitulo-24-representacion.html"><span class="n">24</span> Representación</a></li><li class=""><a href="capitulo-25-aprendizaje-por-refuerzo.html"><span class="n">25</span> Aprendizaje por Refuerzo</a></li><li class=""><a href="capitulo-26-lenguaje.html"><span class="n">26</span> Lenguaje</a></li><li class=""><a href="capitulo-27-el-transformer.html"><span class="n">27</span> El Transformer</a></li><li class=""><a href="capitulo-28-vision.html"><span class="n">28</span> Visión</a></li><li class=""><a href="capitulo-29-agentes.html"><span class="n">29</span> Agentes</a></li><li class=""><a href="capitulo-30-agentes-neurosimbolicos-y-sistemas-multiagente.html"><span class="n">30</span> Agentes Neurosimbólicos y Sistemas Multiagente</a></li><li class=""><a href="capitulo-31-robotica.html"><span class="n">31</span> Robótica</a></li><li class=""><a href="capitulo-32-tendencias.html"><span class="n">32</span> Tendencias</a></li></ul></li><li class="parte"><a class="" href="parte-4-domesticacion-de-las-maquinas.html">Parte IV · Domesticación de las Máquinas</a><ul><li class=""><a href="capitulo-33-interpretabilidad.html"><span class="n">33</span> Interpretabilidad</a></li><li class=""><a href="capitulo-34-alineamiento.html"><span class="n">34</span> Alineamiento</a></li><li class=""><a href="capitulo-35-seguridad.html"><span class="n">35</span> Seguridad</a></li><li class=""><a href="capitulo-36-etica-y-equidad.html"><span class="n">36</span> Ética y Equidad</a></li></ul></li><li class="parte"><a class="" href="parte-5-maquinas-y-sociedad.html">Parte V · Máquinas y Sociedad</a><ul><li class=""><a href="capitulo-37-lo-artificial-y-lo-humano.html"><span class="n">37</span> Lo Artificial y lo Humano</a></li><li class=""><a href="capitulo-38-la-ia-en-la-sociedad.html"><span class="n">38</span> La IA en la Sociedad</a></li><li class=""><a href="capitulo-39-horizontes.html"><span class="n">39</span> Horizontes</a></li></ul></li><li class=""><a href="cierre.html">Cierre</a></li><li class=""><a href="glosario.html">Glosario</a></li><li class=""><a href="autores.html">Sobre los autores</a></li></ul></aside>
+  <main class="contenido">
+<header class="cabeza-cap"><p class="rotulo">Capítulo 19</p><h1>Búsqueda y Planificación</h1></header><aside class="ficha p3"><p class="ficha-titulo">Para leer este capítulo</p><dl><dt>la pregunta</dt><dd><em>¿Cómo encuentra una máquina un camino o un plan entre millones de posibilidades?</em></dd><dt>antes</dt><dd><a class="cap p1" href="capitulo-02-maquinas-logicas.html"><span class="n">2</span> Máquinas lógicas</a></dd><dt>requiere</dt><dd><span class="icono">Σ</span> fórmulas&emsp;<span class="icono">≡</span> algoritmos</dd></dl></aside>
+<p>Cuando a un modelo de lenguaje actual se le plantea un problema difícil, a menudo no responde de inmediato. Escribe un primer intento, nota que lleva a una contradicción, vuelve atrás, prueba otro camino y solo entonces responde. Lo que hace, en el fondo, es <strong>buscar</strong>: explorar alternativas de manera sistemática, por ensayo y error, hasta dar con una que funcione.</p>
+<p>La búsqueda es una de las ideas más antiguas de la inteligencia artificial. En 1975, Allen Newell y Herbert Simon <span class="citation" data-cites="newell1976computer">(<a href="#ref-newell1976computer" role="doc-biblioref">1976</a>)</span> resumieron el campo de su tiempo en dos palabras, <em>símbolos y búsqueda</em>, y el capítulo <a href="capitulo-18-logica-y-razonamiento.html">18</a> trató de la primera. Judea Pearl y Richard Korf <span class="citation" data-cites="pearl1987search">(<a href="#ref-pearl1987search" role="doc-biblioref">1987</a>)</span> la describieron como un mecanismo universal de resolución de problemas. Esa generalidad tiene un precio, el crecimiento explosivo del trabajo, y casi toda la historia de la búsqueda es la de cómo usar el conocimiento para pagarlo.</p>
+<p>Su hilo conductor es simple: <strong>toda búsqueda eficaz combina algo que propone hacia dónde mirar con algo que evalúa lo encontrado</strong>. Durante décadas, esas dos piezas las escribieron personas. Hoy, cada vez más, las aprende una red neuronal.</p>
+<h2 id="el-espacio-del-problema"><span class="num">19.1</span> El espacio del problema</h2>
+<p>Tomemos un juguete que ha acompañado a la IA desde sus comienzos: el rompecabezas de 8 piezas. Es un marco de tres por tres con ocho fichas numeradas y un hueco. Cada movimiento desliza una ficha vecina hacia el hueco, y el objetivo es llevar las fichas de una configuración inicial a otra, la meta (figura <a href="#fig:bus_puzzle">19.1</a>).</p>
+<figure id="fig:bus_puzzle">
+<img src="figuras/fig-017.svg" style="width:58.9%" />
+<figcaption><strong>Figura 19.1.</strong> El rompecabezas de 8 piezas. Cada movimiento desliza una ficha hacia el hueco; el problema es encontrar la secuencia más corta que lleve de la configuración inicial a la meta.</figcaption>
+</figure>
+<p>Para que una máquina pueda resolverlo, hay que describirlo con cuatro ingredientes, que Newell y Simon llamaron el <strong>espacio del problema</strong>:</p>
+<ul>
+<li><p>los <strong>estados</strong>: cada configuración posible del tablero;</p></li>
+<li><p>los <strong>operadores</strong>: las acciones que llevan de un estado a otro, aquí, deslizar una ficha;</p></li>
+<li><p>un <strong>estado inicial</strong> y una <strong>meta</strong>.</p></li>
+</ul>
+<p>Una <strong>solución</strong> es una secuencia de operadores que lleva del estado inicial a la meta, y la mejor es la más corta (o, en general, la de menor costo). La misma descripción sirve para una ruta en un mapa (esquinas y calles) o para demostrar un teorema (afirmaciones y reglas de inferencia).</p>
+<p>Un espacio así se dibuja como un árbol que crece desde el estado inicial: de cada estado salen tantas ramas como operadores se le pueden aplicar. Dos números determinan cuánto trabajo cuesta recorrerlo. El <strong>factor de ramificación</strong> <span class="math inline">\(b\)</span> es el número promedio de ramas por estado: entre 2 y 4 en el rompecabezas, unos 35 en ajedrez, unos 250 en Go. La <strong>profundidad</strong> <span class="math inline">\(d\)</span> es el largo de la solución más corta. Un árbol de profundidad <span class="math inline">\(d\)</span> tiene del orden de <span class="math inline">\(b^d\)</span> estados en su último nivel. Es la <strong>explosión combinatoria</strong>: el rompecabezas de 8 piezas tiene 181.440 configuraciones alcanzables; el de 15, unos diez billones; el Go, más de <span class="math inline">\(10^{170}\)</span> posiciones, muchísimas más que átomos en el universo observable <span class="citation" data-cites="russell2019human">(<a href="#ref-russell2019human" role="doc-biblioref">Russell, 2019</a>)</span>.</p>
+<h2 id="buscar-a-ciegas"><span class="num">19.2</span> Buscar a ciegas</h2>
+<p>Las estrategias más simples solo usan las reglas del problema: por eso se las llama <strong>búsqueda a ciegas</strong>. Para verlas en acción conviene un problema más pequeño que el rompecabezas. Un robot repartidor sale de una casa y debe llegar al museo de un pueblo (figura <a href="#fig:bus_ordenes">19.2</a>). No tiene mapa: solo cuando llega a un lugar ve qué calles salen de ahí. Hay dos maneras de llegar, aunque el robot no lo sabe: una corta, de dos cuadras, por la escuela; y una larga, de cuatro, por la panadería, la plaza y el parque.</p>
+<p>Aquí los estados son los lugares, los operadores son las calles, el estado inicial es la casa y la meta es el museo. Lo único que distingue a una estrategia de otra es el <em>orden</em> en que visita los lugares. Cuando el robot está en un lugar, anota los lugares vecinos que aún no ha visitado en una lista de pendientes, la <strong>frontera</strong>. Luego elige de esa lista adónde ir. Las estrategias difieren solo en cuál pendiente eligen.</p>
+<figure id="fig:bus_ordenes">
+<img src="figuras/fig-018.svg" style="width:96.6%" />
+<figcaption><strong>Figura 19.2.</strong> Tres maneras de buscar a ciegas. Arriba a la izquierda, el problema: ir de la casa al museo, por un camino corto (por la escuela) o uno largo (por la panadería, la plaza y el parque). En los otros tres paneles, los números indican en qué orden visita cada estrategia los lugares; en gris, los que no llega a visitar, y en color, el camino que encuentra. En la profundización iterativa, la casa se visita tres veces, una por vuelta.</figcaption>
+</figure>
+<p><strong>En anchura.</strong> La <strong>búsqueda en anchura</strong> elige siempre el pendiente más antiguo, como una fila en el banco. Por eso explora primero todo lo que está a una cuadra de la casa (la panadería y la escuela), luego todo lo que está a dos (la plaza, el río, el correo y el museo), y así, como una mancha de tinta que se expande. Llega al museo en la visita 7, por el camino corto. No es casualidad: como nunca baja un nivel sin haber terminado el anterior, la primera solución que encuentra es la más corta. Su problema es la memoria. Cuando el robot está en la plaza, todavía tiene anotados el río, el correo y el museo: necesita guardar niveles completos, y los niveles crecen como <span class="math inline">\(b^d\)</span>. En este pueblo son cuatro lugares; con <span class="math inline">\(b = 10\)</span> y <span class="math inline">\(d = 10\)</span>, serían diez mil millones de estados en memoria. En la práctica, la búsqueda en anchura agota la memoria de un computador en cuestión de segundos.</p>
+<p><strong>En profundidad.</strong> La <strong>búsqueda en profundidad</strong> hace lo contrario: elige siempre el pendiente más reciente, como una pila de platos. Avanza por un camino hasta el final y, si no encuentra la meta, retrocede al último punto de decisión y prueba otra rama. En el pueblo, sigue la primera calle que encuentra: casa, panadería, plaza, parque… y llega al museo en solo cinco visitas, pero por el camino largo de cuatro cuadras, sin enterarse de que había uno de dos. Solo necesita recordar el camino actual y los desvíos que dejó pendientes, así que su memoria crece apenas como <span class="math inline">\(d\)</span>. Pero tiene dos defectos: la primera solución que encuentra no es necesariamente la más corta, y si el pueblo tuviera una calle que da vueltas sin fin, podría perderse en ella para siempre. Hay que ponerle un límite de profundidad, y elegirlo bien exige conocer de antemano la profundidad de la solución, que es justamente lo que no sabemos.</p>
+<p><strong>Profundización iterativa.</strong> La solución es un truco de una sencillez casi insolente: buscar en profundidad con límite 0; si no hay solución, empezar de nuevo con límite 1; luego con 2, y así. En el pueblo, la primera vuelta solo mira la casa (visita 1). La segunda se permite una cuadra: casa, panadería y escuela (visitas 2 a 4). La tercera se permite dos: casa, panadería, plaza, río, escuela, correo y museo (visitas 5 a 11). Encuentra el camino corto, como la búsqueda en anchura, pero recorriendo cada vuelta en profundidad, con su poca memoria. La <strong>profundización iterativa</strong> encuentra así la solución más corta con la memoria de la búsqueda en profundidad. ¿No desperdicia tiempo rehaciendo los niveles superiores en cada vuelta? En el pueblo, hace 11 visitas en lugar de 7, pero en problemas grandes la diferencia es mucho menor de lo que parece: como cada nivel tiene <span class="math inline">\(b\)</span> veces más estados que el anterior, casi todo el trabajo está en el último. Con <span class="math inline">\(b = 10\)</span>, rehacer los niveles superiores cuesta apenas un 11 % más. Richard Korf demostró en 1985 que, entre las búsquedas a ciegas que garantizan la solución más corta, esta es asintóticamente óptima en tiempo y en memoria.</p>
+<p><strong>Bidireccional.</strong> Si la meta es un estado conocido y los movimientos se pueden deshacer, se puede buscar a la vez desde el inicio y desde la meta, hasta que las dos búsquedas se encuentren. Cada una solo necesita llegar a la mitad del camino, así que el trabajo baja de <span class="math inline">\(b^d\)</span> a unas <span class="math inline">\(2\,b^{d/2}\)</span> operaciones: con <span class="math inline">\(b = 10\)</span> y <span class="math inline">\(d = 10\)</span>, de diez mil millones a doscientas mil.</p>
+<p>Pero ninguna estrategia ciega escapa del todo a la explosión combinatoria: todas exploran, en el peor caso, del orden de <span class="math inline">\(b^d\)</span> estados. Para hacerlo mejor hace falta saber algo del problema.</p>
+<h2 id="buscar-con-pistas-de-la-heurística-a-a"><span class="num">19.3</span> Buscar con pistas: de la heurística a A*</h2>
+<p>Las personas no buscamos a ciegas. Si queremos cruzar una ciudad hacia el norte, no exploramos con el mismo interés las calles que van al sur. Usamos una <strong>heurística</strong>: una estimación rápida, aunque imperfecta, de cuán lejos estamos de la meta. En un mapa, la distancia en línea recta hasta el destino es una buena heurística: no dice cuál es el camino, pero indica hacia dónde mirar, y se calcula en un instante.</p>
+<p>En el rompecabezas hay dos heurísticas clásicas. La más simple cuenta las <strong>fichas fuera de lugar</strong>: en la configuración inicial de la figura <a href="#fig:bus_puzzle">19.1</a>, son cuatro (el 1, el 2, el 6 y el 8). La otra, la <strong>distancia de Manhattan</strong>, suma para cada ficha cuántas casillas la separan de su lugar, contando solo movimientos horizontales y verticales, como se camina por las calles de una ciudad en cuadrícula: aquí suma cinco. La solución más corta tiene exactamente cinco movimientos. Las dos heurísticas se quedan cortas o aciertan, pero nunca exageran. La de Manhattan está, además, mejor informada, porque se acerca más al valor real.</p>
+<p><strong>La tentación de la codicia.</strong> La manera más directa de usar una heurística es explorar siempre el estado que parece más cercano a la meta: la <strong>búsqueda primero el mejor</strong>. Su defecto es que solo mira cuánto falta, no cuánto se ha caminado, y puede preferir un estado cercano a la meta al que se llegó por un rodeo enorme. Encuentra soluciones, pero no necesariamente las más cortas.</p>
+<p><strong>A*.</strong> El algoritmo <strong>A*</strong>, propuesto en 1968 en el proyecto del robot Shakey <span class="citation" data-cites="hart1968formal">(<a href="#ref-hart1968formal" role="doc-biblioref">Hart et al., 1968</a>)</span>, corrige ese defecto sumando las dos cosas. Para cada estado candidato <span class="math inline">\(n\)</span> calcula <span class="math display">\[f(n) = g(n) + h(n),\]</span> donde <span class="math inline">\(g(n)\)</span> es lo que ya costó llegar desde el inicio hasta <span class="math inline">\(n\)</span>, y <span class="math inline">\(h(n)\)</span> es la estimación heurística de lo que falta desde <span class="math inline">\(n\)</span> hasta la meta. La suma <span class="math inline">\(f(n)\)</span> es el costo estimado del camino completo que pasa por <span class="math inline">\(n\)</span>, y en cada paso se explora el candidato con menor <span class="math inline">\(f\)</span>.</p>
+<p>Veámoslo en un almacén pequeño, dibujado como una cuadrícula, donde un robot debe ir de la casilla I a la casilla M (figura <a href="#fig:bus_astar">19.3</a>). En medio hay un muro que el robot no conoce de antemano; el paso está abajo. Se mueve de a una casilla, sin diagonales, y como heurística usa la distancia de Manhattan: cuántas casillas lo separan de la meta si no hubiera muros. En cada casilla de la figura, el primer número es <span class="math inline">\(g\)</span>, los pasos ya dados desde I, y el segundo es <span class="math inline">\(h\)</span>, la estimación de lo que falta.</p>
+<ul>
+<li><p>Desde I, el robot mira sus cuatro vecinas. La de la derecha está a 1 paso de I y a 4 de la meta: <span class="math inline">\(f = 1 + 4 = 5\)</span>. Las de arriba, abajo e izquierda también están a 1 paso, pero se alejan de la meta: <span class="math inline">\(1 + 6 = 7\)</span>. Explora la de <span class="math inline">\(f = 5\)</span>.</p></li>
+<li><p>Desde ahí repite la cuenta, y la siguiente casilla hacia la derecha vuelve a sumar <span class="math inline">\(2 + 3 = 5\)</span>. Hasta aquí, la estimación es perfecta.</p></li>
+<li><p>Entonces choca con el muro. Las casillas de arriba y de abajo suman <span class="math inline">\(3 + 4 = 7\)</span>: el camino será al menos dos pasos más largo de lo que la heurística prometía. Todas las candidatas valen ahora 7 o más, y A* explora primero las de 7.</p></li>
+<li><p>La casilla de arriba no lleva a ninguna parte. La de abajo sí: rodea el muro por el paso, y cada casilla del camino sigue sumando 7 (<span class="math inline">\(4 + 3\)</span>, <span class="math inline">\(5 + 2\)</span>, <span class="math inline">\(6 + 1\)</span>), hasta llegar a M en 7 pasos.</p></li>
+</ul>
+<figure id="fig:bus_astar">
+<img src="figuras/fig-019.svg" style="width:100.0%" />
+<figcaption><strong>Figura 19.3.</strong> Buscar a ciegas y buscar con pistas. El robot va de I a M; el muro (gris oscuro) solo se puede rodear por abajo. Las casillas sombreadas son las que cada algoritmo explora antes de llegar. A la izquierda, la búsqueda en anchura, con el orden de exploración: avanza en anillos en todas direcciones. A la derecha, A*, con lo recorrido más lo que falta (<span class="math inline">\(g + h\)</span>) en cada casilla; en gris, candidatas que calculó pero nunca necesitó explorar. Ambos encuentran el mismo camino de 7 pasos.</figcaption>
+</figure>
+<p>La búsqueda en anchura explora 28 casillas antes de llegar; A* explora 9 y encuentra el mismo camino. La heurística no conocía el muro, y aun así sirvió: indicó hacia dónde mirar, y cuando el muro la desmintió, A* lo notó porque las sumas subieron, y corrigió el rumbo. Las candidatas en gris, como las que se alejan de la meta, nunca llegaron a explorarse, porque siempre hubo otra con una suma menor.</p>
+<p>A* tiene tres propiedades que explican su fama. La primera: si la heurística nunca exagera lo que falta, es decir, si es <strong>admisible</strong>, A* encuentra siempre la solución más corta. La distancia en línea recta y la de Manhattan son admisibles. La segunda, menos conocida: entre todos los algoritmos que usan la misma heurística y garantizan la solución óptima, A* es el que explora menos estados <span class="citation" data-cites="dechter1985generalized">(<a href="#ref-dechter1985generalized" role="doc-biblioref">Dechter y Pearl, 1985</a>)</span>. Y la tercera, más sombría: cuántos estados explora depende de cuán buena sea la heurística, y en general crece de manera exponencial con su error <span class="citation" data-cites="pearl1984heuristics">(<a href="#ref-pearl1984heuristics" role="doc-biblioref">Pearl, 1984</a>)</span>. La calidad del conocimiento lo es todo.</p>
+<p><strong>IDA*.</strong> A* hereda el defecto de la búsqueda en anchura: debe guardar en memoria a todos los candidatos pendientes. Korf aplicó a A* el mismo truco de la profundización iterativa: búsquedas en profundidad con un límite creciente, no de profundidad, sino de <span class="math inline">\(f\)</span> <span class="citation" data-cites="korf1985depth">(<a href="#ref-korf1985depth" role="doc-biblioref">Korf, 1985</a>)</span>. Su IDA* encuentra la misma solución óptima con muy poca memoria, y fue el primer algoritmo capaz de resolver de forma óptima el rompecabezas de 15 piezas.</p>
+<div class="center">
+<table>
+<thead>
+<tr class="header">
+<th style="text-align: left;"><strong>Estrategia</strong></th>
+<th style="text-align: left;"><strong>Tiempo</strong></th>
+<th style="text-align: left;"><strong>Memoria</strong></th>
+<th style="text-align: left;"><strong>¿La más corta?</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">En anchura</td>
+<td style="text-align: left;"><span class="math inline">\(b^d\)</span></td>
+<td style="text-align: left;"><span class="math inline">\(b^d\)</span></td>
+<td style="text-align: left;">sí</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">En profundidad</td>
+<td style="text-align: left;"><span class="math inline">\(b^c\)</span> (límite <span class="math inline">\(c\)</span>)</td>
+<td style="text-align: left;"><span class="math inline">\(d\)</span></td>
+<td style="text-align: left;">no siempre</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Profundización iterativa</td>
+<td style="text-align: left;"><span class="math inline">\(b^d\)</span></td>
+<td style="text-align: left;"><span class="math inline">\(d\)</span></td>
+<td style="text-align: left;">sí</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Bidireccional</td>
+<td style="text-align: left;"><span class="math inline">\(b^{d/2}\)</span></td>
+<td style="text-align: left;"><span class="math inline">\(b^{d/2}\)</span></td>
+<td style="text-align: left;">sí</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">A*</td>
+<td style="text-align: left;">depende de <span class="math inline">\(h\)</span></td>
+<td style="text-align: left;">toda la frontera</td>
+<td style="text-align: left;">sí, si <span class="math inline">\(h\)</span> es admisible</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">IDA*</td>
+<td style="text-align: left;">como A*</td>
+<td style="text-align: left;"><span class="math inline">\(d\)</span></td>
+<td style="text-align: left;">sí, si <span class="math inline">\(h\)</span> es admisible</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>Variantes de A* siguen hoy en los navegadores de mapas, en los videojuegos y en los robots que planifican trayectorias, como veremos en el capítulo <a href="capitulo-31-robotica.html">31</a>.</p>
+<h2 id="problemas-que-se-dividen"><span class="num">19.4</span> Problemas que se dividen</h2>
+<p>No todos los problemas se resuelven con una secuencia de pasos. Algunos se resuelven <em>dividiéndolos</em>: para calcular una integral complicada, se la separa en sumandos más simples que hay que resolver todos. Para demostrar un teorema, se demuestran los lemas que necesita. Pearl y Korf describen estos problemas con un <strong>grafo Y/O</strong>. En un nodo O hay varias maneras de atacar el problema, y basta con que una funcione. En un nodo Y el problema se divide en partes, y hay que resolverlas todas. La solución ya no es un camino, sino un árbol.</p>
+<p>De aquí sale una regla de sentido común: entre las alternativas de un nodo O conviene probar primero la más prometedora. Entre las partes de un nodo Y, la que tiene más probabilidades de <em>fallar</em>, porque si una falla, todo el intento falla. Los programas de integración simbólica de los años sesenta <span class="citation" data-cites="slagle1963heuristic">(<a href="#ref-slagle1963heuristic" role="doc-biblioref">Slagle, 1963</a>)</span> buscaban en grafos así, y también, de otra forma, los agentes que hoy buscan demostraciones en Lean (capítulo <a href="capitulo-30-agentes-neurosimbolicos-y-sistemas-multiagente.html">30</a>).</p>
+<h2 id="juegos-pensar-en-lo-que-hará-el-otro"><span class="num">19.5</span> Juegos: pensar en lo que hará el otro</h2>
+<p>Un juego de dos jugadores es un caso especial de grafo Y/O. En mis turnos basta con que encuentre una jugada buena (un nodo O). En los turnos del rival debo estar preparado para todas sus respuestas (un nodo Y). La idea clásica para decidir es imaginar el árbol de jugadas futuras y suponer que cada jugador elige lo mejor para sí: yo, el máximo; el rival, el mínimo. Es el <strong>minimax</strong>.</p>
+<p>Como el árbol de un juego real es inmenso, se lo corta y se estima cada posición con una <strong>función de evaluación</strong>, que hace en los juegos el papel de la heurística. Arthur Samuel <span class="citation" data-cites="samuel1959some">(<a href="#ref-samuel1959some" role="doc-biblioref">1959</a>)</span> la usó en su programa de damas, que hacia 1955 ya jugaba mejor que él.</p>
+<p>La mejora decisiva es la <strong>poda alfa-beta</strong> <span class="citation" data-cites="knuth1975analysis">(<a href="#ref-knuth1975analysis" role="doc-biblioref">Knuth y Moore, 1975</a>)</span>: no explorar las ramas que ya no pueden cambiar la decisión (figura <a href="#fig:bus_alfabeta">19.4</a>).</p>
+<figure id="fig:bus_alfabeta">
+<img src="figuras/fig-020.svg" style="width:88.9%" />
+<figcaption><strong>Figura 19.4.</strong> Poda alfa-beta. Al ver el 2, el rival ya puede asegurar a lo más 2 en la rama derecha, peor que el 3 de la izquierda; la última hoja no se evalúa. Adaptado de Pearl y Korf <span class="citation" data-cites="pearl1987search">(<a href="#ref-pearl1987search" role="doc-biblioref">1987</a>)</span>.</figcaption>
+</figure>
+<p>¿Cuánto se gana? Pearl <span class="citation" data-cites="pearl1982solution">(<a href="#ref-pearl1982solution" role="doc-biblioref">1982</a>)</span> mostró que, con un orden aleatorio de las jugadas, alfa-beta explora en promedio unas <span class="math inline">\(b^{3/4}\)</span> ramas por posición en lugar de <span class="math inline">\(b\)</span>, y que ningún algoritmo de juego puede hacerlo mejor en ese modelo. Si las jugadas se examinan en el orden perfecto, de la mejor a la peor, baja a <span class="math inline">\(b^{1/2}\)</span>. En ajedrez, eso significa pasar de 35 ramas a unas 14, o a unas 6: con el mismo tiempo, se puede mirar casi el doble de jugadas hacia adelante. Nótese la lección: <em>cuanto mejor se sabe qué jugada probar primero, más se poda</em>. Es la misma idea de las heurísticas, ahora en los juegos.</p>
+<aside class="recuadro"><p class="recuadro-titulo">De Deep Blue a AlphaZero</p>
+<p>En mayo de 1997, Deep Blue, de IBM, derrotó al campeón mundial de ajedrez Garry Kasparov. Era, ante todo, una máquina de búsqueda: con procesadores diseñados para ese fin, evaluaba del orden de doscientos millones de posiciones por segundo con minimax y poda alfa-beta, y su función de evaluación tenía miles de características diseñadas a mano por expertos <span class="citation" data-cites="campbell2002deep">(<a href="#ref-campbell2002deep" role="doc-biblioref">Campbell et al., 2002</a>)</span>.</p>
+<p>Veinte años después, AlphaZero aprendió a jugar ajedrez, shogi y Go a nivel sobrehumano partiendo solo de las reglas, y evaluaba miles de veces menos posiciones por segundo que los programas tradicionales <span class="citation" data-cites="silver2018general">(<a href="#ref-silver2018general" role="doc-biblioref">Silver et al., 2018</a>)</span>. Buscaba menos, pero mejor: su intuición era aprendida.</p>
+</aside>
+<h2 id="problemas-de-restricciones"><span class="num">19.6</span> Problemas de restricciones</h2>
+<p>En el rompecabezas sabemos cuál es la meta; lo difícil es el camino. En otros problemas ocurre lo contrario: lo difícil es encontrar un estado que cumpla ciertas condiciones, como ubicar ocho reinas en un tablero de ajedrez sin que ninguna ataque a otra, o llenar un sudoku.</p>
+<p>Son <strong>problemas de satisfacción de restricciones</strong>: variables (las casillas vacías del sudoku), valores posibles para cada una y restricciones entre ellas. La estrategia básica es el <strong>retroceso</strong> (<em>backtracking</em>): asignar valores uno a uno, comprobando las restricciones, y volver atrás apenas una asignación lleva a un callejón sin salida. Es la estrategia de control del lenguaje Prolog del capítulo <a href="capitulo-18-logica-y-razonamiento.html">18</a>.</p>
+<p>Como siempre, el arte está en usar conocimiento para buscar menos: llenar primero la casilla con menos opciones, volver directamente a la decisión que causó un callejón sin salida, y <strong>propagar</strong>, es decir, tachar de inmediato los valores que se volvieron imposibles en las variables vecinas, como hace cualquiera al resolver un sudoku <span class="citation" data-cites="mackworth1977consistency">(<a href="#ref-mackworth1977consistency" role="doc-biblioref">Mackworth, 1977</a>)</span>. Estos problemas están por todas partes: horarios, rutas de reparto, turnos de trabajo, diseño de chips.</p>
+<h2 id="cuando-la-intuición-se-aprende"><span class="num">19.7</span> Cuando la intuición se aprende</h2>
+<p>Las secciones anteriores repiten una lección: la búsqueda funciona tan bien como el conocimiento que la guía. Durante décadas, ese conocimiento lo escribieron personas. En Go nadie supo hacerlo: es muy difícil saber quién va ganando a mitad de partida.</p>
+<p>La primera salida fue la <strong>Monte Carlo Tree Search</strong> (MCTS) <span class="citation" data-cites="coulom2006efficient kocsis2006bandit">(<a href="#ref-coulom2006efficient" role="doc-biblioref">Coulom, 2007</a>; <a href="#ref-kocsis2006bandit" role="doc-biblioref">Kocsis y Szepesvári, 2006</a>)</span>: estimar el valor de una posición jugando desde ella muchas partidas rápidas hasta el final, y profundizar en las jugadas que mejor resultado dan, con el dilema entre explorar y explotar del capítulo <a href="capitulo-25-aprendizaje-por-refuerzo.html">25</a>.</p>
+<figure id="fig:bus_mcts">
+<img src="figuras/fig-021.svg" style="width:97.4%" />
+<figcaption><strong>Figura 19.5.</strong> Las cuatro fases de Monte Carlo Tree Search, que se repiten miles de veces: el árbol crece hacia las jugadas más prometedoras.</figcaption>
+</figure>
+<p>El salto llegó al reemplazar las piezas escritas a mano por redes neuronales. En AlphaGo, una red <em>proponía</em> qué jugadas valía la pena explorar, haciendo el papel del buen orden de alfa-beta, y otra <em>evaluaba</em> quién iba ganando, haciendo el de la función de evaluación <span class="citation" data-cites="silver2016mastering">(<a href="#ref-silver2016mastering" role="doc-biblioref">Silver et al., 2016</a>)</span>. AlphaZero cerró el círculo: la búsqueda, guiada por la red, encuentra jugadas mejores que las que la red elegiría sola, y la red se entrena para imitar los resultados de la búsqueda. Richard Sutton resumió la lección en 2019: los métodos que terminan ganando son los que aprovechan cada vez más cómputo, y los dos grandes métodos de ese tipo son el aprendizaje y la búsqueda <span class="citation" data-cites="sutton2019bitter">(<a href="#ref-sutton2019bitter" role="doc-biblioref">Sutton, 2019</a>)</span>.</p>
+<h2 id="la-búsqueda-en-las-máquinas-actuales"><span class="num">19.8</span> La búsqueda en las máquinas actuales</h2>
+<p>La búsqueda no quedó en el pasado; cambió de forma. Su estructura de siempre, algo que propone y algo que evalúa, está hoy en el centro de las máquinas más capaces (figura <a href="#fig:bus_ciclo">19.6</a>).</p>
+<figure id="fig:bus_ciclo">
+<img src="figuras/fig-022.svg" style="width:100.0%" />
+<figcaption><strong>Figura 19.6.</strong> El ciclo de la búsqueda: algo propone hacia dónde mirar, algo evalúa lo encontrado, y la búsqueda decide en qué seguir gastando cómputo. Las mismas dos piezas aparecen en sistemas muy distintos.</figcaption>
+</figure>
+<p><strong>Buscar mientras se piensa.</strong> Un modelo de lenguaje que elige siempre la palabra más probable hace una búsqueda miope. La <strong>búsqueda en haz</strong> mantiene varias a la vez. Los modelos que razonan van más lejos: generan muchas soluciones y se quedan con la que aprueba un <strong>verificador</strong> <span class="citation" data-cites="cobbe2021training">(<a href="#ref-cobbe2021training" role="doc-biblioref">Cobbe et al., 2021</a>)</span>, organizan su razonamiento como un árbol que se explora y se poda <span class="citation" data-cites="yao2023tree">(<a href="#ref-yao2023tree" role="doc-biblioref">Yao et al., 2023</a>)</span>, o aprenden, con aprendizaje por refuerzo, a retroceder dentro de su propio texto cuando un camino no lleva a ninguna parte <span class="citation" data-cites="guo2025deepseek">(<a href="#ref-guo2025deepseek" role="doc-biblioref">Guo et al., 2025</a>)</span>. Por eso dedicarles más cómputo al responder los hace más capaces: más tiempo de pensar es, en buena medida, más tiempo de búsqueda.</p>
+<p><strong>Buscar en el espacio de las ideas.</strong> En AlphaProof, que alcanzó en 2024 el nivel de una medalla de plata en la Olimpiada Internacional de Matemática <span class="citation" data-cites="trinh2024solving">(<a href="#ref-trinh2024solving" role="doc-biblioref">Trinh et al., 2024</a>)</span>, un modelo proponía pasos de demostración y Lean (sección <a href="capitulo-18-logica-y-razonamiento.html#sec_lean">18.5</a>) verificaba cada uno. FunSearch y AlphaEvolve aplicaron el mismo esquema a programas y encontraron construcciones matemáticas y algoritmos nuevos <span class="citation" data-cites="romera2024mathematical novikov2025alphaevolve">(<a href="#ref-novikov2025alphaevolve" role="doc-biblioref">Novikov et al., 2025</a>; <a href="#ref-romera2024mathematical" role="doc-biblioref">Romera-Paredes et al., 2024</a>)</span>.</p>
+<p><strong>Planificar y decidir cuánto pensar.</strong> Los agentes y los robots también buscan, pero sobre acciones en el mundo, y para tareas largas las personas planificamos con una <strong>planificación jerárquica</strong>, con pasos abstractos que se refinan solo cuando llega su momento <span class="citation" data-cites="russell2019human simon1962architecture">(<a href="#ref-russell2019human" role="doc-biblioref">Russell, 2019</a>; <a href="#ref-simon1962architecture" role="doc-biblioref">Simon, 1962</a>)</span>. Y como buscar cuesta, hay que decidir cuánto buscar: vale la pena seguir pensando solo si se espera que eso mejore la decisión lo suficiente <span class="citation" data-cites="russell1991right">(<a href="#ref-russell1991right" role="doc-biblioref">Russell y Wefald, 1991</a>)</span>. Ese <strong>metarrazonamiento</strong> es hoy una pregunta práctica, porque cada minuto que piensa un modelo cuesta energía y dinero.</p>
+<h2 id="ideas-clave"><span class="num">19.9</span> Ideas clave</h2>
+<ul>
+<li><p>Un problema de búsqueda se describe con estados, operadores, un estado inicial y una meta; el factor de ramificación <span class="math inline">\(b\)</span> y la profundidad <span class="math inline">\(d\)</span> determinan su costo, que crece como <span class="math inline">\(b^d\)</span>.</p></li>
+<li><p>Las búsquedas a ciegas pagan en distintas monedas: en anchura, memoria; en profundidad, la falta de garantías; la profundización iterativa logra lo mejor de ambas, y la bidireccional reduce el trabajo a <span class="math inline">\(b^{d/2}\)</span>.</p></li>
+<li><p>Una heurística estima cuánto falta. A* suma lo recorrido y lo que falta: si la heurística nunca exagera, encuentra la solución más corta, y explora menos que cualquier otro algoritmo con la misma heurística; IDA* hace lo mismo con poca memoria.</p></li>
+<li><p>Los grafos Y/O representan problemas que se dividen. Los juegos son un caso especial, donde minimax y la poda alfa-beta permiten mirar casi el doble de lejos con un buen orden de jugadas.</p></li>
+<li><p>En los problemas de restricciones lo difícil no es el camino, sino la meta. Se resuelven con retroceso, buenos órdenes y propagación.</p></li>
+<li><p>En toda búsqueda, la eficiencia depende del conocimiento que la guía. Desde AlphaZero, ese conocimiento lo aprende una red neuronal, y la búsqueda reaparece en los modelos que razonan, en los que buscan demostraciones y programas, y en los agentes.</p></li>
+</ul>
+<p>Buscar exige saber qué proponer y cómo evaluar, y supone, además, un mundo que se conoce con certeza: cada movimiento tiene un efecto exacto y el estado está a la vista. El capítulo <a href="capitulo-20-incertidumbre-y-causalidad.html">20</a> abandona ese supuesto y trata de cómo razonan las máquinas cuando no están seguras.</p>
+<nav class="paraseguir p3"><p class="paraseguir-titulo">Para seguir</p><ul><li>Capítulo <a class="cap p3" href="capitulo-25-aprendizaje-por-refuerzo.html"><span class="n">25</span> Aprendizaje por refuerzo</a>: para ver qué pasa cuando no se conoce el mundo y hay que aprender a actuar.</li><li>Capítulo <a class="cap p3" href="capitulo-29-agentes.html"><span class="n">29</span> Agentes</a>: para ver cómo los agentes actuales planifican con modelos de lenguaje.</li></ul></nav>
+<h1 class="unnumbered" id="bibliography">Referencias</h1>
+<div id="refs" class="references csl-bib-body hanging-indent" data-line-spacing="2" role="list">
+<div id="ref-campbell2002deep" class="csl-entry" role="listitem">
+Campbell, M., Hoane Jr, A. J. y Hsu, F. (2002). Deep blue. <em>Artificial intelligence</em>, <em>134</em>(1-2), 57-83.
+</div>
+<div id="ref-cobbe2021training" class="csl-entry" role="listitem">
+Cobbe, K., Kosaraju, V., Bavarian, M., Chen, M., Jun, H., Kaiser, L., et al. (2021). Training Verifiers to Solve Math Word Problems. <em>arXiv preprint arXiv:2110.14168</em>.
+</div>
+<div id="ref-coulom2006efficient" class="csl-entry" role="listitem">
+Coulom, R. (2007). Efficient Selectivity and Backup Operators in <span>Monte-Carlo</span> Tree Search. <em>Computers and Games (CG 2006), Lecture Notes en Computer Science</em>, <em>4630</em>, 72-83.
+</div>
+<div id="ref-dechter1985generalized" class="csl-entry" role="listitem">
+Dechter, R. y Pearl, J. (1985). Generalized Best-First Search Strategies and the Optimality of <span>A*</span>. <em>Journal of the ACM</em>, <em>32</em>(3), 505-536.
+</div>
+<div id="ref-guo2025deepseek" class="csl-entry" role="listitem">
+Guo, D., Yang, D., Zhang, H., Song, J., Wang, P., Zhu, Q., Xu, R., Zhang, R., Ma, S., Bi, X., et al. (2025). Deepseek-r1: Incentivizing reasoning capability in llms via reinforcement learning. <em>arXiv preprint arXiv:2501.12948</em>.
+</div>
+<div id="ref-hart1968formal" class="csl-entry" role="listitem">
+Hart, P. E., Nilsson, N. J. y Raphael, B. (1968). A Formal Basis for the Heuristic Determination of Minimum Cost Paths. <em>IEEE Transactions on Systems Science and Cybernetics</em>, <em>4</em>(2), 100-107.
+</div>
+<div id="ref-knuth1975analysis" class="csl-entry" role="listitem">
+Knuth, D. E. y Moore, R. W. (1975). An Analysis of Alpha-Beta Pruning. <em>Artificial Intelligence</em>, <em>6</em>(4), 293-326.
+</div>
+<div id="ref-kocsis2006bandit" class="csl-entry" role="listitem">
+Kocsis, L. y Szepesvári, C. (2006). Bandit Based <span>Monte-Carlo</span> Planning. <em>Machine Learning: ECML 2006, Lecture Notes en Computer Science</em>, <em>4212</em>, 282-293.
+</div>
+<div id="ref-korf1985depth" class="csl-entry" role="listitem">
+Korf, R. E. (1985). Depth-First Iterative-Deepening: An Optimal Admissible Tree Search. <em>Artificial Intelligence</em>, <em>27</em>(1), 97-109.
+</div>
+<div id="ref-mackworth1977consistency" class="csl-entry" role="listitem">
+Mackworth, A. K. (1977). Consistency in Networks of Relations. <em>Artificial Intelligence</em>, <em>8</em>(1), 99-118.
+</div>
+<div id="ref-newell1976computer" class="csl-entry" role="listitem">
+Newell, A. y Simon, H. A. (1976). Computer Science as Empirical Inquiry: Symbols and Search. <em>Communications of the ACM</em>, <em>19</em>(3), 113-126.
+</div>
+<div id="ref-novikov2025alphaevolve" class="csl-entry" role="listitem">
+Novikov, A., Vũ, N., Eisenberger, M., Dupont, E., et al. (2025). <span>AlphaEvolve</span>: A coding agent for scientific and algorithmic discovery. <em>arXiv preprint arXiv:2506.13131</em>.
+</div>
+<div id="ref-pearl1982solution" class="csl-entry" role="listitem">
+Pearl, J. (1982). The Solution for the Branching Factor of the Alpha-Beta Pruning Algorithm and Its Optimality. <em>Communications of the ACM</em>, <em>25</em>(8), 559-564.
+</div>
+<div id="ref-pearl1984heuristics" class="csl-entry" role="listitem">
+Pearl, J. (1984). <em>Heuristics: Intelligent Search Strategies for Computer Problem Solving</em>. Addison-Wesley.
+</div>
+<div id="ref-pearl1987search" class="csl-entry" role="listitem">
+Pearl, J. y Korf, R. E. (1987). Search Techniques. <em>Annual Review of Computer Science</em>, <em>2</em>, 451-467.
+</div>
+<div id="ref-romera2024mathematical" class="csl-entry" role="listitem">
+Romera-Paredes, B., Barekatain, M., Novikov, A., Balog, M., et al. (2024). Mathematical discoveries from program search with large language models. <em>Nature</em>, <em>625</em>(7995), 468-475.
+</div>
+<div id="ref-russell2019human" class="csl-entry" role="listitem">
+Russell, S. (2019). <em>Human Compatible: Artificial Intelligence and the Problem of Control</em>. Viking.
+</div>
+<div id="ref-russell1991right" class="csl-entry" role="listitem">
+Russell, S. y Wefald, E. (1991). <em>Do the Right Thing: Studies in Limited Rationality</em>. MIT Press.
+</div>
+<div id="ref-samuel1959some" class="csl-entry" role="listitem">
+Samuel, A. L. (1959). Some Studies in Machine Learning Using the Game of Checkers. <em>IBM Journal of Research and Development</em>, <em>3</em>(3), 210-229.
+</div>
+<div id="ref-silver2016mastering" class="csl-entry" role="listitem">
+Silver, D., Huang, A., Maddison, C. J., Guez, A., Sifre, L., Van Den Driessche, G., Schrittwieser, J., Antonoglou, I., Panneershelvam, V., Lanctot, M., et al. (2016). Mastering the game of Go with deep neural networks and tree search. <em>nature</em>, <em>529</em>(7587), 484-489.
+</div>
+<div id="ref-silver2018general" class="csl-entry" role="listitem">
+Silver, D., Hubert, T., Schrittwieser, J., Antonoglou, I., Lai, M., Guez, A., et al. (2018). A general reinforcement learning algorithm that masters chess, shogi, and <span>Go</span> through self-play. <em>Science</em>, <em>362</em>(6419), 1140-1144.
+</div>
+<div id="ref-simon1962architecture" class="csl-entry" role="listitem">
+Simon, H. A. (1962). The Architecture of Complexity. <em>Proceedings of the American Philosophical Society</em>, <em>106</em>(6), 467-482.
+</div>
+<div id="ref-slagle1963heuristic" class="csl-entry" role="listitem">
+Slagle, J. R. (1963). A Heuristic Program that Solves Symbolic Integration Problems in Freshman Calculus. <em>Journal of the ACM</em>, <em>10</em>(4), 507-520.
+</div>
+<div id="ref-sutton2019bitter" class="csl-entry" role="listitem">
+Sutton, R. S. (2019). <em>The Bitter Lesson</em>. <a href="http://www.incompleteideas.net/IncIdeas/BitterLesson.html" class="uri">http://www.incompleteideas.net/IncIdeas/BitterLesson.html</a>.
+</div>
+<div id="ref-trinh2024solving" class="csl-entry" role="listitem">
+Trinh, T. H., Wu, Y., Le, Q. V., He, H. y Luong, T. (2024). Solving olympiad geometry without human demonstrations. <em>Nature</em>, <em>625</em>, 476-482.
+</div>
+<div id="ref-yao2023tree" class="csl-entry" role="listitem">
+Yao, S., Yu, D., Zhao, J., Shafran, I., Griffiths, T. L., Cao, Y. y Narasimhan, K. (2023). Tree of Thoughts: Deliberate Problem Solving with Large Language Models. <em>Advances in Neural Information Processing Systems</em>, <em>36</em>.
+</div>
+</div>
+
+<nav class="pasos"><a class="ant" href="capitulo-18-logica-y-razonamiento.html"><span>Anterior</span><span class="n">18</span> Lógica y Razonamiento</a><a class="sig" href="capitulo-20-incertidumbre-y-causalidad.html"><span>Siguiente</span><span class="n">20</span> Incertidumbre y Causalidad</a></nav>
+<footer class="pie">© 2026 Felipe Bravo Márquez y Claudio Gutiérrez · <a href="https://creativecommons.org/licenses/by-nc-nd/4.0/deed.es" rel="license">CC BY-NC-ND 4.0</a></footer>
+  </main>
+</div>
+<script src="busqueda.js"></script>
+<script src="sitio.js"></script>
+</body>
+</html>

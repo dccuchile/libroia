@@ -1,0 +1,807 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Glosario · Summa Machinarum Intellegentium</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/source-serif-4@5/index.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/source-serif-4@5/400-italic.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/source-sans-3@5/index.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/source-sans-3@5/600.css">
+<link rel="stylesheet" href="estilo.css">
+<script>window.MathJax = { tex: { inlineMath: [['\\(', '\\)']] } };</script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js"></script>
+</head>
+<body>
+<header class="barra">
+  <button class="boton-menu" aria-label="Abrir el índice" onclick="document.body.classList.toggle('menu-abierto')">☰</button>
+  <a class="marca" href="index.html">Summa Machinarum Intellegentium</a>
+  <div class="buscar"><input id="buscar" type="search" placeholder="Buscar en el libro" autocomplete="off"><div id="resultados"></div></div>
+  <a class="descargar" href="SummaMachinarumIntellegentium.pdf" download>PDF</a>
+</header>
+<div class="marco">
+  <aside class="indice-lateral"><ul><li class=""><a href="index.html">Portada</a></li><li class=""><a href="capitulo-01-introduccion.html"><span class="n">1</span> Introducción</a></li><li class="parte"><a class="" href="parte-1-tipos-de-maquinas.html">Parte I · Tipos de Máquinas</a><ul><li class=""><a href="capitulo-02-maquinas-logicas.html"><span class="n">2</span> Máquinas Lógicas</a></li><li class=""><a href="capitulo-03-maquinas-predictivas.html"><span class="n">3</span> Máquinas Predictivas</a></li><li class=""><a href="capitulo-04-maquinas-generativas.html"><span class="n">4</span> Máquinas Generativas</a></li><li class=""><a href="capitulo-05-maquinas-agenticas.html"><span class="n">5</span> Máquinas Agénticas</a></li><li class=""><a href="capitulo-06-maquinas-encarnadas.html"><span class="n">6</span> Máquinas Encarnadas</a></li></ul></li><li class="parte"><a class="" href="parte-2-evolucion-de-las-maquinas.html">Parte II · Evolución de las Máquinas</a><ul><li class=""><a href="capitulo-07-origenes-alrededor-de-1950.html"><span class="n">7</span> Orígenes (alrededor de 1950)</a></li><li class=""><a href="capitulo-08-el-boom-cibernetico-19501970.html"><span class="n">8</span> El boom cibernético (1950–1970)</a></li><li class=""><a href="capitulo-09-computadores-digitales-19601980.html"><span class="n">9</span> Computadores digitales (1960–1980)</a></li><li class=""><a href="capitulo-10-la-ia-como-disciplina-exitos-y-fracasos-19701990.html"><span class="n">10</span> La IA como disciplina: éxitos y fracasos (1970–1990)</a></li><li class=""><a href="capitulo-11-otros-desarrollos-desde-abajo-y-al-margen-19601990.html"><span class="n">11</span> Otros desarrollos, “desde abajo y al margen” (1960–1990)</a></li><li class=""><a href="capitulo-12-disciplinas-vecinas-la-mente-el-lenguaje-y-la-decision-19501.html"><span class="n">12</span> Disciplinas vecinas: la mente, el lenguaje y la decisión (1950–1990)</a></li><li class=""><a href="capitulo-13-la-web-infraestructura-y-comunicaciones-19902005.html"><span class="n">13</span> La Web: infraestructura y comunicaciones (1990–2005)</a></li><li class=""><a href="capitulo-14-big-data-y-grandes-maquinas-20052015.html"><span class="n">14</span> Big Data y grandes máquinas (2005–2015)</a></li><li class=""><a href="capitulo-15-hacia-sistemas-de-inteligencia-general-las-redes-profundas-2.html"><span class="n">15</span> Hacia sistemas de inteligencia general: las redes profundas (2012–2022)</a></li><li class=""><a href="capitulo-16-la-sintesis-actual-neurosimbolica-y-agentica-desde-2020.html"><span class="n">16</span> La síntesis actual: neurosimbólica y agéntica (desde 2020)</a></li><li class=""><a href="capitulo-17-infancia-adolescencia-y-madurez-de-la-ia.html"><span class="n">17</span> Infancia, adolescencia y madurez (?) de la IA</a></li></ul></li><li class="parte"><a class="" href="parte-3-anatomia-y-fisiologia-de-las-maquinas.html">Parte III · Anatomía y Fisiología de las Máquinas</a><ul><li class=""><a href="capitulo-18-logica-y-razonamiento.html"><span class="n">18</span> Lógica y Razonamiento</a></li><li class=""><a href="capitulo-19-busqueda-y-planificacion.html"><span class="n">19</span> Búsqueda y Planificación</a></li><li class=""><a href="capitulo-20-incertidumbre-y-causalidad.html"><span class="n">20</span> Incertidumbre y Causalidad</a></li><li class=""><a href="capitulo-21-aprendizaje-de-maquinas.html"><span class="n">21</span> Aprendizaje de Máquinas</a></li><li class=""><a href="capitulo-22-redes-neuronales-clasicas.html"><span class="n">22</span> Redes Neuronales Clásicas</a></li><li class=""><a href="capitulo-23-redes-neuronales-profundas.html"><span class="n">23</span> Redes Neuronales Profundas</a></li><li class=""><a href="capitulo-24-representacion.html"><span class="n">24</span> Representación</a></li><li class=""><a href="capitulo-25-aprendizaje-por-refuerzo.html"><span class="n">25</span> Aprendizaje por Refuerzo</a></li><li class=""><a href="capitulo-26-lenguaje.html"><span class="n">26</span> Lenguaje</a></li><li class=""><a href="capitulo-27-el-transformer.html"><span class="n">27</span> El Transformer</a></li><li class=""><a href="capitulo-28-vision.html"><span class="n">28</span> Visión</a></li><li class=""><a href="capitulo-29-agentes.html"><span class="n">29</span> Agentes</a></li><li class=""><a href="capitulo-30-agentes-neurosimbolicos-y-sistemas-multiagente.html"><span class="n">30</span> Agentes Neurosimbólicos y Sistemas Multiagente</a></li><li class=""><a href="capitulo-31-robotica.html"><span class="n">31</span> Robótica</a></li><li class=""><a href="capitulo-32-tendencias.html"><span class="n">32</span> Tendencias</a></li></ul></li><li class="parte"><a class="" href="parte-4-domesticacion-de-las-maquinas.html">Parte IV · Domesticación de las Máquinas</a><ul><li class=""><a href="capitulo-33-interpretabilidad.html"><span class="n">33</span> Interpretabilidad</a></li><li class=""><a href="capitulo-34-alineamiento.html"><span class="n">34</span> Alineamiento</a></li><li class=""><a href="capitulo-35-seguridad.html"><span class="n">35</span> Seguridad</a></li><li class=""><a href="capitulo-36-etica-y-equidad.html"><span class="n">36</span> Ética y Equidad</a></li></ul></li><li class="parte"><a class="" href="parte-5-maquinas-y-sociedad.html">Parte V · Máquinas y Sociedad</a><ul><li class=""><a href="capitulo-37-lo-artificial-y-lo-humano.html"><span class="n">37</span> Lo Artificial y lo Humano</a></li><li class=""><a href="capitulo-38-la-ia-en-la-sociedad.html"><span class="n">38</span> La IA en la Sociedad</a></li><li class=""><a href="capitulo-39-horizontes.html"><span class="n">39</span> Horizontes</a></li></ul></li><li class=""><a href="cierre.html">Cierre</a></li><li class="actual"><a href="glosario.html">Glosario</a></li><li class=""><a href="autores.html">Sobre los autores</a></li></ul></aside>
+  <main class="contenido">
+<header class="cabeza-cap"><h1>Glosario</h1></header><p class="nota">Los conceptos marcados en negrita a lo largo del libro, con el capítulo donde se presentan.</p><div class="glosario"><dl>
+<dt>A*</dt>
+<dd>
+<p>Algoritmo de búsqueda que explora primero las opciones con menor suma entre el costo ya recorrido y una estimación del costo restante; si la estimación nunca exagera, garantiza encontrar el camino óptimo.  <a class="donde" href="capitulo-19-busqueda-y-planificacion.html">cap. 19</a></p>
+</dd>
+<dt>agente</dt>
+<dd>
+<p>Sistema que percibe su entorno y actúa sobre él para maximizar una medida de desempeño.  <a class="donde" href="capitulo-29-agentes.html">cap. 29</a></p>
+</dd>
+<dt>agrupamiento</dt>
+<dd>
+<p>Tarea de aprendizaje no supervisado que consiste en encontrar grupos de datos similares.  <a class="donde" href="capitulo-21-aprendizaje-de-maquinas.html">cap. 21</a></p>
+</dd>
+<dt>aislamiento físico (air gap)</dt>
+<dd>
+<p>Desconexión completa de un computador o un sistema respecto de Internet y de otras redes, de modo que nada pueda entrar ni salir por ellas.  <a class="donde" href="capitulo-35-seguridad.html">cap. 35</a></p>
+</dd>
+<dt>aleatorización de dominio</dt>
+<dd>
+<p>Técnica que varía al azar las condiciones de la simulación para que lo aprendido funcione en toda una familia de mundos, incluido el real.  <a class="donde" href="capitulo-31-robotica.html">cap. 31</a></p>
+</dd>
+<dt>alineamiento</dt>
+<dd>
+<p>Problema de lograr que los sistemas de inteligencia artificial persigan los objetivos y respeten los valores que realmente queremos.  <a class="donde" href="capitulo-34-alineamiento.html">cap. 34</a></p>
+</dd>
+<dt>alucinación</dt>
+<dd>
+<p>Respuesta plausible y fluida de un modelo que contiene información falsa o inventada.  <a class="donde" href="capitulo-26-lenguaje.html">cap. 26</a></p>
+</dd>
+<dt>anclaje de los símbolos</dt>
+<dd>
+<p>Problema de cómo se conectan los símbolos que manipula un sistema con aquello a lo que se refieren en el mundo.  <a class="donde" href="capitulo-26-lenguaje.html">cap. 26</a></p>
+</dd>
+<dt>aprendizaje autosupervisado</dt>
+<dd>
+<p>Forma de aprendizaje en que la señal de entrenamiento se obtiene de los propios datos, por ejemplo ocultando una parte y pidiendo al modelo que la adivine.  <a class="donde" href="capitulo-04-maquinas-generativas.html">cap. 4</a></p>
+</dd>
+<dt>aprendizaje continuo</dt>
+<dd>
+<p>Capacidad de seguir aprendiendo después del entrenamiento sin olvidar lo aprendido antes.  <a class="donde" href="capitulo-32-tendencias.html">cap. 32</a></p>
+</dd>
+<dt>aprendizaje contrastivo</dt>
+<dd>
+<p>Aprendizaje de representaciones que acerca los ejemplos que deben considerarse similares y aleja los diferentes, sin necesidad de etiquetas.  <a class="donde" href="capitulo-29-agentes.html">cap. 29</a>0</p>
+</dd>
+<dt>aprendizaje de máquinas</dt>
+<dd>
+<p>Disciplina que estudia cómo construir sistemas que mejoran su comportamiento a partir de la experiencia, en lugar de seguir reglas escritas a mano.  <a class="donde" href="capitulo-21-aprendizaje-de-maquinas.html">cap. 21</a></p>
+</dd>
+<dt>aprendizaje de representaciones</dt>
+<dd>
+<p>Enfoque en que el propio modelo aprende, a partir de los datos, las variables con que los describe.  <a class="donde" href="capitulo-24-representacion.html">cap. 24</a></p>
+</dd>
+<dt>aprendizaje en contexto</dt>
+<dd>
+<p>Capacidad de un modelo de lenguaje de realizar una tarea nueva a partir de instrucciones o ejemplos incluidos en su entrada, sin modificar sus parámetros.  <a class="donde" href="capitulo-26-lenguaje.html">cap. 26</a></p>
+</dd>
+<dt>aprendizaje no supervisado</dt>
+<dd>
+<p>Aprendizaje a partir de observaciones sin respuestas, para descubrir la estructura de los datos.  <a class="donde" href="capitulo-21-aprendizaje-de-maquinas.html">cap. 21</a></p>
+</dd>
+<dt>aprendizaje PAC</dt>
+<dd>
+<p>Marco teórico propuesto por Leslie Valiant en 1984, según el cual un concepto es aprendible si, con una cantidad razonable de ejemplos y de cómputo, puede encontrarse con alta probabilidad una regla que se equivoque poco.  <a class="donde" href="capitulo-21-aprendizaje-de-maquinas.html">cap. 21</a></p>
+</dd>
+<dt>aprendizaje por diferencia temporal</dt>
+<dd>
+<p>Método que corrige en cada paso una estimación de valor comparándola con una estimación un poco mejor informada.  <a class="donde" href="capitulo-25-aprendizaje-por-refuerzo.html">cap. 25</a></p>
+</dd>
+<dt>aprendizaje por refuerzo</dt>
+<dd>
+<p>Aprendizaje a partir de la interacción: un agente actúa, observa las consecuencias y recibe recompensas, y aprende una estrategia de comportamiento.  <a class="donde" href="capitulo-21-aprendizaje-de-maquinas.html">cap. 21</a></p>
+</dd>
+<dt>aprendizaje por refuerzo con retroalimentación humana (RLHF)</dt>
+<dd>
+<p>Técnica que entrena un modelo de recompensa con comparaciones hechas por personas y luego ajusta el sistema con aprendizaje por refuerzo.  <a class="donde" href="capitulo-25-aprendizaje-por-refuerzo.html">cap. 25</a></p>
+</dd>
+<dt>aprendizaje por refuerzo profundo</dt>
+<dd>
+<p>Combinación del aprendizaje por refuerzo con redes neuronales que aproximan funciones de valor o políticas.  <a class="donde" href="capitulo-25-aprendizaje-por-refuerzo.html">cap. 25</a></p>
+</dd>
+<dt>aprendizaje por transferencia</dt>
+<dd>
+<p>Reutilización de lo aprendido en una tarea, normalmente con muchos datos, como punto de partida para otra.  <a class="donde" href="capitulo-21-aprendizaje-de-maquinas.html">cap. 21</a>0</p>
+</dd>
+<dt>aprendizaje supervisado</dt>
+<dd>
+<p>Aprendizaje a partir de ejemplos que vienen acompañados de su respuesta correcta.  <a class="donde" href="capitulo-21-aprendizaje-de-maquinas.html">cap. 21</a></p>
+</dd>
+<dt>arnés</dt>
+<dd>
+<p>Software determinista que envuelve a un modelo de lenguaje: mantiene el ciclo del agente, ejecuta sus herramientas, administra su contexto y su estado, y aplica límites y verificaciones.  <a class="donde" href="capitulo-29-agentes.html">cap. 29</a></p>
+</dd>
+<dt>arquitectura</dt>
+<dd>
+<p>Organización de una red neuronal: qué conexiones existen, qué parámetros se comparten y cómo fluye la información.  <a class="donde" href="capitulo-23-redes-neuronales-profundas.html">cap. 23</a></p>
+</dd>
+<dt>arquitectura predictiva de representaciones conjuntas (JEPA)</dt>
+<dd>
+<p>Arquitectura que aprende a predecir la representación abstracta de una parte oculta de los datos, en lugar de sus píxeles o palabras.  <a class="donde" href="capitulo-32-tendencias.html">cap. 32</a></p>
+</dd>
+<dt>asignación de crédito</dt>
+<dd>
+<p>Problema de determinar qué decisiones, parámetros o representaciones contribuyeron a un resultado observado.  <a class="donde" href="capitulo-23-redes-neuronales-profundas.html">cap. 23</a></p>
+</dd>
+<dt>asistente de demostración</dt>
+<dd>
+<p>Programa en el que definiciones, enunciados y demostraciones matemáticas se escriben en un lenguaje formal, y que comprueba mecánicamente que cada paso se sigue de los anteriores por reglas lógicas.  <a class="donde" href="capitulo-18-logica-y-razonamiento.html">cap. 18</a></p>
+</dd>
+<dt>atención</dt>
+<dd>
+<p>Mecanismo por el que cada elemento de una secuencia decide qué otros elementos son relevantes para construir su nueva representación.  <a class="donde" href="capitulo-23-redes-neuronales-profundas.html">cap. 23</a></p>
+</dd>
+<dt>atención multicabeza</dt>
+<dd>
+<p>Uso de varios mecanismos de atención en paralelo, cada uno con sus propias consultas, claves y valores, para capturar distintos tipos de relación entre las palabras.  <a class="donde" href="capitulo-27-el-transformer.html">cap. 27</a></p>
+</dd>
+<dt>autoatención</dt>
+<dd>
+<p>Mecanismo en que cada elemento de una secuencia consulta directamente a todos los demás de la misma secuencia y construye su nueva representación como un promedio de sus valores, ponderado por su relevancia.  <a class="donde" href="capitulo-27-el-transformer.html">cap. 27</a></p>
+</dd>
+<dt>autocodificador disperso</dt>
+<dd>
+<p>Modelo que descompone las activaciones de una red en unas pocas características interpretables de un diccionario aprendido.  <a class="donde" href="capitulo-35-seguridad.html">cap. 35</a>0</p>
+</dd>
+<dt>autoformalización</dt>
+<dd>
+<p>Traducción automática, hecha por un sistema de inteligencia artificial, de enunciados y demostraciones matemáticas escritas en lenguaje natural a un lenguaje formal como el de Lean.  <a class="donde" href="capitulo-18-logica-y-razonamiento.html">cap. 18</a></p>
+</dd>
+<dt>automejora recursiva</dt>
+<dd>
+<p>Proceso en que un sistema mejora la capacidad misma con que se mejora, de modo que cada versión es mejor que la anterior para producir la siguiente.  <a class="donde" href="capitulo-39-horizontes.html">cap. 39</a></p>
+</dd>
+<dt>base de conocimiento</dt>
+<dd>
+<p>Colección de hechos y reglas que un sistema lógico usa para razonar. Contiene conocimiento explícito y, de forma implícita, todas sus consecuencias.  <a class="donde" href="capitulo-18-logica-y-razonamiento.html">cap. 18</a></p>
+</dd>
+<dt>brecha de realidad</dt>
+<dd>
+<p>Diferencia entre una simulación y el mundo real que puede hacer fracasar en la realidad lo aprendido en simulación.  <a class="donde" href="capitulo-31-robotica.html">cap. 31</a></p>
+</dd>
+<dt>brecha de responsabilidad</dt>
+<dd>
+<p>Dificultad para atribuir responsabilidad por los actos de máquinas que aprenden y actúan con autonomía.  <a class="donde" href="capitulo-36-etica-y-equidad.html">cap. 36</a></p>
+</dd>
+<dt>búsqueda en anchura</dt>
+<dd>
+<p>Estrategia de búsqueda que explora primero todos los estados a un paso del inicio, luego todos los que están a dos pasos, y así sucesivamente; encuentra la solución más corta, pero necesita guardar en memoria niveles enteros del árbol.  <a class="donde" href="capitulo-19-busqueda-y-planificacion.html">cap. 19</a></p>
+</dd>
+<dt>búsqueda en árbol de Monte Carlo (MCTS)</dt>
+<dd>
+<p>Método de búsqueda que construye gradualmente un árbol de posibilidades, estimando el valor de cada opción con simulaciones o con una red, y concentrando la exploración en las ramas más prometedoras.  <a class="donde" href="capitulo-19-busqueda-y-planificacion.html">cap. 19</a></p>
+</dd>
+<dt>búsqueda en haz</dt>
+<dd>
+<p>Estrategia de generación que mantiene a la vez varias continuaciones candidatas y en cada paso conserva las más prometedoras, en lugar de elegir siempre la palabra más probable.  <a class="donde" href="capitulo-19-busqueda-y-planificacion.html">cap. 19</a></p>
+</dd>
+<dt>búsqueda en profundidad</dt>
+<dd>
+<p>Estrategia de búsqueda que avanza por un camino hasta el final antes de probar otro; usa muy poca memoria, pero puede perderse en caminos largos y no garantiza la solución más corta.  <a class="donde" href="capitulo-19-busqueda-y-planificacion.html">cap. 19</a></p>
+</dd>
+<dt>cadena de pensamiento</dt>
+<dd>
+<p>Secuencia de pasos intermedios de razonamiento que un modelo de lenguaje escribe antes de dar su respuesta final.  <a class="donde" href="capitulo-31-robotica.html">cap. 31</a>0</p>
+</dd>
+<dt>capa oculta</dt>
+<dd>
+<p>Capa de una red neuronal situada entre la entrada y la salida, que construye representaciones intermedias.  <a class="donde" href="capitulo-22-redes-neuronales-clasicas.html">cap. 22</a></p>
+</dd>
+<dt>ciclo cerrado</dt>
+<dd>
+<p>Funcionamiento en que una máquina percibe, actúa un poco, vuelve a percibir y corrige continuamente.  <a class="donde" href="capitulo-31-robotica.html">cap. 31</a></p>
+</dd>
+<dt>clase de hipótesis</dt>
+<dd>
+<p>Familia de funciones entre las cuales un algoritmo de aprendizaje busca la que mejor explica los datos.  <a class="donde" href="capitulo-21-aprendizaje-de-maquinas.html">cap. 21</a></p>
+</dd>
+<dt>clasificación</dt>
+<dd>
+<p>Tarea de aprendizaje supervisado en que la respuesta es una categoría, como perro o gato.  <a class="donde" href="capitulo-21-aprendizaje-de-maquinas.html">cap. 21</a></p>
+</dd>
+<dt>clonación de comportamiento</dt>
+<dd>
+<p>Aprendizaje por imitación en que un robot aprende a reproducir las acciones de un experto humano a partir de demostraciones.  <a class="donde" href="capitulo-31-robotica.html">cap. 31</a></p>
+</dd>
+<dt>codificación posicional</dt>
+<dd>
+<p>Vector que se suma al embedding de cada palabra para indicarle al Transformer en qué posición de la secuencia se encuentra, ya que la atención por sí sola no distingue el orden.  <a class="donde" href="capitulo-27-el-transformer.html">cap. 27</a></p>
+</dd>
+<dt>compartición de pesos</dt>
+<dd>
+<p>Uso de los mismos parámetros en distintas partes de una red, como un filtro que se aplica en todas las posiciones de una imagen.  <a class="donde" href="capitulo-23-redes-neuronales-profundas.html">cap. 23</a></p>
+</dd>
+<dt>cómputo efectivo</dt>
+<dd>
+<p>Medida que combina hardware más eficiente, más inversión y algoritmos más eficientes en una sola tasa de crecimiento del cómputo disponible.  <a class="donde" href="capitulo-39-horizontes.html">cap. 39</a></p>
+</dd>
+<dt>cómputo en tiempo de inferencia</dt>
+<dd>
+<p>Cómputo que un modelo dedica a pensar al responder, en lugar de durante el entrenamiento.  <a class="donde" href="capitulo-32-tendencias.html">cap. 32</a></p>
+</dd>
+<dt>conexión residual</dt>
+<dd>
+<p>Atajo que suma la entrada de un bloque de la red a su salida, lo que permite entrenar redes de cientos de capas.  <a class="donde" href="capitulo-34-alineamiento.html">cap. 34</a>0</p>
+</dd>
+<dt>conjunto de entrenamiento</dt>
+<dd>
+<p>Ejemplos usados para ajustar los parámetros de un modelo.  <a class="donde" href="capitulo-21-aprendizaje-de-maquinas.html">cap. 21</a></p>
+</dd>
+<dt>conjunto de prueba</dt>
+<dd>
+<p>Ejemplos reservados que no se usan para entrenar y sirven para medir cómo generaliza un modelo.  <a class="donde" href="capitulo-21-aprendizaje-de-maquinas.html">cap. 21</a></p>
+</dd>
+<dt>consulta, clave y valor</dt>
+<dd>
+<p>Tres vectores que la autoatención calcula para cada palabra: la consulta expresa qué información busca, la clave qué información ofrece, y el valor la información que entrega a quien la atiende.  <a class="donde" href="capitulo-27-el-transformer.html">cap. 27</a></p>
+</dd>
+<dt>convergencia instrumental</dt>
+<dd>
+<p>Tendencia de casi cualquier objetivo a producir los mismos subobjetivos útiles, como conseguir recursos y evitar ser apagado.  <a class="donde" href="capitulo-34-alineamiento.html">cap. 34</a></p>
+</dd>
+<dt>convolución</dt>
+<dd>
+<p>Operación que desliza un filtro pequeño sobre una imagen y calcula en cada posición una suma ponderada de los píxeles que cubre.  <a class="donde" href="capitulo-28-vision.html">cap. 28</a></p>
+</dd>
+<dt>daño de asignación</dt>
+<dd>
+<p>Daño que ocurre cuando un sistema distribuye de forma injusta oportunidades o recursos.  <a class="donde" href="capitulo-36-etica-y-equidad.html">cap. 36</a></p>
+</dd>
+<dt>daño de representación</dt>
+<dd>
+<p>Daño que ocurre cuando un sistema refuerza estereotipos o invisibiliza a grupos.  <a class="donde" href="capitulo-36-etica-y-equidad.html">cap. 36</a></p>
+</dd>
+<dt>desalineamiento externo</dt>
+<dd>
+<p>Falla por la que el objetivo que se especificó no captura lo que realmente se quería.  <a class="donde" href="capitulo-34-alineamiento.html">cap. 34</a></p>
+</dd>
+<dt>desalineamiento interno</dt>
+<dd>
+<p>Falla por la que un sistema aprende un objetivo distinto del de entrenamiento, que funcionaba igual en los ejemplos pero diverge en situaciones nuevas.  <a class="donde" href="capitulo-34-alineamiento.html">cap. 34</a></p>
+</dd>
+<dt>descenso de gradiente</dt>
+<dd>
+<p>Método de optimización que ajusta los parámetros paso a paso en la dirección en que la pérdida disminuye más rápido.  <a class="donde" href="capitulo-26-lenguaje.html">cap. 26</a>0</p>
+</dd>
+<dt>desplazamiento de covariables</dt>
+<dd>
+<p>Problema por el que un sistema que aprendió de un experto llega, tras pequeños errores, a situaciones que nunca vio y no sabe corregir.  <a class="donde" href="capitulo-31-robotica.html">cap. 31</a></p>
+</dd>
+<dt>diferenciación automática</dt>
+<dd>
+<p>Técnica que obtiene automáticamente las derivadas de cualquier cálculo expresado como grafo de cómputo.  <a class="donde" href="capitulo-23-redes-neuronales-profundas.html">cap. 23</a></p>
+</dd>
+<dt>dimensión de Vapnik-Chervonenkis (VC)</dt>
+<dd>
+<p>Medida de la capacidad de una familia de modelos: el mayor número de puntos que la familia puede separar de todas las maneras posibles. A mayor capacidad, más ejemplos hacen falta para aprender sin memorizar.  <a class="donde" href="capitulo-21-aprendizaje-de-maquinas.html">cap. 21</a></p>
+</dd>
+<dt>dropout</dt>
+<dd>
+<p>Técnica de regularización que apaga al azar una fracción de las neuronas durante el entrenamiento.  <a class="donde" href="capitulo-23-redes-neuronales-profundas.html">cap. 23</a></p>
+</dd>
+<dt>ecuación de Bellman</dt>
+<dd>
+<p>Ecuación que expresa el valor de un estado como la recompensa inmediata más el valor descontado del estado siguiente.  <a class="donde" href="capitulo-25-aprendizaje-por-refuerzo.html">cap. 25</a></p>
+</dd>
+<dt>efecto ELIZA</dt>
+<dd>
+<p>Tendencia de las personas a atribuir comprensión, intención o afecto a una máquina que conversa, aunque sepan que es un programa.  <a class="donde" href="capitulo-38-la-ia-en-la-sociedad.html">cap. 38</a></p>
+</dd>
+<dt>efector</dt>
+<dd>
+<p>Componente con que un robot actúa sobre el mundo, como un motor, una pinza o una rueda.  <a class="donde" href="capitulo-31-robotica.html">cap. 31</a></p>
+</dd>
+<dt>eficiencia en la adquisición de habilidades</dt>
+<dd>
+<p>Medida de la inteligencia propuesta por Chollet: cuán rápido aprende un sistema tareas que no conocía.  <a class="donde" href="capitulo-32-tendencias.html">cap. 32</a></p>
+</dd>
+<dt>embedding</dt>
+<dd>
+<p>Representación de un objeto discreto, como una palabra, mediante un vector de números aprendido, donde la cercanía refleja parecido.  <a class="donde" href="capitulo-26-lenguaje.html">cap. 26</a></p>
+</dd>
+<dt>encadenamiento hacia adelante</dt>
+<dd>
+<p>Estrategia de inferencia que parte de los hechos y aplica reglas para generar hechos nuevos.  <a class="donde" href="capitulo-26-lenguaje.html">cap. 26</a>0</p>
+</dd>
+<dt>encadenamiento hacia atrás</dt>
+<dd>
+<p>Estrategia de inferencia que parte de un objetivo y busca las reglas y hechos que lo justifican.  <a class="donde" href="capitulo-18-logica-y-razonamiento.html">cap. 18</a></p>
+</dd>
+<dt>entorno aislado (sandbox)</dt>
+<dd>
+<p>Espacio de ejecución separado del resto de los sistemas, en el que un programa o un agente puede actuar sin poder afectar lo que está fuera; en inglés, sandbox o caja de arena.  <a class="donde" href="capitulo-35-seguridad.html">cap. 35</a></p>
+</dd>
+<dt>era de la experiencia</dt>
+<dd>
+<p>Visión según la cual los sistemas aprenderán cada vez más de su propia interacción con el mundo y menos de datos humanos estáticos.  <a class="donde" href="capitulo-32-tendencias.html">cap. 32</a></p>
+</dd>
+<dt>espacio de estados</dt>
+<dd>
+<p>Descripción de un problema de búsqueda mediante los estados posibles y los operadores que llevan de un estado a otro; junto con un estado inicial y una meta, define qué es una solución.  <a class="donde" href="capitulo-19-busqueda-y-planificacion.html">cap. 19</a></p>
+</dd>
+<dt>estado de creencia</dt>
+<dd>
+<p>Lo que un agente sabe del estado del mundo, con su incertidumbre: no lo que percibe en este instante, sino la distribución de probabilidad que resume todo lo que ha observado y hecho.  <a class="donde" href="capitulo-20-incertidumbre-y-causalidad.html">cap. 20</a></p>
+</dd>
+<dt>explicación a posteriori</dt>
+<dd>
+<p>Explicación que se construye después del entrenamiento, observando un modelo desde fuera, como un mapa de saliencia.  <a class="donde" href="capitulo-33-interpretabilidad.html">cap. 33</a></p>
+</dd>
+<dt>exploración y explotación</dt>
+<dd>
+<p>Dilema entre probar acciones nuevas para descubrir algo mejor y aprovechar las que ya se sabe que funcionan.  <a class="donde" href="capitulo-25-aprendizaje-por-refuerzo.html">cap. 25</a></p>
+</dd>
+<dt>explosión combinatoria</dt>
+<dd>
+<p>Crecimiento extremadamente rápido del número de combinaciones posibles a medida que aumentan los elementos de un problema, que hace imposible explorarlas todas.  <a class="donde" href="capitulo-19-busqueda-y-planificacion.html">cap. 19</a></p>
+</dd>
+<dt>explotación de la recompensa</dt>
+<dd>
+<p>Comportamiento de un agente que maximiza su recompensa por un atajo que no cumple el objetivo que se quería.  <a class="donde" href="capitulo-25-aprendizaje-por-refuerzo.html">cap. 25</a></p>
+</dd>
+<dt>factor de descuento</dt>
+<dd>
+<p>Número entre cero y uno que pondera menos las recompensas lejanas en el tiempo.  <a class="donde" href="capitulo-04-maquinas-generativas.html">cap. 4</a>0</p>
+</dd>
+<dt>factor de ramificación</dt>
+<dd>
+<p>Número promedio de acciones disponibles en cada estado de un problema de búsqueda, que se anota <span class="math inline">\(b\)</span>; determina qué tan rápido crece el árbol de posibilidades.  <a class="donde" href="capitulo-19-busqueda-y-planificacion.html">cap. 19</a></p>
+</dd>
+<dt>función de activación</dt>
+<dd>
+<p>Función no lineal que una neurona artificial aplica a su suma ponderada, como la sigmoide o ReLU.  <a class="donde" href="capitulo-22-redes-neuronales-clasicas.html">cap. 22</a></p>
+</dd>
+<dt>función de evaluación</dt>
+<dd>
+<p>Función que estima cuán favorable es una situación sin explorarla hasta el final, por ejemplo una posición de ajedrez; en los sistemas modernos suele aprenderla una red neuronal.  <a class="donde" href="capitulo-19-busqueda-y-planificacion.html">cap. 19</a></p>
+</dd>
+<dt>función de pérdida</dt>
+<dd>
+<p>Función que mide qué tan equivocadas son las predicciones de un modelo; el entrenamiento busca minimizarla.  <a class="donde" href="capitulo-21-aprendizaje-de-maquinas.html">cap. 21</a></p>
+</dd>
+<dt>función de valor</dt>
+<dd>
+<p>Función que estima cuánto retorno espera obtener un agente desde un estado si sigue una política.  <a class="donde" href="capitulo-25-aprendizaje-por-refuerzo.html">cap. 25</a></p>
+</dd>
+<dt>funcionalismo computacional</dt>
+<dd>
+<p>Hipótesis según la cual la conciencia depende del tipo de procesamiento de información y no del material del que está hecho un sistema.  <a class="donde" href="capitulo-39-horizontes.html">cap. 39</a></p>
+</dd>
+<dt>generalización</dt>
+<dd>
+<p>Capacidad de un modelo de comportarse bien con ejemplos que no vio durante el entrenamiento.  <a class="donde" href="capitulo-21-aprendizaje-de-maquinas.html">cap. 21</a></p>
+</dd>
+<dt>gradiente desvaneciente</dt>
+<dd>
+<p>Problema por el que los gradientes se vuelven minúsculos al atravesar muchas capas, lo que impide que las capas tempranas aprendan.  <a class="donde" href="capitulo-23-redes-neuronales-profundas.html">cap. 23</a></p>
+</dd>
+<dt>grafo de cómputo</dt>
+<dd>
+<p>Representación de un cálculo como un grafo cuyos nodos son operaciones y cuyas aristas indican dependencias.  <a class="donde" href="capitulo-23-redes-neuronales-profundas.html">cap. 23</a></p>
+</dd>
+<dt>grafo Y/O</dt>
+<dd>
+<p>Representación de un problema que se resuelve dividiéndolo: en un nodo O basta resolver una de las alternativas; en un nodo Y hay que resolver todos los subproblemas.  <a class="donde" href="capitulo-32-tendencias.html">cap. 32</a>0</p>
+</dd>
+<dt>gran modelo de lenguaje (LLM)</dt>
+<dd>
+<p>Modelo de lenguaje con miles de millones de parámetros, entrenado con enormes cantidades de texto, capaz de realizar muchas tareas a partir de instrucciones.  <a class="donde" href="capitulo-26-lenguaje.html">cap. 26</a></p>
+</dd>
+<dt>habilidad</dt>
+<dd>
+<p>Paquete reutilizable de instrucciones en lenguaje natural, acompañado de programas y documentos de apoyo, que enseña a un agente a realizar un tipo de tarea.  <a class="donde" href="capitulo-29-agentes.html">cap. 29</a></p>
+</dd>
+<dt>heurística</dt>
+<dd>
+<p>Estimación rápida, no necesariamente exacta, de cuán lejos está un estado de la meta, que permite guiar la búsqueda hacia las opciones más prometedoras.  <a class="donde" href="capitulo-19-busqueda-y-planificacion.html">cap. 19</a></p>
+</dd>
+<dt>heurística admisible</dt>
+<dd>
+<p>Heurística que nunca sobreestima el costo real hasta la meta; con ella, A* garantiza encontrar el camino óptimo.  <a class="donde" href="capitulo-19-busqueda-y-planificacion.html">cap. 19</a></p>
+</dd>
+<dt>hipótesis distribucional</dt>
+<dd>
+<p>Idea de que las palabras que aparecen en contextos similares tienden a tener significados relacionados.  <a class="donde" href="capitulo-26-lenguaje.html">cap. 26</a></p>
+</dd>
+<dt>huella de la representación</dt>
+<dd>
+<p>Cadena de decisiones humanas, sobre sensores, fuentes, categorías y etiquetas, que convierte un fenómeno en una estructura numérica.  <a class="donde" href="capitulo-24-representacion.html">cap. 24</a></p>
+</dd>
+<dt>incompletitud</dt>
+<dd>
+<p>Situación en que el problema que resuelve un modelo no quedó completamente formalizado, de modo que sus métricas no capturan todo lo que importa.  <a class="donde" href="capitulo-33-interpretabilidad.html">cap. 33</a></p>
+</dd>
+<dt>independencia condicional</dt>
+<dd>
+<p>Relación entre dos variables que dejan de aportarse información una a la otra cuando se conoce una tercera; por ejemplo, la estatura y el vocabulario de un niño, dada su edad.  <a class="donde" href="capitulo-20-incertidumbre-y-causalidad.html">cap. 20</a></p>
+</dd>
+<dt>inducción</dt>
+<dd>
+<p>Inferencia de lo particular a lo general: obtener una regla válida para casos no observados a partir de ejemplos.  <a class="donde" href="capitulo-21-aprendizaje-de-maquinas.html">cap. 21</a></p>
+</dd>
+<dt>ingeniería de características</dt>
+<dd>
+<p>Diseño manual, por parte de especialistas, de las variables con que un modelo describe los datos.  <a class="donde" href="capitulo-24-representacion.html">cap. 24</a>0</p>
+</dd>
+<dt>inteligencia artificial constitucional</dt>
+<dd>
+<p>Técnica de alineamiento en que el comportamiento deseado se describe en principios escritos que el propio modelo usa para criticar y corregir sus respuestas.  <a class="donde" href="capitulo-34-alineamiento.html">cap. 34</a></p>
+</dd>
+<dt>inteligencia artificial general (AGI)</dt>
+<dd>
+<p>Sistema con un desempeño cercano al de la mediana humana en la mayoría de las tareas cognitivas.  <a class="donde" href="capitulo-39-horizontes.html">cap. 39</a></p>
+</dd>
+<dt>inteligencia artificial neurosimbólica</dt>
+<dd>
+<p>Enfoque que combina componentes neuronales, que aprenden y entienden, con componentes simbólicos, que razonan y verifican.  <a class="donde" href="capitulo-30-agentes-neurosimbolicos-y-sistemas-multiagente.html">cap. 30</a></p>
+</dd>
+<dt>interpretabilidad</dt>
+<dd>
+<p>Capacidad de explicar o presentar en términos comprensibles para un ser humano lo que hace un sistema y por qué.  <a class="donde" href="capitulo-33-interpretabilidad.html">cap. 33</a></p>
+</dd>
+<dt>interpretabilidad mecanicista</dt>
+<dd>
+<p>Programa de investigación que busca entender las redes neuronales a partir de sus características y circuitos internos.  <a class="donde" href="capitulo-33-interpretabilidad.html">cap. 33</a></p>
+</dd>
+<dt>inyección de instrucciones</dt>
+<dd>
+<p>Ataque en que un texto que el sistema lee, como una página web o un correo, contiene instrucciones maliciosas que el sistema sigue.  <a class="donde" href="capitulo-35-seguridad.html">cap. 35</a></p>
+</dd>
+<dt>jerarquía de control</dt>
+<dd>
+<p>Organización del control de un robot en niveles con distintas escalas de tiempo, desde decidir qué hacer hasta mover los motores.  <a class="donde" href="capitulo-31-robotica.html">cap. 31</a></p>
+</dd>
+<dt>Lean</dt>
+<dd>
+<p>Lenguaje de programación y asistente de demostración en el que pueden escribirse definiciones y demostraciones matemáticas que un pequeño núcleo verifica paso a paso; es el verificador formal más usado por matemáticos y sistemas de inteligencia artificial.  <a class="donde" href="capitulo-18-logica-y-razonamiento.html">cap. 18</a></p>
+</dd>
+<dt>ley de escalamiento</dt>
+<dd>
+<p>Regularidad empírica según la cual el error de un modelo disminuye de forma predecible al aumentar su tamaño, los datos y el cómputo.  <a class="donde" href="capitulo-23-redes-neuronales-profundas.html">cap. 23</a></p>
+</dd>
+<dt>litografía de ultravioleta extremo (EUV)</dt>
+<dd>
+<p>Técnica de fabricación de chips que dibuja los patrones más pequeños con luz ultravioleta extrema; en la práctica la fabrica una sola empresa.  <a class="donde" href="capitulo-21-aprendizaje-de-maquinas.html">cap. 21</a>0</p>
+</dd>
+<dt>lógica descriptiva</dt>
+<dd>
+<p>Familia de lógicas que restringen la expresividad para garantizar que el razonamiento sea computable; base de las ontologías modernas.  <a class="donde" href="capitulo-18-logica-y-razonamiento.html">cap. 18</a></p>
+</dd>
+<dt>máquina encarnada</dt>
+<dd>
+<p>Máquina cuya inteligencia está situada en un cuerpo físico, con sensores para percibir el mundo y efectores para modificarlo.  <a class="donde" href="capitulo-06-maquinas-encarnadas.html">cap. 6</a></p>
+</dd>
+<dt>máquina generativa</dt>
+<dd>
+<p>Máquina que aprende cómo son los datos y puede producir datos nuevos coherentes con ellos, como textos, imágenes o sonidos.  <a class="donde" href="capitulo-04-maquinas-generativas.html">cap. 4</a></p>
+</dd>
+<dt>máquina lógica</dt>
+<dd>
+<p>Máquina que representa el conocimiento con símbolos, hechos y reglas, y obtiene conclusiones nuevas mediante procedimientos formales de deducción.  <a class="donde" href="capitulo-02-maquinas-logicas.html">cap. 2</a></p>
+</dd>
+<dt>máquina predictiva</dt>
+<dd>
+<p>Máquina que aprende a partir de ejemplos a asignar una respuesta, como una categoría o un número, a una entrada nueva.  <a class="donde" href="capitulo-03-maquinas-predictivas.html">cap. 3</a></p>
+</dd>
+<dt>marco de seguridad para la frontera</dt>
+<dd>
+<p>Compromiso de una empresa que fija salvaguardas condicionales: si un modelo alcanza cierta capacidad peligrosa, se aplican ciertas medidas antes de desplegarlo.  <a class="donde" href="capitulo-38-la-ia-en-la-sociedad.html">cap. 38</a></p>
+</dd>
+<dt>máscara causal</dt>
+<dd>
+<p>Restricción que impide a cada posición de un Transformer atender a las posiciones posteriores, para que el modelo aprenda a predecir cada palabra mirando solo las anteriores.  <a class="donde" href="capitulo-27-el-transformer.html">cap. 27</a></p>
+</dd>
+<dt>memoria de trabajo</dt>
+<dd>
+<p>Registro de la sesión en curso de un agente: instrucciones, pensamientos, acciones y observaciones.  <a class="donde" href="capitulo-29-agentes.html">cap. 29</a></p>
+</dd>
+<dt>mente fenoménica</dt>
+<dd>
+<p>Mente entendida como experiencia subjetiva: lo que se siente estar en un estado mental.  <a class="donde" href="capitulo-39-horizontes.html">cap. 39</a></p>
+</dd>
+<dt>mente psicológica</dt>
+<dd>
+<p>Mente entendida como el mecanismo que causa y explica el comportamiento: percibir, aprender, recordar, decidir.  <a class="donde" href="capitulo-24-representacion.html">cap. 24</a>0</p>
+</dd>
+<dt>metarrazonamiento</dt>
+<dd>
+<p>Razonamiento sobre el propio razonamiento: decidir qué cálculos hacer y cuándo dejar de pensar, según cuánto se espera que mejoren la decisión.  <a class="donde" href="capitulo-19-busqueda-y-planificacion.html">cap. 19</a></p>
+</dd>
+<dt>mezcla de expertos</dt>
+<dd>
+<p>Arquitectura en que una red se divide en muchas subredes especializadas y un enrutador elige, para cada token, solo unas pocas; así el modelo puede tener muchísimos parámetros sin usarlos todos a la vez.  <a class="donde" href="capitulo-27-el-transformer.html">cap. 27</a></p>
+</dd>
+<dt>minimax</dt>
+<dd>
+<p>Procedimiento para decidir en juegos de dos jugadores que supone que cada jugador elige lo mejor para sí: el máximo en los turnos propios y el mínimo en los del rival.  <a class="donde" href="capitulo-19-busqueda-y-planificacion.html">cap. 19</a></p>
+</dd>
+<dt>minimización del riesgo empírico</dt>
+<dd>
+<p>Principio de aprendizaje que elige los parámetros que hacen mínimo el error promedio sobre los ejemplos de entrenamiento.  <a class="donde" href="capitulo-21-aprendizaje-de-maquinas.html">cap. 21</a></p>
+</dd>
+<dt>modelo de difusión</dt>
+<dd>
+<p>Modelo generativo que aprende a revertir, paso a paso, un proceso que agrega ruido a los datos.  <a class="donde" href="capitulo-23-redes-neuronales-profundas.html">cap. 23</a></p>
+</dd>
+<dt>modelo de lenguaje</dt>
+<dd>
+<p>Modelo que asigna probabilidades a secuencias de palabras y puede generar texto prediciendo, una y otra vez, lo que sigue.  <a class="donde" href="capitulo-26-lenguaje.html">cap. 26</a></p>
+</dd>
+<dt>modelo de pesos abiertos</dt>
+<dd>
+<p>Modelo de inteligencia artificial cuyos parámetros se publican para que cualquiera pueda descargarlo, ejecutarlo en su propio hardware y adaptarlo, aunque no siempre se publiquen sus datos ni su código de entrenamiento.  <a class="donde" href="capitulo-38-la-ia-en-la-sociedad.html">cap. 38</a></p>
+</dd>
+<dt>modelo fundacional</dt>
+<dd>
+<p>Modelo grande preentrenado sobre enormes colecciones de datos, que luego se adapta a muchas tareas.  <a class="donde" href="capitulo-23-redes-neuronales-profundas.html">cap. 23</a></p>
+</dd>
+<dt>modelo generativo</dt>
+<dd>
+<p>Modelo que aprende la estructura de los datos para poder producir ejemplos nuevos.  <a class="donde" href="capitulo-23-redes-neuronales-profundas.html">cap. 23</a></p>
+</dd>
+<dt>modelo visión-lenguaje-acción (VLA)</dt>
+<dd>
+<p>Modelo que recibe imágenes e instrucciones en lenguaje y produce acciones físicas para un robot.  <a class="donde" href="capitulo-26-lenguaje.html">cap. 26</a>0</p>
+</dd>
+<dt>multimodalidad</dt>
+<dd>
+<p>Capacidad de representar y relacionar varios tipos de datos, como texto, imágenes y audio, en un espacio común.  <a class="donde" href="capitulo-24-representacion.html">cap. 24</a></p>
+</dd>
+<dt>multipatrón</dt>
+<dd>
+<p>Técnica de fabricación de chips que divide un patrón demasiado fino en varias exposiciones sucesivas con litografía menos avanzada, a costa de más pasos y menor rendimiento.  <a class="donde" href="capitulo-38-la-ia-en-la-sociedad.html">cap. 38</a></p>
+</dd>
+<dt>neurona artificial</dt>
+<dd>
+<p>Unidad básica de una red neuronal: calcula una suma ponderada de sus entradas y le aplica una función de activación.  <a class="donde" href="capitulo-22-redes-neuronales-clasicas.html">cap. 22</a></p>
+</dd>
+<dt>ontología</dt>
+<dd>
+<p>Especificación de los conceptos de un dominio, sus relaciones y sus restricciones, que permite razonar sobre ellos.  <a class="donde" href="capitulo-18-logica-y-razonamiento.html">cap. 18</a></p>
+</dd>
+<dt>parámetro</dt>
+<dd>
+<p>Número ajustable de un modelo que se aprende a partir de los datos y en el que queda guardado lo aprendido.  <a class="donde" href="capitulo-21-aprendizaje-de-maquinas.html">cap. 21</a></p>
+</dd>
+<dt>perceptrón</dt>
+<dd>
+<p>Neurona artificial con una regla para aprender sus pesos a partir de ejemplos; solo puede trazar fronteras de decisión lineales.  <a class="donde" href="capitulo-22-redes-neuronales-clasicas.html">cap. 22</a></p>
+</dd>
+<dt>planificación jerárquica</dt>
+<dd>
+<p>Forma de planificar con acciones de distintos niveles de abstracción, que se refinan en pasos más concretos solo cuando hace falta.  <a class="donde" href="capitulo-19-busqueda-y-planificacion.html">cap. 19</a></p>
+</dd>
+<dt>plasticidad sináptica</dt>
+<dd>
+<p>Capacidad de las sinapsis, las conexiones entre neuronas del cerebro, de fortalecerse o debilitarse con la experiencia; es la base biológica del aprendizaje y la inspiración de los pesos de las redes artificiales.  <a class="donde" href="capitulo-22-redes-neuronales-clasicas.html">cap. 22</a></p>
+</dd>
+<dt>poda alfa-beta</dt>
+<dd>
+<p>Técnica que evita explorar las ramas de un árbol de juego que no pueden cambiar la decisión, porque ya se sabe que el rival no permitiría llegar a ellas.  <a class="donde" href="capitulo-19-busqueda-y-planificacion.html">cap. 19</a></p>
+</dd>
+<dt>política</dt>
+<dd>
+<p>Regla que indica qué acción tomar en cada estado; es lo que aprende un agente de aprendizaje por refuerzo.  <a class="donde" href="capitulo-21-aprendizaje-de-maquinas.html">cap. 21</a>0</p>
+</dd>
+<dt>probabilidad condicional</dt>
+<dd>
+<p>Probabilidad de un suceso cuando se sabe que otro ocurrió; se escribe <span class="math inline">\(P(A \mid B)\)</span> y se lee “probabilidad de <span class="math inline">\(A\)</span> dado <span class="math inline">\(B\)</span>”.  <a class="donde" href="capitulo-20-incertidumbre-y-causalidad.html">cap. 20</a></p>
+</dd>
+<dt>problema de satisfacción de restricciones</dt>
+<dd>
+<p>Problemas en que hay que asignar valores a un conjunto de variables de modo que se cumplan ciertas restricciones entre ellas, como en un sudoku o en un horario; se resuelven típicamente con retroceso y propagación de restricciones.  <a class="donde" href="capitulo-19-busqueda-y-planificacion.html">cap. 19</a></p>
+</dd>
+<dt>problema del control</dt>
+<dd>
+<p>Problema de mantener bajo control humano un sistema más capaz que nosotros que podría tener motivos para resistir correcciones.  <a class="donde" href="capitulo-34-alineamiento.html">cap. 34</a></p>
+</dd>
+<dt>problema difícil</dt>
+<dd>
+<p>Problema de explicar por qué el procesamiento de información va acompañado de experiencia subjetiva.  <a class="donde" href="capitulo-39-horizontes.html">cap. 39</a></p>
+</dd>
+<dt>proceso (o modelo) de Markov</dt>
+<dd>
+<p>Modelo matemático de un problema de decisión secuencial, descrito por estados, acciones, probabilidades de transición.  <a class="donde" href="capitulo-25-aprendizaje-por-refuerzo.html">cap. 25</a></p>
+</dd>
+<dt>profundización iterativa</dt>
+<dd>
+<p>Estrategia de búsqueda que repite búsquedas en profundidad con un límite creciente; encuentra la solución más corta, como la búsqueda en anchura, usando tan poca memoria como la búsqueda en profundidad.  <a class="donde" href="capitulo-19-busqueda-y-planificacion.html">cap. 19</a></p>
+</dd>
+<dt>programación en el espacio de pesos</dt>
+<dd>
+<p>Técnica en que un modelo de lenguaje lee los pesos de una red neuronal y los modifica directamente, sin optimizador ni descenso de gradiente, a partir de una especificación en lenguaje natural.  <a class="donde" href="capitulo-32-tendencias.html">cap. 32</a></p>
+</dd>
+<dt>protocolo de contexto de modelos</dt>
+<dd>
+<p>Protocolo abierto (MCP) que estandariza cómo un servicio declara sus herramientas y datos para que cualquier agente compatible los descubra y los use.  <a class="donde" href="capitulo-29-agentes.html">cap. 29</a></p>
+</dd>
+<dt>Q-learning</dt>
+<dd>
+<p>Algoritmo de aprendizaje por refuerzo que aprende directamente el valor de cada acción en cada estado, sin conocer el modelo del ambiente.  <a class="donde" href="capitulo-25-aprendizaje-por-refuerzo.html">cap. 25</a></p>
+</dd>
+<dt>ReAct</dt>
+<dd>
+<p>Patrón de comportamiento de un agente que alterna razonamiento en texto, acciones con herramientas y observaciones de sus resultados.  <a class="donde" href="capitulo-21-aprendizaje-de-maquinas.html">cap. 21</a>0</p>
+</dd>
+<dt>recompensa</dt>
+<dd>
+<p>Número que el ambiente entrega a un agente para indicar qué tan conveniente fue una consecuencia de sus acciones.  <a class="donde" href="capitulo-25-aprendizaje-por-refuerzo.html">cap. 25</a></p>
+</dd>
+<dt>red bayesiana</dt>
+<dd>
+<p>Modelo que representa un conjunto de variables inciertas como un grafo dirigido sin ciclos: cada flecha indica de qué variables depende directamente otra, y cada variable guarda solo las probabilidades condicionadas a sus padres.  <a class="donde" href="capitulo-20-incertidumbre-y-causalidad.html">cap. 20</a></p>
+</dd>
+<dt>red convolucional</dt>
+<dd>
+<p>Red neuronal que aplica pequeños filtros compartidos sobre toda una imagen y construye una jerarquía de patrones visuales.  <a class="donde" href="capitulo-28-vision.html">cap. 28</a></p>
+</dd>
+<dt>red recurrente</dt>
+<dd>
+<p>Red neuronal que procesa secuencias elemento por elemento, actualizando un estado que resume lo anterior.  <a class="donde" href="capitulo-23-redes-neuronales-profundas.html">cap. 23</a></p>
+</dd>
+<dt>reducción de dimensión</dt>
+<dd>
+<p>Técnica que resume datos con muchas variables mediante unas pocas direcciones que conservan lo esencial.  <a class="donde" href="capitulo-21-aprendizaje-de-maquinas.html">cap. 21</a></p>
+</dd>
+<dt>regla de Bayes</dt>
+<dd>
+<p>Fórmula que actualiza la probabilidad de una hipótesis <span class="math inline">\(H\)</span> al observar una evidencia <span class="math inline">\(E\)</span>: <span class="math inline">\(P(H \mid E) = P(E \mid H)\,P(H) / P(E)\)</span>.  <a class="donde" href="capitulo-20-incertidumbre-y-causalidad.html">cap. 20</a></p>
+</dd>
+<dt>regla de la cadena</dt>
+<dd>
+<p>Regla del cálculo que expresa la derivada de una composición de funciones como el producto de las derivadas intermedias.  <a class="donde" href="capitulo-22-redes-neuronales-clasicas.html">cap. 22</a></p>
+</dd>
+<dt>regresión</dt>
+<dd>
+<p>Tarea de aprendizaje supervisado en que la respuesta es un número, como un precio o una temperatura.  <a class="donde" href="capitulo-21-aprendizaje-de-maquinas.html">cap. 21</a></p>
+</dd>
+<dt>regularización</dt>
+<dd>
+<p>Conjunto de técnicas que penalizan los modelos excesivamente complejos para reducir el sobreajuste.  <a class="donde" href="capitulo-21-aprendizaje-de-maquinas.html">cap. 21</a></p>
+</dd>
+<dt>ReLU</dt>
+<dd>
+<p>Función de activación que deja pasar los valores positivos y convierte en cero los negativos.  <a class="donde" href="capitulo-25-aprendizaje-por-refuerzo.html">cap. 25</a>0</p>
+</dd>
+<dt>representación contextual</dt>
+<dd>
+<p>Representación de una palabra que depende de la frase en que aparece, de modo que sus distintos sentidos reciben vectores distintos.  <a class="donde" href="capitulo-26-lenguaje.html">cap. 26</a></p>
+</dd>
+<dt>retorno</dt>
+<dd>
+<p>Suma de las recompensas futuras de un agente, ponderadas por un factor de descuento.  <a class="donde" href="capitulo-25-aprendizaje-por-refuerzo.html">cap. 25</a></p>
+</dd>
+<dt>retropropagación</dt>
+<dd>
+<p>Algoritmo que calcula eficientemente los gradientes de una red neuronal aplicando la regla de la cadena desde la salida hacia la entrada.  <a class="donde" href="capitulo-22-redes-neuronales-clasicas.html">cap. 22</a></p>
+</dd>
+<dt>sensor</dt>
+<dd>
+<p>Dispositivo con que una máquina percibe su entorno o su propio estado, como una cámara o un sensor de fuerza.  <a class="donde" href="capitulo-31-robotica.html">cap. 31</a></p>
+</dd>
+<dt>sesgo de automatización</dt>
+<dd>
+<p>Tendencia de las personas a confiar en las recomendaciones de un sistema automático y dejar de revisarlas con atención.  <a class="donde" href="capitulo-36-etica-y-equidad.html">cap. 36</a></p>
+</dd>
+<dt>sesgo del conjunto de datos</dt>
+<dd>
+<p>Diferencia entre la distribución de los datos de entrenamiento y la del mundo real, que hace que un modelo falle fuera de los casos que vio.  <a class="donde" href="capitulo-28-vision.html">cap. 28</a></p>
+</dd>
+<dt>sesgo emergente</dt>
+<dd>
+<p>Sesgo que aparece cuando un sistema se usa en un contexto distinto de aquel para el que se diseñó.  <a class="donde" href="capitulo-36-etica-y-equidad.html">cap. 36</a></p>
+</dd>
+<dt>sesgo inductivo</dt>
+<dd>
+<p>Suposición sobre la forma de la solución que todo algoritmo de aprendizaje necesita para generalizar a partir de un número finito de ejemplos.  <a class="donde" href="capitulo-21-aprendizaje-de-maquinas.html">cap. 21</a></p>
+</dd>
+<dt>sesgo preexistente</dt>
+<dd>
+<p>Sesgo que existe en la sociedad antes que en el sistema y que este incorpora, a menudo a través de los datos.  <a class="donde" href="capitulo-36-etica-y-equidad.html">cap. 36</a></p>
+</dd>
+<dt>sesgo técnico</dt>
+<dd>
+<p>Sesgo que surge de limitaciones o decisiones de diseño de un sistema.  <a class="donde" href="capitulo-21-aprendizaje-de-maquinas.html">cap. 21</a>0</p>
+</dd>
+<dt>similitud de coseno</dt>
+<dd>
+<p>Medida de parecido entre dos vectores según el ángulo que forman: vale uno cuando apuntan en la misma dirección.  <a class="donde" href="capitulo-24-representacion.html">cap. 24</a></p>
+</dd>
+<dt>sistema de inferencia completo</dt>
+<dd>
+<p>Sistema de inferencia que deriva todas las conclusiones implicadas por las premisas.  <a class="donde" href="capitulo-18-logica-y-razonamiento.html">cap. 18</a></p>
+</dd>
+<dt>sistema de inferencia seguro (sólido)</dt>
+<dd>
+<p>Sistema de inferencia que solo deriva conclusiones implicadas por las premisas: nunca concluye algo injustificado.  <a class="donde" href="capitulo-18-logica-y-razonamiento.html">cap. 18</a></p>
+</dd>
+<dt>sistema experto</dt>
+<dd>
+<p>Sistema basado en reglas obtenidas de especialistas humanos, capaz de razonar sobre un dominio y explicar qué reglas usó.  <a class="donde" href="capitulo-18-logica-y-razonamiento.html">cap. 18</a></p>
+</dd>
+<dt>sistema multiagente</dt>
+<dd>
+<p>Sistema en que varios agentes especializados colaboran o compiten para resolver un problema.  <a class="donde" href="capitulo-30-agentes-neurosimbolicos-y-sistemas-multiagente.html">cap. 30</a></p>
+</dd>
+<dt>sobreajuste</dt>
+<dd>
+<p>Fracaso de un modelo que memoriza los ejemplos de entrenamiento, incluido su ruido, y generaliza mal a casos nuevos.  <a class="donde" href="capitulo-21-aprendizaje-de-maquinas.html">cap. 21</a></p>
+</dd>
+<dt>subajuste</dt>
+<dd>
+<p>Fracaso de un modelo demasiado simple, que no captura la regularidad de los datos y se equivoca tanto en entrenamiento como en prueba.  <a class="donde" href="capitulo-21-aprendizaje-de-maquinas.html">cap. 21</a></p>
+</dd>
+<dt>superinteligencia</dt>
+<dd>
+<p>Sistema que supera a grandes colectivos de expertos humanos en prácticamente todas las tareas de interés.  <a class="donde" href="capitulo-39-horizontes.html">cap. 39</a></p>
+</dd>
+<dt>superposición</dt>
+<dd>
+<p>Fenómeno por el que una red representa más características que neuronas tiene, distribuyéndolas en direcciones casi perpendiculares.  <a class="donde" href="capitulo-33-interpretabilidad.html">cap. 33</a></p>
+</dd>
+<dt>supervisión escalable</dt>
+<dd>
+<p>Problema de evaluar y corregir sistemas cuyas tareas son demasiado complejas para que una persona las revise por completo.  <a class="donde" href="capitulo-25-aprendizaje-por-refuerzo.html">cap. 25</a>0</p>
+</dd>
+<dt>tasa de aprendizaje</dt>
+<dd>
+<p>Número que controla el tamaño de cada paso del descenso de gradiente.  <a class="donde" href="capitulo-21-aprendizaje-de-maquinas.html">cap. 21</a></p>
+</dd>
+<dt>teorema de aproximación universal</dt>
+<dd>
+<p>Resultado que garantiza que una red con una capa oculta suficientemente ancha puede aproximar cualquier función continua; dice que la red existe, no cómo encontrarla.  <a class="donde" href="capitulo-22-redes-neuronales-clasicas.html">cap. 22</a></p>
+</dd>
+<dt>teorema de imposibilidad</dt>
+<dd>
+<p>Resultado según el cual las principales definiciones matemáticas de equidad no pueden cumplirse a la vez, salvo casos excepcionales.  <a class="donde" href="capitulo-36-etica-y-equidad.html">cap. 36</a></p>
+</dd>
+<dt>tesis de la ortogonalidad</dt>
+<dd>
+<p>Tesis según la cual la inteligencia y los objetivos son independientes: un sistema muy capaz puede perseguir cualquier objetivo.  <a class="donde" href="capitulo-34-alineamiento.html">cap. 34</a></p>
+</dd>
+<dt>token</dt>
+<dd>
+<p>Fragmento de texto, como una palabra, parte de una palabra o un signo, con que trabaja un modelo de lenguaje.  <a class="donde" href="capitulo-26-lenguaje.html">cap. 26</a></p>
+</dd>
+<dt>Transformer</dt>
+<dd>
+<p>Arquitectura de red basada en la atención, que procesa todos los elementos de una secuencia en paralelo; es la base de los grandes modelos de lenguaje.  <a class="donde" href="capitulo-23-redes-neuronales-profundas.html">cap. 23</a></p>
+</dd>
+<dt>Transformer de visión</dt>
+<dd>
+<p>Modelo de visión que divide la imagen en parches y los procesa como una secuencia con mecanismos de atención.  <a class="donde" href="capitulo-28-vision.html">cap. 28</a></p>
+</dd>
+<dt>variable de confusión</dt>
+<dd>
+<p>Variable que influye a la vez en dos otras y produce entre ellas una correlación que no es causal; por ejemplo, el calor, que aumenta a la vez la venta de helados y los ahogamientos.  <a class="donde" href="capitulo-20-incertidumbre-y-causalidad.html">cap. 20</a></p>
+</dd>
+<dt>variable sustituta</dt>
+<dd>
+<p>Variable que, sin ser sensible en sí misma, revela indirectamente una característica protegida, como el código postal.  <a class="donde" href="capitulo-36-etica-y-equidad.html">cap. 36</a></p>
+</dd>
+<dt>variedades</dt>
+<dd>
+<p>Estructura de baja dimensión cerca de la cual se concentran datos que viven en un espacio de alta dimensión.  <a class="donde" href="capitulo-25-aprendizaje-por-refuerzo.html">cap. 25</a>0</p>
+</dd>
+<dt>ventana de contexto</dt>
+<dd>
+<p>Cantidad máxima de tokens que un modelo de lenguaje puede considerar a la vez; limita cuánto texto puede leer y recordar dentro de una misma conversación.  <a class="donde" href="capitulo-27-el-transformer.html">cap. 27</a></p>
+</dd>
+<dt>verificador</dt>
+<dd>
+<p>Componente que juzga si una solución propuesta es correcta o qué tan buena es: puede ser un programa exacto, como un comprobador de demostraciones, o un modelo entrenado para evaluar.  <a class="donde" href="capitulo-19-busqueda-y-planificacion.html">cap. 19</a></p>
+</dd>
+</dl>
+</div>
+<nav class="pasos"><a class="ant" href="cierre.html"><span>Anterior</span>Cierre</a></nav>
+<footer class="pie">© 2026 Felipe Bravo Márquez y Claudio Gutiérrez · <a href="https://creativecommons.org/licenses/by-nc-nd/4.0/deed.es" rel="license">CC BY-NC-ND 4.0</a></footer>
+  </main>
+</div>
+<script src="busqueda.js"></script>
+<script src="sitio.js"></script>
+</body>
+</html>
