@@ -66,14 +66,16 @@
       form.sugerencia.value = ''; boton.disabled = false; cargado = Date.now();
       if (window.turnstile) try { window.turnstile.reset(); } catch (e) {}
     }
+    function fallo(texto) { boton.disabled = false; aviso(texto, 'error'); }
     fetch(datos.url, { method: 'POST', headers: { 'Content-Type': 'text/plain;charset=utf-8' }, body: JSON.stringify(envio) })
       .then(function (r) { return r.json(); })
       .then(function (j) {
         if (j && j.ok) return listo();
-        if (j && j.error === 'captcha') { boton.disabled = false; return aviso('Completa la verificación antes de enviar.', 'error'); }
-        throw new Error(j && j.error || 'error');
-      })
-      .catch(function () {
+        if (j && j.error === 'captcha') return fallo('Completa la verificación antes de enviar.');
+        // El servidor respondió con un error: se muestra, no se reintenta.
+        if (window.console) console.error('Sugerencias:', j && j.error);
+        fallo('No pudimos guardar la sugerencia (' + ((j && j.error) || 'error desconocido') + '). Inténtalo más tarde.');
+      }, function () {
         // Si el navegador no deja leer la respuesta, se reintenta sin leerla.
         fetch(datos.url, { method: 'POST', mode: 'no-cors', body: JSON.stringify(envio) })
           .then(listo)
