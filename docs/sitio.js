@@ -30,41 +30,6 @@
 })();
 
 (function () {
-  // Botón flotante: al seleccionar un fragmento de un capítulo, abre el formulario con él.
-  var cuerpo = document.querySelector('.contenido');
-  var pagina = location.pathname.split('/').pop() || 'index.html';
-  if (cuerpo && /^(capitulo-|parte-|cierre|glosario)/.test(pagina)) {
-    var boton = document.createElement('button');
-    boton.id = 'sugerir-fragmento'; boton.type = 'button'; boton.textContent = 'Sugerir una mejora';
-    document.body.appendChild(boton);
-    var elegido = null;
-    function seccionDe(nodo) {
-      var el = nodo.nodeType === 1 ? nodo : nodo.parentElement, h = null;
-      document.querySelectorAll('.contenido h2[id]').forEach(function (h2) {
-        if (h2.compareDocumentPosition(el) & Node.DOCUMENT_POSITION_FOLLOWING) h = h2.id;
-      });
-      return h;
-    }
-    document.addEventListener('mouseup', function (e) {
-      if (e.target === boton) return;
-      setTimeout(function () {
-        var sel = window.getSelection(), texto = sel ? sel.toString().trim() : '';
-        if (texto.length < 8 || !sel.rangeCount || !cuerpo.contains(sel.anchorNode)) { boton.style.display = 'none'; return; }
-        var r = sel.getRangeAt(0).getBoundingClientRect();
-        elegido = { frag: texto.slice(0, 1200), sec: seccionDe(sel.anchorNode) };
-        boton.style.top = (window.scrollY + r.bottom + 6) + 'px';
-        boton.style.left = Math.max(8, window.scrollX + r.left + r.width / 2 - 70) + 'px';
-        boton.style.display = 'block';
-      }, 0);
-    });
-    boton.addEventListener('click', function () {
-      if (!elegido) return;
-      var q = 'cap=' + encodeURIComponent(pagina) + (elegido.sec ? '&sec=' + encodeURIComponent(elegido.sec) : '');
-      try { sessionStorage.setItem('fragmento-sugerencia', elegido.frag); } catch (e) { q += '&frag=' + encodeURIComponent(elegido.frag.slice(0, 600)); }
-      location.href = 'sugerencias.html?' + q;
-    });
-  }
-
   // Formulario de sugerencias.
   var form = document.getElementById('form-sugerencia');
   if (!form) return;
@@ -84,9 +49,6 @@
   if (params.get('cap') && cap.querySelector('option[value="' + CSS.escape(params.get('cap')) + '"]')) {
     cap.value = params.get('cap'); llenarSecciones(params.get('sec'));
   }
-  var frag = params.get('frag');
-  try { frag = sessionStorage.getItem('fragmento-sugerencia') || frag; sessionStorage.removeItem('fragmento-sugerencia'); } catch (e) {}
-  if (frag) form.fragmento.value = frag;
   if (!datos.url) {
     estado.textContent = 'El formulario todavía no está conectado: por ahora no se pueden enviar sugerencias.';
     estado.className = 'estado error';
@@ -106,7 +68,7 @@
         : form.problema.value.trim().length < 5 ? 'describir qué mejorarías' : 'revisar el correo') + '.';
       estado.className = 'estado error'; (malos[0] || form.querySelector('input[name=tipo]')).focus(); return;
     }
-    if (form.sitio_web.value || Date.now() - cargado < 3000) { estado.textContent = '¡Gracias!'; estado.className = 'estado ok'; return; }
+    if (form.sitio_web.value || Date.now() - cargado < 5000) { estado.textContent = '¡Gracias!'; estado.className = 'estado ok'; return; }
     if (!datos.url) return;
     var envio = {
       id: Date.now().toString(36) + Math.random().toString(36).slice(2, 8),
@@ -114,7 +76,8 @@
       tipo: tipo.value, tipo_texto: tipo.parentElement.textContent.trim(),
       fragmento: form.fragmento.value.trim(), problema: form.problema.value.trim(), propuesta: form.propuesta.value.trim(),
       perfil: form.perfil.value, nombre: form.nombre.value.trim(), correo: form.correo.value.trim(),
-      agradecer: form.agradecer.checked ? 'sí' : 'no', version: datos.version, sitio_web: form.sitio_web.value
+      agradecer: form.agradecer.checked ? 'sí' : 'no', version: datos.version, sitio_web: form.sitio_web.value,
+      t: Date.now() - cargado, turnstile: (form.querySelector('[name="cf-turnstile-response"]') || {}).value || ''
     };
     var boton = form.querySelector('button[type=submit]');
     boton.disabled = true; estado.textContent = 'Enviando…'; estado.className = 'estado';
@@ -123,10 +86,15 @@
       ['fragmento', 'problema', 'propuesta'].forEach(function (n) { form[n].value = ''; });
       form.querySelectorAll('input[name=tipo]').forEach(function (x) { x.checked = false; });
       boton.disabled = false; cargado = Date.now();
+      if (window.turnstile) try { window.turnstile.reset(); } catch (e) {}
     }
     fetch(datos.url, { method: 'POST', headers: { 'Content-Type': 'text/plain;charset=utf-8' }, body: JSON.stringify(envio) })
       .then(function (r) { return r.json(); })
-      .then(function (j) { if (j && j.ok) listo(); else throw new Error(j && j.error || 'error'); })
+      .then(function (j) {
+        if (j && j.ok) return listo();
+        if (j && j.error === 'captcha') { estado.textContent = 'Completa la verificación antes de enviar.'; estado.className = 'estado error'; boton.disabled = false; return; }
+        throw new Error(j && j.error || 'error');
+      })
       .catch(function () {
         // Si el navegador no deja leer la respuesta, se reintenta sin leerla.
         fetch(datos.url, { method: 'POST', mode: 'no-cors', body: JSON.stringify(envio) })
