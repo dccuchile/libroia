@@ -78,7 +78,7 @@ mientras no terminado y presupuesto &gt; 0:
 <blockquote>
 <p>Pedro solo puede en las mañanas. Camila puede martes y jueves, pero solo por la tarde. Entonces ninguna tarde le sirve a Pedro y ninguna mañana le sirve a Camila. Esta semana no hay un horario común. Hay que mirar la siguiente o pedirle a alguno que flexibilice.</p>
 </blockquote>
-<p>La cadena de pensamiento pasó de ser un truco de redacción de instrucciones a una capacidad entrenada. Los modelos de razonamiento que aparecieron desde fines de 2024 se entrenan con aprendizaje por refuerzo (capítulo <a href="capitulo-25-aprendizaje-por-refuerzo.html">25</a>) para producir cadenas largas antes de responder: la recompensa depende de que la respuesta final sea correcta, por ejemplo de que un problema matemático dé el resultado esperado o de que un programa pase sus pruebas, y el modelo aprende por sí solo a descomponer el problema, a probar caminos y a volver atrás cuando detecta un error <span class="citation" data-cites="guo2025deepseek">(<a href="#ref-guo2025deepseek" role="doc-biblioref">Guo et al., 2025</a>)</span>. Es otra forma del cómputo en tiempo de inferencia del que hablaremos al final del capítulo: se gasta más cómputo al responder para obtener una mejor respuesta.</p>
+<p>La cadena de pensamiento pasó de ser un truco de redacción de instrucciones a una capacidad entrenada. Los modelos de razonamiento que aparecieron desde fines de 2024 se entrenan con aprendizaje por refuerzo (capítulo <a href="capitulo-25-aprendizaje-por-refuerzo.html">25</a>) para producir cadenas largas antes de responder: la recompensa depende de que la respuesta final sea correcta, por ejemplo de que un problema matemático dé el resultado esperado o de que un programa pase sus pruebas, y el modelo aprende por sí solo a descomponer el problema, a probar caminos y a volver atrás cuando detecta un error <span class="citation" data-cites="guo2025deepseek">(<a href="#ref-guo2025deepseek" role="doc-biblioref"><span class="nocase">Guo et al.</span>, 2025</a>)</span>. Es otra forma del cómputo en tiempo de inferencia del que hablaremos al final del capítulo: se gasta más cómputo al responder para obtener una mejor respuesta.</p>
 <p>Hay una advertencia. La cadena de pensamiento es texto generado por el modelo, no una transcripción de lo que ocurre en sus capas internas. Hay experimentos que muestran que un modelo puede llegar a una respuesta influido por una pista que nunca menciona en su razonamiento, y luego escribir una justificación plausible que la omite <span class="citation" data-cites="turpin2023language">(<a href="#ref-turpin2023language" role="doc-biblioref">Turpin et al., 2023</a>)</span>. Leer la cadena ayuda a entender a un agente, pero no reemplaza mirar dentro de él, que es el tema del capítulo <a href="capitulo-33-interpretabilidad.html">33</a>.</p>
 <h3 class="unnumbered" id="razonar-y-actuar">Razonar y actuar</h3>
 <p>Sobre la cadena de pensamiento se construyeron tres patrones que hoy son centrales en los agentes.</p>
@@ -108,7 +108,7 @@ mientras no terminado y presupuesto &gt; 0:
 <h3 class="unnumbered" id="tipos-de-herramientas">Tipos de herramientas</h3>
 <p>Las herramientas más comunes son:</p>
 <ul>
-<li><p><strong>Búsqueda y recuperación:</strong> buscadores web, bases de documentos y recuperación de pasajes relevantes antes de responder <span class="citation" data-cites="lewis2020retrieval">(<a href="#ref-lewis2020retrieval" role="doc-biblioref">Lewis et al., 2020</a>)</span>.</p></li>
+<li><p><strong>Búsqueda y recuperación:</strong> buscadores web, bases de documentos y recuperación de pasajes relevantes antes de responder <span class="citation" data-cites="lewis2020retrieval">(<a href="#ref-lewis2020retrieval" role="doc-biblioref"><span class="nocase">Lewis et al.</span>, 2020</a>)</span>.</p></li>
 <li><p><strong>Intérpretes de código:</strong> entornos aislados donde el agente escribe y ejecuta programas, observa el resultado y corrige los errores.</p></li>
 <li><p><strong>Verificadores formales:</strong> asistentes de demostración como Lean <span class="citation" data-cites="moura2021lean">(<a href="#ref-moura2021lean" role="doc-biblioref">Moura y Ullrich, 2021</a>)</span>, que comprueban mecánicamente si una prueba matemática escrita en lenguaje formal es correcta (sección <a href="capitulo-18-logica-y-razonamiento.html#sec_lean">18.5</a>).</p></li>
 <li><p><strong>Conectores a servicios:</strong> correo, calendario, bases de datos, navegadores, y cualquier sistema con una interfaz programable.</p></li>
@@ -149,7 +149,7 @@ description: Úsala cuando haya que coordinar una reunión
 <div class="cuadro" id="tab:ag_niveles">
 <table>
 <thead>
-<tr class="header">
+<tr>
 <th style="text-align: left;"><strong>Nivel</strong></th>
 <th style="text-align: left;"><strong>Qué es</strong></th>
 <th style="text-align: left;"><strong>Cómo se declara</strong></th>
@@ -157,19 +157,19 @@ description: Úsala cuando haya que coordinar una reunión
 </tr>
 </thead>
 <tbody>
-<tr class="odd">
+<tr>
 <td style="text-align: left;">Tarea</td>
 <td style="text-align: left;">El objetivo que se quiere lograr.</td>
 <td style="text-align: left;">Una instrucción del usuario, en lenguaje natural.</td>
 <td style="text-align: left;">“Agenda la reunión del comité.”</td>
 </tr>
-<tr class="even">
+<tr>
 <td style="text-align: left;">Habilidad</td>
 <td style="text-align: left;">Un procedimiento reutilizable para un tipo de tarea.</td>
 <td style="text-align: left;">Instrucciones en lenguaje natural, más programas y documentos de apoyo.</td>
 <td style="text-align: left;"><code>organizar-reunion</code></td>
 </tr>
-<tr class="odd">
+<tr>
 <td style="text-align: left;">Llamada a herramienta</td>
 <td style="text-align: left;">Una acción elemental sobre el entorno.</td>
 <td style="text-align: left;">Un esquema estructurado: nombre, descripción y parámetros con tipo.</td>
@@ -216,8 +216,8 @@ description: Úsala cuando haya que coordinar una reunión
 </ul>
 <p>Un agente solo, por capaz que sea, se equivoca sin aviso y tiene un límite en lo que puede abarcar. El capítulo <a href="capitulo-30-agentes-neurosimbolicos-y-sistemas-multiagente.html">30</a> muestra las dos respuestas que hoy se exploran: asociarlo con una máquina lógica que verifique lo que propone, y reunir a muchos agentes para que trabajen juntos.</p>
 <nav class="paraseguir p3"><p class="paraseguir-titulo">Para seguir</p><ul><li><a class="cap p3" href="capitulo-30-agentes-neurosimbolicos-y-sistemas-multiagente.html">Capítulo <span class="n">30</span> Neurosimbólica y multiagente</a>: para ver qué pasa cuando varios agentes cooperan o se combinan con la lógica.</li><li><a class="cap p4" href="capitulo-35-seguridad.html">Capítulo <span class="n">35</span> Seguridad</a>: para conocer los riesgos de las máquinas que actúan.</li></ul></nav>
-<h1 class="unnumbered" id="bibliography">Referencias</h1>
-<div id="refs" class="references csl-bib-body hanging-indent" data-line-spacing="2" role="list">
+<h2 class="unnumbered" id="bibliography">Referencias</h2>
+<div id="refs" class="references csl-bib-body hanging-indent" data-entry-spacing="0" data-line-spacing="2" role="list">
 <div id="ref-anthropic2024mcp" class="csl-entry" role="listitem">
 Anthropic. (2024). <em>Introducing the <span>Model Context Protocol</span></em>. <a href="https://www.anthropic.com/news/model-context-protocol" class="uri">https://www.anthropic.com/news/model-context-protocol</a>.
 </div>
@@ -225,7 +225,7 @@ Anthropic. (2024). <em>Introducing the <span>Model Context Protocol</span></em>.
 Erol, K., Hendler, J. y Nau, D. S. (1994). <span>HTN</span> Planning: Complexity and Expressivity. <em>Proceedings of the Twelfth National Conference on Artificial Intelligence (AAAI)</em>, 1123-1128.
 </div>
 <div id="ref-guo2025deepseek" class="csl-entry" role="listitem">
-Guo, D., Yang, D., Zhang, H., Song, J., Wang, P., Zhu, Q., Xu, R., Zhang, R., Ma, S., Bi, X., et al. (2025). Deepseek-r1: Incentivizing reasoning capability in llms via reinforcement learning. <em>arXiv preprint arXiv:2501.12948</em>.
+<span class="nocase">Guo, D., Yang, D., Zhang, H., Song, J., Wang, P., Zhu, Q., Xu, R., Zhang, R., Ma, S., Bi, X., et al.</span> (2025). Deepseek-r1: Incentivizing reasoning capability in llms via reinforcement learning. <em>arXiv preprint arXiv:2501.12948</em>.
 </div>
 <div id="ref-hitzig2026agentic" class="csl-entry" role="listitem">
 Hitzig, Z., Massenkoff, M., Lyubich, E., Heller, R. y McCrory, P. (2026). <em>Agentic Coding and Persistent Returns to Expertise</em>. Anthropic Economic Research, <a href="https://www.anthropic.com/research/claude-code-expertise" class="uri">https://www.anthropic.com/research/claude-code-expertise</a>.
@@ -234,7 +234,7 @@ Hitzig, Z., Massenkoff, M., Lyubich, E., Heller, R. y McCrory, P. (2026). <em>Ag
 Kojima, T., Gu, S. S., Reid, M., Matsuo, Y. y Iwasawa, Y. (2022). Large Language Models are Zero-Shot Reasoners. <em>Advances in Neural Information Processing Systems (NeurIPS)</em>, <em>35</em>.
 </div>
 <div id="ref-lewis2020retrieval" class="csl-entry" role="listitem">
-Lewis, P., Perez, E., Piktus, A., Petroni, F., Karpukhin, V., Goyal, N., Küttler, H., Lewis, M., Yih, W., Rocktäschel, T., et al. (2020). Retrieval-augmented generation for knowledge-intensive nlp tasks. <em>Advances in neural information processing systems</em>, <em>33</em>, 9459-9474.
+<span class="nocase">Lewis, P., Perez, E., Piktus, A., Petroni, F., Karpukhin, V., Goyal, N., Küttler, H., Lewis, M., Yih, W., Rocktäschel, T., et al.</span> (2020). Retrieval-augmented generation for knowledge-intensive nlp tasks. <em>Advances in neural information processing systems</em>, <em>33</em>, 9459-9474.
 </div>
 <div id="ref-lf2025aaif" class="csl-entry" role="listitem">
 Linux Foundation. (2025). <em>Linux Foundation Announces the Formation of the <span>Agentic AI Foundation</span> (<span>AAIF</span>), Anchored by New Project Contributions Including <span>Model Context Protocol</span> (<span>MCP</span>), goose and <span>AGENTS.md</span></em>. <a href="https://www.linuxfoundation.org/press/linux-foundation-announces-the-formation-of-the-agentic-ai-foundation" class="uri">https://www.linuxfoundation.org/press/linux-foundation-announces-the-formation-of-the-agentic-ai-foundation</a>.
@@ -286,7 +286,7 @@ Zhang, B., Lazuka, K. y Murag, M. (2025). <em>Equipping Agents for the Real Worl
 <footer class="pie">© 2026 Felipe Bravo Márquez y Claudio Gutiérrez · <a href="https://creativecommons.org/licenses/by-nc-nd/4.0/deed.es" rel="license">CC BY-NC-ND 4.0</a></footer>
   </main>
 </div>
-<script src="busqueda.js?v=202612281550"></script>
+<script src="busqueda.js?v=202612291129"></script>
 <script src="sitio.js?v=ecce14e5"></script>
 </body>
 </html>

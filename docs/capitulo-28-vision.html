@@ -77,8 +77,8 @@
 </figure>
 <p>Así, un parche puede relacionarse directamente con otros muy alejados, y la red aprende relaciones globales entre regiones de la imagen. Con suficientes datos, los ViT igualan o superan a las CNN. La convergencia con el lenguaje es profunda: en ambos casos, fragmentos discretos de la entrada se convierten en vectores y se contextualizan mediante atención. Eso facilitó construir modelos que manejan imágenes y texto con la misma arquitectura.</p>
 <h2 id="visión-y-lenguaje"><span class="num">28.9</span> Visión y lenguaje</h2>
-<p>Las imágenes rara vez existen aisladas del lenguaje: las describimos, las buscamos con palabras, asociamos objetos visuales con conceptos. CLIP aprovechó esto entrenando dos redes, una para imágenes y otra para textos, sobre cientos de millones de pares tomados de Internet, de modo que una imagen y su descripción queden cerca en un espacio común <span class="citation" data-cites="radford2021learning">(<a href="#ref-radford2021learning" role="doc-biblioref">Radford et al., 2021</a>)</span>: <span class="math display">\[f_{\text{imagen}}(I) \approx f_{\text{texto}}(T).\]</span></p>
-<p>Una consecuencia es la clasificación <em>zero-shot</em>: en lugar de entrenar un clasificador para cada categoría, describimos las categorías con palabras (“una foto de un perro”, “una foto de una bicicleta”) y elegimos la descripción más cercana a la imagen. Modelos posteriores conectaron representaciones visuales con grandes modelos de lenguaje, capaces de responder preguntas sobre imágenes y conversar sobre ellas <span class="citation" data-cites="alayrac2022flamingo">(<a href="#ref-alayrac2022flamingo" role="doc-biblioref">Alayrac et al., 2022</a>)</span>. La frontera entre visión y lenguaje comenzó a desdibujarse, y esa misma conexión es la base de los modelos visión-lenguaje-acción de la robótica.</p>
+<p>Las imágenes rara vez existen aisladas del lenguaje: las describimos, las buscamos con palabras, asociamos objetos visuales con conceptos. CLIP aprovechó esto entrenando dos redes, una para imágenes y otra para textos, sobre cientos de millones de pares tomados de Internet, de modo que una imagen y su descripción queden cerca en un espacio común <span class="citation" data-cites="radford2021learning">(<a href="#ref-radford2021learning" role="doc-biblioref"><span class="nocase">Radford et al.</span>, 2021</a>)</span>: <span class="math display">\[f_{\text{imagen}}(I) \approx f_{\text{texto}}(T).\]</span></p>
+<p>Una consecuencia es la clasificación <em>zero-shot</em>: en lugar de entrenar un clasificador para cada categoría, describimos las categorías con palabras (“una foto de un perro”, “una foto de una bicicleta”) y elegimos la descripción más cercana a la imagen. Modelos posteriores conectaron representaciones visuales con grandes modelos de lenguaje, capaces de responder preguntas sobre imágenes y conversar sobre ellas <span class="citation" data-cites="alayrac2022flamingo">(<a href="#ref-alayrac2022flamingo" role="doc-biblioref"><span class="nocase">Alayrac et al.</span>, 2022</a>)</span>. La frontera entre visión y lenguaje comenzó a desdibujarse, y esa misma conexión es la base de los modelos visión-lenguaje-acción de la robótica.</p>
 <h2 id="generar-imágenes"><span class="num">28.10</span> Generar imágenes</h2>
 <p>También podemos invertir el proceso: ir del texto a la imagen. Los <strong>modelos de difusión</strong> toman una imagen y le agregan ruido paso a paso, <span class="math inline">\(x_0 \rightarrow x_1 \rightarrow \cdots \rightarrow x_T\)</span>, hasta que no queda más que ruido. Luego una red aprende el camino inverso: en cada paso, estimar y retirar un poco de ruido <span class="citation" data-cites="ho2020denoising">(<a href="#ref-ho2020denoising" role="doc-biblioref">Ho et al., 2020</a>)</span>. Para generar, se parte de ruido puro y se aplica ese proceso inverso, guiado por una descripción en texto, hasta obtener una imagen coherente.</p>
 <figure id="fig:vis_difusion">
@@ -105,10 +105,10 @@
 </ul>
 <p>Ver es el primer paso para actuar. El capítulo <a href="capitulo-29-agentes.html">29</a> estudia máquinas que actúan para cumplir objetivos, primero en el mundo digital. El capítulo <a href="capitulo-31-robotica.html">31</a>, las que además deben mover un cuerpo en el mundo físico.</p>
 <nav class="paraseguir p3"><p class="paraseguir-titulo">Para seguir</p><ul><li><a class="cap p3" href="capitulo-31-robotica.html">Capítulo <span class="n">31</span> Robótica</a>: para ver la visión puesta al servicio de un cuerpo que actúa.</li><li><a class="cap p2" href="capitulo-12-disciplinas-vecinas-la-mente-el-lenguaje-y-la-decision-19501.html">Capítulo <span class="n">12</span> Disciplinas vecinas</a>: para conocer los experimentos sobre el cerebro que inspiraron estas redes.</li></ul></nav>
-<h1 class="unnumbered" id="bibliography">Referencias</h1>
-<div id="refs" class="references csl-bib-body hanging-indent" data-line-spacing="2" role="list">
+<h2 class="unnumbered" id="bibliography">Referencias</h2>
+<div id="refs" class="references csl-bib-body hanging-indent" data-entry-spacing="0" data-line-spacing="2" role="list">
 <div id="ref-alayrac2022flamingo" class="csl-entry" role="listitem">
-Alayrac, J.-B., Donahue, J., Luc, P., Miech, A., Barr, I., Hasson, Y., Lenc, K., Mensch, A., Millican, K., Reynolds, M., et al. (2022). Flamingo: a visual language model for few-shot learning. <em>Advances in neural information processing systems</em>, <em>35</em>, 23716-23736.
+<span class="nocase">Alayrac, J.-B., Donahue, J., Luc, P., Miech, A., Barr, I., Hasson, Y., Lenc, K., Mensch, A., Millican, K., Reynolds, M., et al.</span> (2022). Flamingo: a visual language model for few-shot learning. <em>Advances in neural information processing systems</em>, <em>35</em>, 23716-23736.
 </div>
 <div id="ref-caron2021emerging" class="csl-entry" role="listitem">
 Caron, M., Touvron, H., Misra, I., Jégou, H., Mairal, J., Bojanowski, P. y Joulin, A. (2021). Emerging properties in self-supervised vision transformers. <em>Proceedings of the IEEE/CVF international conference on computer vision</em>, 9650-9660.
@@ -138,7 +138,7 @@ Lowe, D. G. (2004). Distinctive Image Features from Scale-Invariant Keypoints. <
 Marr, D. (1982). <em>Vision: A Computational Investigation into the Human Representation and Processing of Visual Information</em>. W. H. Freeman.
 </div>
 <div id="ref-radford2021learning" class="csl-entry" role="listitem">
-Radford, A., Kim, J. W., Hallacy, C., Ramesh, A., Goh, G., Agarwal, S., Sastry, G., Askell, A., Mishkin, P., Clark, J., et al. (2021). Learning Transferable Visual Models From Natural Language Supervision. <em>Proceedings of the International Conference on Machine Learning</em>, 8748-8763.
+<span class="nocase">Radford, A., Kim, J. W., Hallacy, C., Ramesh, A., Goh, G., Agarwal, S., Sastry, G., Askell, A., Mishkin, P., Clark, J., et al.</span> (2021). Learning Transferable Visual Models From Natural Language Supervision. <em>Proceedings of the International Conference on Machine Learning</em>, 8748-8763.
 </div>
 <div id="ref-raji2021everything" class="csl-entry" role="listitem">
 Raji, I. D., Bender, E. M., Paullada, A., Denton, E. y Hanna, A. (2021). <span>AI</span> and the Everything in the Whole Wide World Benchmark. <em>Proceedings of the Neural Information Processing Systems (NeurIPS) Track on Datasets and Benchmarks</em>, <em>1</em>. <a href="https://arxiv.org/abs/2111.15366">https://arxiv.org/abs/2111.15366</a>
@@ -157,7 +157,7 @@ Viola, P. y Jones, M. J. (2001). Rapid object detection using a boosted cascade 
 <footer class="pie">© 2026 Felipe Bravo Márquez y Claudio Gutiérrez · <a href="https://creativecommons.org/licenses/by-nc-nd/4.0/deed.es" rel="license">CC BY-NC-ND 4.0</a></footer>
   </main>
 </div>
-<script src="busqueda.js?v=202612281550"></script>
+<script src="busqueda.js?v=202612291129"></script>
 <script src="sitio.js?v=ecce14e5"></script>
 </body>
 </html>

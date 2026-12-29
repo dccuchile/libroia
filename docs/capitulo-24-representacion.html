@@ -34,7 +34,7 @@
 <div class="center">
 <table>
 <thead>
-<tr class="header">
+<tr>
 <th style="text-align: left;"><span class="math inline">\(n\)</span></th>
 <th style="text-align: center;">0</th>
 <th style="text-align: center;">1</th>
@@ -45,7 +45,7 @@
 </tr>
 </thead>
 <tbody>
-<tr class="odd">
+<tr>
 <td style="text-align: left;"><span class="math inline">\(m\)</span></td>
 <td style="text-align: center;">1</td>
 <td style="text-align: center;">3</td>
@@ -94,7 +94,7 @@
 <h2 id="cómo-se-aprenden-las-representaciones"><span class="num">24.7</span> Cómo se aprenden las representaciones</h2>
 <p>Hay muchas técnicas, que pueden agruparse según el mecanismo con que descubren la estructura de los datos.</p>
 <p><strong>Reconstruir y generar.</strong> Un <em>autoencoder</em> comprime cada dato en una representación pequeña y aprende a reconstruirlo. Si la reconstrucción es buena, el resumen capturó lo esencial. Los autoencoders variacionales le dan a ese espacio latente una forma probabilística <span class="citation" data-cites="kingma2013auto">(<a href="#ref-kingma2013auto" role="doc-biblioref">Kingma y Welling, 2014</a>)</span>. Los modelos generativos adversariales <span class="citation" data-cites="goodfellow2014generative">(<a href="#ref-goodfellow2014generative" role="doc-biblioref">Goodfellow et al., 2014</a>)</span> y los de difusión <span class="citation" data-cites="ho2020denoising">(<a href="#ref-ho2020denoising" role="doc-biblioref">Ho et al., 2020</a>)</span> aprenden también estructuras latentes al aprender a producir datos. La idea común: detrás de los datos observados hay una estructura que puede describirse en un espacio más manejable.</p>
-<p><strong>Comparar.</strong> El <strong>aprendizaje contrastivo</strong> aprende comparando ejemplos: acerca en el espacio de representación los pares que deben considerarse similares, como dos recortes de la misma foto, y aleja los diferentes. No necesita etiquetas humanas. CLIP aplicó esta idea a cientos de millones de pares de imágenes y textos tomados de Internet, y aprendió un espacio común para ambas modalidades <span class="citation" data-cites="radford2021learning">(<a href="#ref-radford2021learning" role="doc-biblioref">Radford et al., 2021</a>)</span>. Otros métodos aprenden representaciones visuales sin etiquetas haciendo que distintas vistas de una imagen produzcan representaciones coherentes <span class="citation" data-cites="caron2021emerging">(<a href="#ref-caron2021emerging" role="doc-biblioref">Caron et al., 2021</a>)</span>.</p>
+<p><strong>Comparar.</strong> El <strong>aprendizaje contrastivo</strong> aprende comparando ejemplos: acerca en el espacio de representación los pares que deben considerarse similares, como dos recortes de la misma foto, y aleja los diferentes. No necesita etiquetas humanas. CLIP aplicó esta idea a cientos de millones de pares de imágenes y textos tomados de Internet, y aprendió un espacio común para ambas modalidades <span class="citation" data-cites="radford2021learning">(<a href="#ref-radford2021learning" role="doc-biblioref"><span class="nocase">Radford et al.</span>, 2021</a>)</span>. Otros métodos aprenden representaciones visuales sin etiquetas haciendo que distintas vistas de una imagen produzcan representaciones coherentes <span class="citation" data-cites="caron2021emerging">(<a href="#ref-caron2021emerging" role="doc-biblioref">Caron et al., 2021</a>)</span>.</p>
 <p><strong>Predecir el contexto.</strong> En lenguaje, una palabra puede representarse por las palabras que suelen rodearla <span class="citation" data-cites="mikolov2013distributed">(<a href="#ref-mikolov2013distributed" role="doc-biblioref">Mikolov et al., 2013</a>)</span>. Los Transformers llevaron esta idea más lejos: construyen <strong>representaciones contextuales</strong>, donde una misma palabra recibe representaciones distintas según la frase en que aparece. “Banco” no se representa igual junto a “plaza” que junto a “crédito”.</p>
 <p><strong>Respetar la geometría.</strong> No todos los datos viven en una cuadrícula. Una red social, una molécula o un sistema de transporte se describen mejor como grafos. El <strong>aprendizaje profundo geométrico</strong> construye representaciones que respetan esas estructuras, por ejemplo con redes que propagan información entre nodos vecinos <span class="citation" data-cites="scarselli2008graph hamilton2017inductive">(<a href="#ref-hamilton2017inductive" role="doc-biblioref">Hamilton et al., 2017</a>; <a href="#ref-scarselli2008graph" role="doc-biblioref">Scarselli et al., 2009</a>)</span>.</p>
 <aside class="recuadro"><p class="recuadro-titulo">Rey menos hombre más mujer</p>
@@ -116,8 +116,8 @@
 </ul>
 <p>Hasta aquí, las máquinas aprenden de datos que alguien reunió de antemano. El capítulo <a href="capitulo-25-aprendizaje-por-refuerzo.html">25</a> estudia una forma distinta de experiencia: la que una máquina obtiene actuando y observando las consecuencias de sus actos.</p>
 <nav class="paraseguir p3"><p class="paraseguir-titulo">Para seguir</p><ul><li><a class="cap p3" href="capitulo-26-lenguaje.html">Capítulo <span class="n">26</span> Lenguaje</a>: para ver estas representaciones aplicadas al lenguaje.</li><li><a class="cap p4" href="capitulo-33-interpretabilidad.html">Capítulo <span class="n">33</span> Interpretabilidad</a>: para ver cómo se intenta leer lo que una red representa.</li></ul></nav>
-<h1 class="unnumbered" id="bibliography">Referencias</h1>
-<div id="refs" class="references csl-bib-body hanging-indent" data-line-spacing="2" role="list">
+<h2 class="unnumbered" id="bibliography">Referencias</h2>
+<div id="refs" class="references csl-bib-body hanging-indent" data-entry-spacing="0" data-line-spacing="2" role="list">
 <div id="ref-bengio2013representation" class="csl-entry" role="listitem">
 Bengio, Y., Courville, A. y Vincent, P. (2013). Representation learning: A review and new perspectives. <em>IEEE transactions on pattern analysis and machine intelligence</em>, <em>35</em>(8), 1798-1828.
 </div>
@@ -146,7 +146,7 @@ Mikolov, T., Sutskever, I., Chen, K., Corrado, G. S. y Dean, J. (2013). Distribu
 Pearson, K. (1901). LIII. On lines and planes of closest fit to systems of points in space. <em>The London, Edinburgh, and Dublin philosophical magazine and journal of science</em>, <em>2</em>(11), 559-572.
 </div>
 <div id="ref-radford2021learning" class="csl-entry" role="listitem">
-Radford, A., Kim, J. W., Hallacy, C., Ramesh, A., Goh, G., Agarwal, S., Sastry, G., Askell, A., Mishkin, P., Clark, J., et al. (2021). Learning Transferable Visual Models From Natural Language Supervision. <em>Proceedings of the International Conference on Machine Learning</em>, 8748-8763.
+<span class="nocase">Radford, A., Kim, J. W., Hallacy, C., Ramesh, A., Goh, G., Agarwal, S., Sastry, G., Askell, A., Mishkin, P., Clark, J., et al.</span> (2021). Learning Transferable Visual Models From Natural Language Supervision. <em>Proceedings of the International Conference on Machine Learning</em>, 8748-8763.
 </div>
 <div id="ref-scarselli2008graph" class="csl-entry" role="listitem">
 Scarselli, F., Gori, M., Tsoi, A. C., Hagenbuchner, M. y Monfardini, G. (2009). The graph neural network model. <em>IEEE transactions on neural networks</em>, <em>20</em>(1), 61-80.
@@ -162,7 +162,7 @@ Wright, J. y Ma, Y. (2022). <em>High-Dimensional Data Analysis with Low-Dimensio
 <footer class="pie">© 2026 Felipe Bravo Márquez y Claudio Gutiérrez · <a href="https://creativecommons.org/licenses/by-nc-nd/4.0/deed.es" rel="license">CC BY-NC-ND 4.0</a></footer>
   </main>
 </div>
-<script src="busqueda.js?v=202612281550"></script>
+<script src="busqueda.js?v=202612291129"></script>
 <script src="sitio.js?v=ecce14e5"></script>
 </body>
 </html>

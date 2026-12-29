@@ -87,7 +87,7 @@
 <div class="center">
 <table>
 <thead>
-<tr class="header">
+<tr>
 <th style="text-align: left;"><strong>Modelo</strong></th>
 <th style="text-align: left;"><strong>Año</strong></th>
 <th style="text-align: left;"><strong>Parámetros</strong></th>
@@ -95,31 +95,31 @@
 </tr>
 </thead>
 <tbody>
-<tr class="odd">
+<tr>
 <td style="text-align: left;">ELMo</td>
 <td style="text-align: left;">2018</td>
 <td style="text-align: left;">unos 94 millones</td>
 <td style="text-align: left;">Representaciones contextuales con redes recurrentes bidireccionales, reutilizables en muchas tareas <span class="citation" data-cites="peters2018deep">(<a href="#ref-peters2018deep" role="doc-biblioref">Peters et al., 2018</a>)</span>.</td>
 </tr>
-<tr class="even">
+<tr>
 <td style="text-align: left;">BERT</td>
 <td style="text-align: left;">2018</td>
 <td style="text-align: left;">110 y 340 millones</td>
 <td style="text-align: left;">Un Transformer codificador preentrenado adivinando palabras ocultas mejora casi todas las tareas de comprensión <span class="citation" data-cites="devlin2019bert">(<a href="#ref-devlin2019bert" role="doc-biblioref">Devlin et al., 2019</a>)</span>.</td>
 </tr>
-<tr class="odd">
+<tr>
 <td style="text-align: left;">GPT-2</td>
 <td style="text-align: left;">2019</td>
 <td style="text-align: left;">1.500 millones</td>
-<td style="text-align: left;">Un decodificador entrenado solo para predecir la palabra siguiente resuelve tareas que nadie le enseñó <span class="citation" data-cites="radford2019language">(<a href="#ref-radford2019language" role="doc-biblioref">Radford et al., 2019</a>)</span>.</td>
+<td style="text-align: left;">Un decodificador entrenado solo para predecir la palabra siguiente resuelve tareas que nadie le enseñó <span class="citation" data-cites="radford2019language">(<a href="#ref-radford2019language" role="doc-biblioref"><span class="nocase">Radford et al.</span>, 2019</a>)</span>.</td>
 </tr>
-<tr class="even">
+<tr>
 <td style="text-align: left;">GPT-3</td>
 <td style="text-align: left;">2020</td>
 <td style="text-align: left;">175.000 millones</td>
-<td style="text-align: left;">El aprendizaje en contexto: tareas nuevas a partir de unos pocos ejemplos <span class="citation" data-cites="brown2020language">(<a href="#ref-brown2020language" role="doc-biblioref">Brown et al., 2020</a>)</span>.</td>
+<td style="text-align: left;">El aprendizaje en contexto: tareas nuevas a partir de unos pocos ejemplos <span class="citation" data-cites="brown2020language">(<a href="#ref-brown2020language" role="doc-biblioref"><span class="nocase">Brown et al.</span>, 2020</a>)</span>.</td>
 </tr>
-<tr class="odd">
+<tr>
 <td style="text-align: left;">DeepSeek-V3</td>
 <td style="text-align: left;">2024</td>
 <td style="text-align: left;">671.000 millones (37.000 activos)</td>
@@ -134,7 +134,7 @@
 <figcaption><strong>Figura 27.5.</strong> El crecimiento de los modelos de lenguaje entre 2018 y 2024. En una mezcla de expertos, como DeepSeek-V3, solo una fracción de los parámetros se usa para cada token.</figcaption>
 </figure>
 <p><strong>La mezcla de expertos.</strong> Crecer tiene un precio: en un modelo “denso”, cada token pasa por todos los parámetros, así que un modelo diez veces más grande cuesta diez veces más de usar. La <strong>mezcla de expertos</strong> (<em>mixture of experts</em>, MoE) rompe esa relación <span class="citation" data-cites="shazeer2017outrageously fedus2022switch">(<a href="#ref-fedus2022switch" role="doc-biblioref">Fedus et al., 2022</a>; <a href="#ref-shazeer2017outrageously" role="doc-biblioref">Shazeer et al., 2017</a>)</span>. La red de avance de cada bloque se reemplaza por muchas redes pequeñas, los “expertos”, y un pequeño <strong>enrutador</strong> aprende a elegir, para cada token, solo unos pocos de ellos.</p>
-<p>Es como un hospital con cientos de especialistas: cada paciente no ve a todos los médicos, sino a los dos o tres que su caso necesita. El hospital entero sabe muchísimo, pero cada consulta cuesta poco. DeepSeek-V3 tiene 671 mil millones de parámetros, pero cada token usa solo unos 37 mil millones; Mixtral, un modelo abierto europeo de fines de 2023, tiene unos 47 mil millones y usa unos 13 mil millones por token <span class="citation" data-cites="jiang2024mixtral">(<a href="#ref-jiang2024mixtral" role="doc-biblioref">Jiang et al., 2024</a>)</span>. La mezcla de expertos permite tener la capacidad de un modelo enorme con el costo de uso de uno mediano, y es una de las razones por las que los laboratorios con menos hardware, como los chinos (sección <a href="capitulo-38-la-ia-en-la-sociedad.html#sec_geopolitica">38.4</a>), lograron acercarse a la frontera.</p>
+<p>Es como un hospital con cientos de especialistas: cada paciente no ve a todos los médicos, sino a los dos o tres que su caso necesita. El hospital entero sabe muchísimo, pero cada consulta cuesta poco. DeepSeek-V3 tiene 671 mil millones de parámetros, pero cada token usa solo unos 37 mil millones; Mixtral, un modelo abierto europeo de fines de 2023, tiene unos 47 mil millones y usa unos 13 mil millones por token <span class="citation" data-cites="jiang2024mixtral">(<a href="#ref-jiang2024mixtral" role="doc-biblioref"><span class="nocase">Jiang et al.</span>, 2024</a>)</span>. La mezcla de expertos permite tener la capacidad de un modelo enorme con el costo de uso de uno mediano, y es una de las razones por las que los laboratorios con menos hardware, como los chinos (sección <a href="capitulo-38-la-ia-en-la-sociedad.html#sec_geopolitica">38.4</a>), lograron acercarse a la frontera.</p>
 <aside class="recuadro"><p class="recuadro-titulo">El artículo que cambió todo</p>
 <p><em>Attention Is All You Need</em> fue escrito por ocho investigadores de Google: Ashish Vaswani, Noam Shazeer, Niki Parmar, Jakob Uszkoreit, Llion Jones, Aidan Gomez, Łukasz Kaiser e Illia Polosukhin. El título jugaba con una canción de los Beatles, y el artículo se presentó como un avance en traducción automática del inglés al alemán y al francés. Su modelo más grande se entrenó en tres días y medio con ocho GPU, una cifra minúscula comparada con los modelos que vendrían.</p>
 <p>Pocos lo vieron entonces como el comienzo de una era. En los años siguientes se convirtió en uno de los artículos más citados de la historia de la computación. Casi todos sus autores dejaron Google para fundar o dirigir empresas propias, varias de ellas dedicadas a construir modelos basados en su invento. Para quien quiera seguir el cálculo de la atención paso a paso con imágenes, la guía ilustrada de Jay Alammar <span class="citation" data-cites="alammar2018illustrated">(<a href="#ref-alammar2018illustrated" role="doc-biblioref">2018</a>)</span> se volvió, a su vez, un clásico de la enseñanza del Transformer.</p>
@@ -150,8 +150,8 @@
 </ul>
 <p>El Transformer nació para traducir palabras, pero nada en su mecanismo exige que los elementos de la secuencia sean palabras. El capítulo <a href="capitulo-28-vision.html">28</a> muestra que, si una imagen se corta en pedazos, esos pedazos también pueden conversar entre sí.</p>
 <nav class="paraseguir p3"><p class="paraseguir-titulo">Para seguir</p><ul><li><a class="cap p3" href="capitulo-28-vision.html">Capítulo <span class="n">28</span> Visión</a>: para ver la misma arquitectura aplicada a las imágenes.</li><li><a class="cap p4" href="capitulo-33-interpretabilidad.html">Capítulo <span class="n">33</span> Interpretabilidad</a>: para ver cómo se investiga lo que ocurre dentro de un Transformer.</li></ul></nav>
-<h1 class="unnumbered" id="bibliography">Referencias</h1>
-<div id="refs" class="references csl-bib-body hanging-indent" data-line-spacing="2" role="list">
+<h2 class="unnumbered" id="bibliography">Referencias</h2>
+<div id="refs" class="references csl-bib-body hanging-indent" data-entry-spacing="0" data-line-spacing="2" role="list">
 <div id="ref-alammar2018illustrated" class="csl-entry" role="listitem">
 Alammar, J. (2018). <em>The Illustrated Transformer</em>. <a href="https://jalammar.github.io/illustrated-transformer/" class="uri">https://jalammar.github.io/illustrated-transformer/</a>.
 </div>
@@ -159,7 +159,7 @@ Alammar, J. (2018). <em>The Illustrated Transformer</em>. <a href="https://jalam
 Bahdanau, D., Cho, K. y Bengio, Y. (2015). Neural Machine Translation by Jointly Learning to Align and Translate. <em>3rd International Conference on Learning Representations (ICLR)</em>.
 </div>
 <div id="ref-brown2020language" class="csl-entry" role="listitem">
-Brown, T., Mann, B., Ryder, N., Subbiah, M., Kaplan, J. D., Dhariwal, P., Neelakantan, A., Shyam, P., Sastry, G., Askell, A., et al. (2020). Language models are few-shot learners. <em>Advances in neural information processing systems</em>, <em>33</em>, 1877-1901.
+<span class="nocase">Brown, T., Mann, B., Ryder, N., Subbiah, M., Kaplan, J. D., Dhariwal, P., Neelakantan, A., Shyam, P., Sastry, G., Askell, A., et al.</span> (2020). Language models are few-shot learners. <em>Advances in neural information processing systems</em>, <em>33</em>, 1877-1901.
 </div>
 <div id="ref-deepseekai2024v3" class="csl-entry" role="listitem">
 DeepSeek-AI. (2024). <span>DeepSeek-V3</span> Technical Report. <em>arXiv preprint arXiv:2412.19437</em>.
@@ -174,7 +174,7 @@ Fedus, W., Zoph, B. y Shazeer, N. (2022). Switch Transformers: Scaling to Trilli
 Hooker, S. (2021). The hardware lottery. <em>Communications of the ACM</em>, <em>64</em>(12), 58-65.
 </div>
 <div id="ref-jiang2024mixtral" class="csl-entry" role="listitem">
-Jiang, A. Q., Sablayrolles, A., Roux, A., Mensch, A., et al. (2024). Mixtral of Experts. <em>arXiv preprint arXiv:2401.04088</em>.
+<span class="nocase">Jiang, A. Q., Sablayrolles, A., Roux, A., Mensch, A., et al.</span> (2024). Mixtral of Experts. <em>arXiv preprint arXiv:2401.04088</em>.
 </div>
 <div id="ref-kaplan2020scaling" class="csl-entry" role="listitem">
 Kaplan, J., McCandlish, S., Henighan, T., Brown, T. B., Chess, B., Child, R., Gray, S., Radford, A., Wu, J. y Amodei, D. (2020). Scaling Laws for Neural Language Models. <em>arXiv preprint arXiv:2001.08361</em>. <a href="https://arxiv.org/abs/2001.08361">https://arxiv.org/abs/2001.08361</a>
@@ -183,7 +183,7 @@ Kaplan, J., McCandlish, S., Henighan, T., Brown, T. B., Chess, B., Child, R., Gr
 Peters, M. E., Neumann, M., Iyyer, M., Gardner, M., Clark, C., Lee, K. y Zettlemoyer, L. (2018). Deep Contextualized Word Representations. <em>Proceedings of the 2018 Conference of the North American Chapter of the Association for Computational Linguistics: Human Language Technologies</em>, 2227-2237.
 </div>
 <div id="ref-radford2019language" class="csl-entry" role="listitem">
-Radford, A., Wu, J., Child, R., Luan, D., Amodei, D., Sutskever, I., et al. (2019). Language models are unsupervised multitask learners. <em>OpenAI blog</em>, <em>1</em>(8), 9.
+<span class="nocase">Radford, A., Wu, J., Child, R., Luan, D., Amodei, D., Sutskever, I., et al.</span> (2019). Language models are unsupervised multitask learners. <em>OpenAI blog</em>, <em>1</em>(8), 9.
 </div>
 <div id="ref-shazeer2017outrageously" class="csl-entry" role="listitem">
 Shazeer, N., Mirhoseini, A., Maziarz, K., Davis, A., Le, Q., Hinton, G. y Dean, J. (2017). Outrageously Large Neural Networks: The Sparsely-Gated Mixture-of-Experts Layer. <em>5th International Conference on Learning Representations (ICLR)</em>.
@@ -199,7 +199,7 @@ Vaswani, A., Shazeer, N., Parmar, N., Uszkoreit, J., Jones, L., Gomez, A. N., Ka
 <footer class="pie">© 2026 Felipe Bravo Márquez y Claudio Gutiérrez · <a href="https://creativecommons.org/licenses/by-nc-nd/4.0/deed.es" rel="license">CC BY-NC-ND 4.0</a></footer>
   </main>
 </div>
-<script src="busqueda.js?v=202612281550"></script>
+<script src="busqueda.js?v=202612291129"></script>
 <script src="sitio.js?v=ecce14e5"></script>
 </body>
 </html>

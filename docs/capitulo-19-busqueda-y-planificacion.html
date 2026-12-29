@@ -74,7 +74,7 @@
 <div class="center">
 <table>
 <thead>
-<tr class="header">
+<tr>
 <th style="text-align: left;"><strong>Estrategia</strong></th>
 <th style="text-align: left;"><strong>Tiempo</strong></th>
 <th style="text-align: left;"><strong>Memoria</strong></th>
@@ -82,37 +82,37 @@
 </tr>
 </thead>
 <tbody>
-<tr class="odd">
+<tr>
 <td style="text-align: left;">En anchura</td>
 <td style="text-align: left;"><span class="math inline">\(b^d\)</span></td>
 <td style="text-align: left;"><span class="math inline">\(b^d\)</span></td>
 <td style="text-align: left;">sí</td>
 </tr>
-<tr class="even">
+<tr>
 <td style="text-align: left;">En profundidad</td>
 <td style="text-align: left;"><span class="math inline">\(b^c\)</span> (límite <span class="math inline">\(c\)</span>)</td>
 <td style="text-align: left;"><span class="math inline">\(d\)</span></td>
 <td style="text-align: left;">no siempre</td>
 </tr>
-<tr class="odd">
+<tr>
 <td style="text-align: left;">Profundización iterativa</td>
 <td style="text-align: left;"><span class="math inline">\(b^d\)</span></td>
 <td style="text-align: left;"><span class="math inline">\(d\)</span></td>
 <td style="text-align: left;">sí</td>
 </tr>
-<tr class="even">
+<tr>
 <td style="text-align: left;">Bidireccional</td>
 <td style="text-align: left;"><span class="math inline">\(b^{d/2}\)</span></td>
 <td style="text-align: left;"><span class="math inline">\(b^{d/2}\)</span></td>
 <td style="text-align: left;">sí</td>
 </tr>
-<tr class="odd">
+<tr>
 <td style="text-align: left;">A*</td>
 <td style="text-align: left;">depende de <span class="math inline">\(h\)</span></td>
 <td style="text-align: left;">toda la frontera</td>
 <td style="text-align: left;">sí, si <span class="math inline">\(h\)</span> es admisible</td>
 </tr>
-<tr class="even">
+<tr>
 <td style="text-align: left;">IDA*</td>
 <td style="text-align: left;">como A*</td>
 <td style="text-align: left;"><span class="math inline">\(d\)</span></td>
@@ -136,7 +136,7 @@
 <p>¿Cuánto se gana? Pearl <span class="citation" data-cites="pearl1982solution">(<a href="#ref-pearl1982solution" role="doc-biblioref">1982</a>)</span> mostró que, con un orden aleatorio de las jugadas, alfa-beta explora en promedio unas <span class="math inline">\(b^{3/4}\)</span> ramas por posición en lugar de <span class="math inline">\(b\)</span>, y que ningún algoritmo de juego puede hacerlo mejor en ese modelo. Si las jugadas se examinan en el orden perfecto, de la mejor a la peor, baja a <span class="math inline">\(b^{1/2}\)</span>. En ajedrez, eso significa pasar de 35 ramas a unas 14, o a unas 6: con el mismo tiempo, se puede mirar casi el doble de jugadas hacia adelante. Nótese la lección: <em>cuanto mejor se sabe qué jugada probar primero, más se poda</em>. Es la misma idea de las heurísticas, ahora en los juegos.</p>
 <aside class="recuadro"><p class="recuadro-titulo">De Deep Blue a AlphaZero</p>
 <p>En mayo de 1997, Deep Blue, de IBM, derrotó al campeón mundial de ajedrez Garry Kasparov. Era, ante todo, una máquina de búsqueda: con procesadores diseñados para ese fin, evaluaba del orden de doscientos millones de posiciones por segundo con minimax y poda alfa-beta, y su función de evaluación tenía miles de características diseñadas a mano por expertos <span class="citation" data-cites="campbell2002deep">(<a href="#ref-campbell2002deep" role="doc-biblioref">Campbell et al., 2002</a>)</span>.</p>
-<p>Veinte años después, AlphaZero aprendió a jugar ajedrez, shogi y Go a nivel sobrehumano partiendo solo de las reglas, y evaluaba miles de veces menos posiciones por segundo que los programas tradicionales <span class="citation" data-cites="silver2018general">(<a href="#ref-silver2018general" role="doc-biblioref">Silver et al., 2018</a>)</span>. Buscaba menos, pero mejor: su intuición era aprendida.</p>
+<p>Veinte años después, AlphaZero aprendió a jugar ajedrez, shogi y Go a nivel sobrehumano partiendo solo de las reglas, y evaluaba miles de veces menos posiciones por segundo que los programas tradicionales <span class="citation" data-cites="silver2018general">(<a href="#ref-silver2018general" role="doc-biblioref"><span class="nocase">Silver et al.</span>, 2018</a>)</span>. Buscaba menos, pero mejor: su intuición era aprendida.</p>
 </aside>
 <h2 id="problemas-de-restricciones"><span class="num">19.6</span> Problemas de restricciones</h2>
 <p>En el rompecabezas sabemos cuál es la meta; lo difícil es el camino. En otros problemas ocurre lo contrario: lo difícil es encontrar un estado que cumpla ciertas condiciones, como ubicar ocho reinas en un tablero de ajedrez sin que ninguna ataque a otra, o llenar un sudoku.</p>
@@ -149,15 +149,15 @@
 <img src="figuras/fig-021.svg" style="width:97.4%" />
 <figcaption><strong>Figura 19.5.</strong> Las cuatro fases de Monte Carlo Tree Search, que se repiten miles de veces: el árbol crece hacia las jugadas más prometedoras.</figcaption>
 </figure>
-<p>El salto llegó al reemplazar las piezas escritas a mano por redes neuronales. En AlphaGo, una red <em>proponía</em> qué jugadas valía la pena explorar, haciendo el papel del buen orden de alfa-beta, y otra <em>evaluaba</em> quién iba ganando, haciendo el de la función de evaluación <span class="citation" data-cites="silver2016mastering">(<a href="#ref-silver2016mastering" role="doc-biblioref">Silver et al., 2016</a>)</span>. AlphaZero cerró el círculo: la búsqueda, guiada por la red, encuentra jugadas mejores que las que la red elegiría sola, y la red se entrena para imitar los resultados de la búsqueda. Richard Sutton resumió la lección en 2019: los métodos que terminan ganando son los que aprovechan cada vez más cómputo, y los dos grandes métodos de ese tipo son el aprendizaje y la búsqueda <span class="citation" data-cites="sutton2019bitter">(<a href="#ref-sutton2019bitter" role="doc-biblioref">Sutton, 2019</a>)</span>.</p>
+<p>El salto llegó al reemplazar las piezas escritas a mano por redes neuronales. En AlphaGo, una red <em>proponía</em> qué jugadas valía la pena explorar, haciendo el papel del buen orden de alfa-beta, y otra <em>evaluaba</em> quién iba ganando, haciendo el de la función de evaluación <span class="citation" data-cites="silver2016mastering">(<a href="#ref-silver2016mastering" role="doc-biblioref"><span class="nocase">Silver et al.</span>, 2016</a>)</span>. AlphaZero cerró el círculo: la búsqueda, guiada por la red, encuentra jugadas mejores que las que la red elegiría sola, y la red se entrena para imitar los resultados de la búsqueda. Richard Sutton resumió la lección en 2019: los métodos que terminan ganando son los que aprovechan cada vez más cómputo, y los dos grandes métodos de ese tipo son el aprendizaje y la búsqueda <span class="citation" data-cites="sutton2019bitter">(<a href="#ref-sutton2019bitter" role="doc-biblioref">Sutton, 2019</a>)</span>.</p>
 <h2 id="la-búsqueda-en-las-máquinas-actuales"><span class="num">19.8</span> La búsqueda en las máquinas actuales</h2>
 <p>La búsqueda no quedó en el pasado; cambió de forma. Su estructura de siempre, algo que propone y algo que evalúa, está hoy en el centro de las máquinas más capaces (figura <a href="#fig:bus_ciclo">19.6</a>).</p>
 <figure id="fig:bus_ciclo">
 <img src="figuras/fig-022.svg" style="width:100.0%" />
 <figcaption><strong>Figura 19.6.</strong> El ciclo de la búsqueda: algo propone hacia dónde mirar, algo evalúa lo encontrado, y la búsqueda decide en qué seguir gastando cómputo. Las mismas dos piezas aparecen en sistemas muy distintos.</figcaption>
 </figure>
-<p><strong>Buscar mientras se piensa.</strong> Un modelo de lenguaje que elige siempre la palabra más probable hace una búsqueda miope. La <strong>búsqueda en haz</strong> mantiene varias a la vez. Los modelos que razonan van más lejos: generan muchas soluciones y se quedan con la que aprueba un <strong>verificador</strong> <span class="citation" data-cites="cobbe2021training">(<a href="#ref-cobbe2021training" role="doc-biblioref">Cobbe et al., 2021</a>)</span>, organizan su razonamiento como un árbol que se explora y se poda <span class="citation" data-cites="yao2023tree">(<a href="#ref-yao2023tree" role="doc-biblioref">Yao et al., 2023</a>)</span>, o aprenden, con aprendizaje por refuerzo, a retroceder dentro de su propio texto cuando un camino no lleva a ninguna parte <span class="citation" data-cites="guo2025deepseek">(<a href="#ref-guo2025deepseek" role="doc-biblioref">Guo et al., 2025</a>)</span>. Por eso dedicarles más cómputo al responder los hace más capaces: más tiempo de pensar es, en buena medida, más tiempo de búsqueda.</p>
-<p><strong>Buscar en el espacio de las ideas.</strong> En AlphaProof, que alcanzó en 2024 el nivel de una medalla de plata en la Olimpiada Internacional de Matemática <span class="citation" data-cites="trinh2024solving">(<a href="#ref-trinh2024solving" role="doc-biblioref">Trinh et al., 2024</a>)</span>, un modelo proponía pasos de demostración y Lean (sección <a href="capitulo-18-logica-y-razonamiento.html#sec_lean">18.5</a>) verificaba cada uno. FunSearch y AlphaEvolve aplicaron el mismo esquema a programas y encontraron construcciones matemáticas y algoritmos nuevos <span class="citation" data-cites="romera2024mathematical novikov2025alphaevolve">(<a href="#ref-novikov2025alphaevolve" role="doc-biblioref">Novikov et al., 2025</a>; <a href="#ref-romera2024mathematical" role="doc-biblioref">Romera-Paredes et al., 2024</a>)</span>.</p>
+<p><strong>Buscar mientras se piensa.</strong> Un modelo de lenguaje que elige siempre la palabra más probable hace una búsqueda miope. La <strong>búsqueda en haz</strong> mantiene varias a la vez. Los modelos que razonan van más lejos: generan muchas soluciones y se quedan con la que aprueba un <strong>verificador</strong> <span class="citation" data-cites="cobbe2021training">(<a href="#ref-cobbe2021training" role="doc-biblioref"><span class="nocase">Cobbe et al.</span>, 2021</a>)</span>, organizan su razonamiento como un árbol que se explora y se poda <span class="citation" data-cites="yao2023tree">(<a href="#ref-yao2023tree" role="doc-biblioref">Yao et al., 2023</a>)</span>, o aprenden, con aprendizaje por refuerzo, a retroceder dentro de su propio texto cuando un camino no lleva a ninguna parte <span class="citation" data-cites="guo2025deepseek">(<a href="#ref-guo2025deepseek" role="doc-biblioref"><span class="nocase">Guo et al.</span>, 2025</a>)</span>. Por eso dedicarles más cómputo al responder los hace más capaces: más tiempo de pensar es, en buena medida, más tiempo de búsqueda.</p>
+<p><strong>Buscar en el espacio de las ideas.</strong> En AlphaProof, que alcanzó en 2024 el nivel de una medalla de plata en la Olimpiada Internacional de Matemática <span class="citation" data-cites="trinh2024solving">(<a href="#ref-trinh2024solving" role="doc-biblioref">Trinh et al., 2024</a>)</span>, un modelo proponía pasos de demostración y Lean (sección <a href="capitulo-18-logica-y-razonamiento.html#sec_lean">18.5</a>) verificaba cada uno. FunSearch y AlphaEvolve aplicaron el mismo esquema a programas y encontraron construcciones matemáticas y algoritmos nuevos <span class="citation" data-cites="romera2024mathematical novikov2025alphaevolve">(<a href="#ref-novikov2025alphaevolve" role="doc-biblioref"><span class="nocase">Novikov et al.</span>, 2025</a>; <a href="#ref-romera2024mathematical" role="doc-biblioref"><span class="nocase">Romera-Paredes et al.</span>, 2024</a>)</span>.</p>
 <p><strong>Planificar y decidir cuánto pensar.</strong> Los agentes y los robots también buscan, pero sobre acciones en el mundo, y para tareas largas las personas planificamos con una <strong>planificación jerárquica</strong>, con pasos abstractos que se refinan solo cuando llega su momento <span class="citation" data-cites="russell2019human simon1962architecture">(<a href="#ref-russell2019human" role="doc-biblioref">Russell, 2019</a>; <a href="#ref-simon1962architecture" role="doc-biblioref">Simon, 1962</a>)</span>. Y como buscar cuesta, hay que decidir cuánto buscar: vale la pena seguir pensando solo si se espera que eso mejore la decisión lo suficiente <span class="citation" data-cites="russell1991right">(<a href="#ref-russell1991right" role="doc-biblioref">Russell y Wefald, 1991</a>)</span>. Ese <strong>metarrazonamiento</strong> es hoy una pregunta práctica, porque cada minuto que piensa un modelo cuesta energía y dinero.</p>
 <h2 id="ideas-clave"><span class="num">19.9</span> Ideas clave</h2>
 <ul>
@@ -170,13 +170,13 @@
 </ul>
 <p>Buscar exige saber qué proponer y cómo evaluar, y supone, además, un mundo que se conoce con certeza: cada movimiento tiene un efecto exacto y el estado está a la vista. El capítulo <a href="capitulo-20-incertidumbre-y-causalidad.html">20</a> abandona ese supuesto y trata de cómo razonan las máquinas cuando no están seguras.</p>
 <nav class="paraseguir p3"><p class="paraseguir-titulo">Para seguir</p><ul><li><a class="cap p3" href="capitulo-25-aprendizaje-por-refuerzo.html">Capítulo <span class="n">25</span> Aprendizaje por refuerzo</a>: para ver qué pasa cuando no se conoce el mundo y hay que aprender a actuar.</li><li><a class="cap p3" href="capitulo-29-agentes.html">Capítulo <span class="n">29</span> Agentes</a>: para ver cómo los agentes actuales planifican con modelos de lenguaje.</li></ul></nav>
-<h1 class="unnumbered" id="bibliography">Referencias</h1>
-<div id="refs" class="references csl-bib-body hanging-indent" data-line-spacing="2" role="list">
+<h2 class="unnumbered" id="bibliography">Referencias</h2>
+<div id="refs" class="references csl-bib-body hanging-indent" data-entry-spacing="0" data-line-spacing="2" role="list">
 <div id="ref-campbell2002deep" class="csl-entry" role="listitem">
 Campbell, M., Hoane Jr, A. J. y Hsu, F. (2002). Deep blue. <em>Artificial intelligence</em>, <em>134</em>(1-2), 57-83.
 </div>
 <div id="ref-cobbe2021training" class="csl-entry" role="listitem">
-Cobbe, K., Kosaraju, V., Bavarian, M., Chen, M., Jun, H., Kaiser, L., et al. (2021). Training Verifiers to Solve Math Word Problems. <em>arXiv preprint arXiv:2110.14168</em>.
+<span class="nocase">Cobbe, K., Kosaraju, V., Bavarian, M., Chen, M., Jun, H., Kaiser, L., et al.</span> (2021). Training Verifiers to Solve Math Word Problems. <em>arXiv preprint arXiv:2110.14168</em>.
 </div>
 <div id="ref-coulom2006efficient" class="csl-entry" role="listitem">
 Coulom, R. (2007). Efficient Selectivity and Backup Operators in <span>Monte-Carlo</span> Tree Search. <em>Computers and Games (CG 2006), Lecture Notes en Computer Science</em>, <em>4630</em>, 72-83.
@@ -185,7 +185,7 @@ Coulom, R. (2007). Efficient Selectivity and Backup Operators in <span>Monte-Car
 Dechter, R. y Pearl, J. (1985). Generalized Best-First Search Strategies and the Optimality of <span>A*</span>. <em>Journal of the ACM</em>, <em>32</em>(3), 505-536.
 </div>
 <div id="ref-guo2025deepseek" class="csl-entry" role="listitem">
-Guo, D., Yang, D., Zhang, H., Song, J., Wang, P., Zhu, Q., Xu, R., Zhang, R., Ma, S., Bi, X., et al. (2025). Deepseek-r1: Incentivizing reasoning capability in llms via reinforcement learning. <em>arXiv preprint arXiv:2501.12948</em>.
+<span class="nocase">Guo, D., Yang, D., Zhang, H., Song, J., Wang, P., Zhu, Q., Xu, R., Zhang, R., Ma, S., Bi, X., et al.</span> (2025). Deepseek-r1: Incentivizing reasoning capability in llms via reinforcement learning. <em>arXiv preprint arXiv:2501.12948</em>.
 </div>
 <div id="ref-hart1968formal" class="csl-entry" role="listitem">
 Hart, P. E., Nilsson, N. J. y Raphael, B. (1968). A Formal Basis for the Heuristic Determination of Minimum Cost Paths. <em>IEEE Transactions on Systems Science and Cybernetics</em>, <em>4</em>(2), 100-107.
@@ -206,7 +206,7 @@ Mackworth, A. K. (1977). Consistency in Networks of Relations. <em>Artificial In
 Newell, A. y Simon, H. A. (1976). Computer Science as Empirical Inquiry: Symbols and Search. <em>Communications of the ACM</em>, <em>19</em>(3), 113-126.
 </div>
 <div id="ref-novikov2025alphaevolve" class="csl-entry" role="listitem">
-Novikov, A., Vũ, N., Eisenberger, M., Dupont, E., et al. (2025). <span>AlphaEvolve</span>: A coding agent for scientific and algorithmic discovery. <em>arXiv preprint arXiv:2506.13131</em>.
+<span class="nocase">Novikov, A., Vũ, N., Eisenberger, M., Dupont, E., et al.</span> (2025). <span>AlphaEvolve</span>: A coding agent for scientific and algorithmic discovery. <em>arXiv preprint arXiv:2506.13131</em>.
 </div>
 <div id="ref-pearl1982solution" class="csl-entry" role="listitem">
 Pearl, J. (1982). The Solution for the Branching Factor of the Alpha-Beta Pruning Algorithm and Its Optimality. <em>Communications of the ACM</em>, <em>25</em>(8), 559-564.
@@ -218,7 +218,7 @@ Pearl, J. (1984). <em>Heuristics: Intelligent Search Strategies for Computer Pro
 Pearl, J. y Korf, R. E. (1987). Search Techniques. <em>Annual Review of Computer Science</em>, <em>2</em>, 451-467.
 </div>
 <div id="ref-romera2024mathematical" class="csl-entry" role="listitem">
-Romera-Paredes, B., Barekatain, M., Novikov, A., Balog, M., et al. (2024). Mathematical discoveries from program search with large language models. <em>Nature</em>, <em>625</em>(7995), 468-475.
+<span class="nocase">Romera-Paredes, B., Barekatain, M., Novikov, A., Balog, M., et al.</span> (2024). Mathematical discoveries from program search with large language models. <em>Nature</em>, <em>625</em>(7995), 468-475.
 </div>
 <div id="ref-russell2019human" class="csl-entry" role="listitem">
 Russell, S. (2019). <em>Human Compatible: Artificial Intelligence and the Problem of Control</em>. Viking.
@@ -230,10 +230,10 @@ Russell, S. y Wefald, E. (1991). <em>Do the Right Thing: Studies in Limited Rati
 Samuel, A. L. (1959). Some Studies in Machine Learning Using the Game of Checkers. <em>IBM Journal of Research and Development</em>, <em>3</em>(3), 210-229.
 </div>
 <div id="ref-silver2016mastering" class="csl-entry" role="listitem">
-Silver, D., Huang, A., Maddison, C. J., Guez, A., Sifre, L., Van Den Driessche, G., Schrittwieser, J., Antonoglou, I., Panneershelvam, V., Lanctot, M., et al. (2016). Mastering the game of Go with deep neural networks and tree search. <em>nature</em>, <em>529</em>(7587), 484-489.
+<span class="nocase">Silver, D., Huang, A., Maddison, C. J., Guez, A., Sifre, L., Van Den Driessche, G., Schrittwieser, J., Antonoglou, I., Panneershelvam, V., Lanctot, M., et al.</span> (2016). Mastering the game of Go with deep neural networks and tree search. <em>nature</em>, <em>529</em>(7587), 484-489.
 </div>
 <div id="ref-silver2018general" class="csl-entry" role="listitem">
-Silver, D., Hubert, T., Schrittwieser, J., Antonoglou, I., Lai, M., Guez, A., et al. (2018). A general reinforcement learning algorithm that masters chess, shogi, and <span>Go</span> through self-play. <em>Science</em>, <em>362</em>(6419), 1140-1144.
+<span class="nocase">Silver, D., Hubert, T., Schrittwieser, J., Antonoglou, I., Lai, M., Guez, A., et al.</span> (2018). A general reinforcement learning algorithm that masters chess, shogi, and <span>Go</span> through self-play. <em>Science</em>, <em>362</em>(6419), 1140-1144.
 </div>
 <div id="ref-simon1962architecture" class="csl-entry" role="listitem">
 Simon, H. A. (1962). The Architecture of Complexity. <em>Proceedings of the American Philosophical Society</em>, <em>106</em>(6), 467-482.
@@ -258,7 +258,7 @@ Yao, S., Yu, D., Zhao, J., Shafran, I., Griffiths, T. L., Cao, Y. y Narasimhan, 
 <footer class="pie">© 2026 Felipe Bravo Márquez y Claudio Gutiérrez · <a href="https://creativecommons.org/licenses/by-nc-nd/4.0/deed.es" rel="license">CC BY-NC-ND 4.0</a></footer>
   </main>
 </div>
-<script src="busqueda.js?v=202612281550"></script>
+<script src="busqueda.js?v=202612291129"></script>
 <script src="sitio.js?v=ecce14e5"></script>
 </body>
 </html>

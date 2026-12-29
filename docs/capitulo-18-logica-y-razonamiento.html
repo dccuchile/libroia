@@ -83,7 +83,7 @@
 </ul>
 <p>No es sencillo lograr ambas propiedades a la vez: depende de la lógica y del procedimiento de inferencia y, como vimos en la sección anterior, de los costos de computación que estemos dispuestos a pagar.</p>
 <h5 id="sec_lean">Asistentes de demostración: Lean.</h5>
-<p>Las demostraciones matemáticas pueden ser muy largas y proclives al error. Por ello, se ha desarrollado la idea de escribir las definiciones, los enunciados y las demostraciones en un lenguaje formal tan preciso que un programa pueda comprobar cada paso. Así funciona un <strong>asistente de demostración</strong>. La demostración de los cuatro colores fue verificada de este modo en 2005 <span class="citation" data-cites="gonthier2008formal">(<a href="#ref-gonthier2008formal" role="doc-biblioref">Gonthier, 2008</a>)</span>, y la de la conjetura de Kepler, en 2014 <span class="citation" data-cites="hales2017formal">(<a href="#ref-hales2017formal" role="doc-biblioref">Hales et al., 2017</a>)</span>.</p>
+<p>Las demostraciones matemáticas pueden ser muy largas y proclives al error. Por ello, se ha desarrollado la idea de escribir las definiciones, los enunciados y las demostraciones en un lenguaje formal tan preciso que un programa pueda comprobar cada paso. Así funciona un <strong>asistente de demostración</strong>. La demostración de los cuatro colores fue verificada de este modo en 2005 <span class="citation" data-cites="gonthier2008formal">(<a href="#ref-gonthier2008formal" role="doc-biblioref">Gonthier, 2008</a>)</span>, y la de la conjetura de Kepler, en 2014 <span class="citation" data-cites="hales2017formal">(<a href="#ref-hales2017formal" role="doc-biblioref"><span class="nocase">Hales et al.</span>, 2017</a>)</span>.</p>
 <p>El asistente más usado hoy es <strong>Lean</strong>.</p>
 <p>Se asienta sobre las bases lógicas de asistentes de pruebas anteriores, como Coq (hoy renombrado Rocq). Su fundamento teórico es una variante del Cálculo de Construcciones Inductivas y la teoría de tipos dependientes. Bajo este formalismo lógico matemático, escribir una demostración es equivalente a escribir un programa informático, y verificar el teorema consiste simplemente en chequear que el programa compile correctamente. En ese sentido, Lean es, a la vez, un lenguaje de programación y un verificador. Alrededor de él, una comunidad de matemáticos construyó Mathlib, una biblioteca con cientos de miles de definiciones y teoremas ya verificados <span class="citation" data-cites="mathlib2020">(<a href="#ref-mathlib2020" role="doc-biblioref">The mathlib Community, 2020</a>)</span>. En 2022, por ejemplo, un equipo verificó en Lean un resultado reciente y muy técnico del matemático Peter Scholze, que él mismo había propuesto como desafío porque no estaba completamente seguro de su demostración.</p>
 <p>Así se vería en Lean el ejemplo de Cachupín de este capítulo:</p>
@@ -115,8 +115,8 @@ theorem cachupin_es_animal : Animal Cachupin :=
 </ul>
 <p>Representar el conocimiento y deducir no basta para actuar: una máquina también tiene que elegir, entre muchísimas secuencias posibles de acciones, las que la llevan a su objetivo. El capítulo <a href="capitulo-19-busqueda-y-planificacion.html">19</a> trata de esa otra mitad de las máquinas lógicas: la búsqueda.</p>
 <nav class="paraseguir p3"><p class="paraseguir-titulo">Para seguir</p><ul><li><a class="cap p2" href="capitulo-10-la-ia-como-disciplina-exitos-y-fracasos-19701990.html">Capítulo <span class="n">10</span> Éxitos y fracasos</a>: para ver qué pasó cuando estas ideas salieron del laboratorio.</li><li><a class="cap p3" href="capitulo-30-agentes-neurosimbolicos-y-sistemas-multiagente.html">Capítulo <span class="n">30</span> Neurosimbólica y multiagente</a>: para ver cómo la lógica regresa combinada con los modelos de lenguaje.</li></ul></nav>
-<h1 class="unnumbered" id="bibliography">Referencias</h1>
-<div id="refs" class="references csl-bib-body hanging-indent" data-line-spacing="2" role="list">
+<h2 class="unnumbered" id="bibliography">Referencias</h2>
+<div id="refs" class="references csl-bib-body hanging-indent" data-entry-spacing="0" data-line-spacing="2" role="list">
 <div id="ref-bastounis2026navier" class="csl-entry" role="listitem">
 Bastounis, A., Circelli, F. y Hansen, A. C. (2026). <span>Navier–Stokes</span> Lost in Translation: Why <span>Lean</span> Verification of <span>AI</span> Autoformalisation Does Not Guarantee Correct Natural Language Proofs. <em>arXiv preprint arXiv:2610.08144</em>.
 </div>
@@ -139,13 +139,13 @@ Cook, S. A. (1971). The Complexity of Theorem-Proving Procedures. <em>Proceeding
 Garcez, A. d’Avila. y Lamb, L. C. (2023). Neurosymbolic ai: The 3rd wave. <em>Artificial Intelligence Review</em>, <em>56</em>(11), 12387-12406.
 </div>
 <div id="ref-godel1931formal" class="csl-entry" role="listitem">
-Gödel, K. (1931). <span>Ü</span>ber formal unentscheidbare <span>S</span><span>ä</span>tze der <span>Principia Mathematica</span> und verwandter <span>S</span>ysteme <span>I</span>. <em>Monatshefte f<span>ü</span>r Mathematik und Physik</em>, <em>38</em>, 173-198.
+Gödel, K. (1931). <span>Ü</span>ber formal unentscheidbare <span>S</span><span>ä</span>tze der <span>Principia Mathematica</span> und verwandter <span>S</span>ysteme <span>I</span>. <em>Monatshefte f<span class="nocase">ü</span>r Mathematik und Physik</em>, <em>38</em>, 173-198.
 </div>
 <div id="ref-gonthier2008formal" class="csl-entry" role="listitem">
 Gonthier, G. (2008). Formal Proof—The Four-Color Theorem. <em>Notices of the American Mathematical Society</em>, <em>55</em>(11), 1382-1393.
 </div>
 <div id="ref-hales2017formal" class="csl-entry" role="listitem">
-Hales, T., Adams, M., Bauer, G., Dang, T. D., Harrison, J., et al. (2017). A Formal Proof of the <span>Kepler</span> Conjecture. <em>Forum of Mathematics, Pi</em>, <em>5</em>, e2.
+<span class="nocase">Hales, T., Adams, M., Bauer, G., Dang, T. D., Harrison, J., et al.</span> (2017). A Formal Proof of the <span>Kepler</span> Conjecture. <em>Forum of Mathematics, Pi</em>, <em>5</em>, e2.
 </div>
 <div id="ref-lenat1990cyc" class="csl-entry" role="listitem">
 Lenat, D. B., Guha, R. V., Pittman, K., Pratt, D. y Shepherd, M. (1990). Cyc: toward programs with common sense. <em>Communications of the ACM</em>, <em>33</em>(8), 30-49.
@@ -170,7 +170,7 @@ Turing, A. M. (1936). On Computable Numbers, with an Application to the <span>En
 <footer class="pie">© 2026 Felipe Bravo Márquez y Claudio Gutiérrez · <a href="https://creativecommons.org/licenses/by-nc-nd/4.0/deed.es" rel="license">CC BY-NC-ND 4.0</a></footer>
   </main>
 </div>
-<script src="busqueda.js?v=202612281550"></script>
+<script src="busqueda.js?v=202612291129"></script>
 <script src="sitio.js?v=ecce14e5"></script>
 </body>
 </html>
