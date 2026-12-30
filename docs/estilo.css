@@ -154,6 +154,7 @@ pre { background:#f3f4f2; padding:.8rem 1rem; overflow-x:auto; border-radius:3px
   .descargar { padding:.15rem .5rem; flex:none; }
 }
 
+.portada .version { font-family:"Source Sans 3", sans-serif; font-size:.9rem; color:var(--suave); margin:.2rem 0 0; }
 /* Sugerencias */
 .aviso-sugerencias { margin:2rem 0 2.5rem; padding:1.1rem 0 .6rem; border-top:1px solid var(--linea); border-bottom:1px solid var(--linea); }
 .aviso-sugerencias h2 { margin-top:0; }
